@@ -16,20 +16,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="agd-partner-manual-verification" />
-<title>Catavel - Easy Travel Deals for You</title>
-<meta name="description" content="Best flight, hotel and activity deals for Singapore and Malaysia travelers. Curated from 60+ OTAs, updated every 6 hours.">
+<title>Catavel: Travel Deals and Promo Codes for Your Trip</title>
+<meta name="description" content="Tell us where, when and who's going. Catavel matches live promo codes, flight and hotel deals for travellers from SG, MY, HK and PH.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://catavel.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catavel.com/">
-<meta property="og:title" content="Catavel - Best Travel Deals for SG &amp; MY">
-<meta property="og:description" content="Curated flight, hotel and activity deals from 60+ OTAs. Updated every 6 hours.">
+<meta property="og:title" content="Catavel: Travel Deals and Promo Codes for Your Trip">
+<meta property="og:description" content="Tell us your trip. We match live promo codes, flight and hotel deals to where you're going, when, and who's coming.">
 <meta property="og:image" content="https://catavel.com/og-image.jpg">
 <meta property="og:locale" content="en_SG">
 <meta property="og:site_name" content="Catavel">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Catavel - Best Travel Deals for SG &amp; MY">
-<meta name="twitter:description" content="Curated deals from 60+ OTAs. Updated every 6 hours.">
+<meta name="twitter:title" content="Catavel: Travel Deals and Promo Codes for Your Trip">
+<meta name="twitter:description" content="Tell us your trip. We match live promo codes, flight and hotel deals to it. Updated daily.">
 <meta name="twitter:image" content="https://catavel.com/og-image.jpg">
 <meta name="p:domain_verify" content="eeb39ee72043c5e4e694282da8403fe3"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,8 +37,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Catavel","url":"https://catavel.com","sameAs":["https://t.me/SGTravelDeals","https://t.me/MYTravelDeals"]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Catavel","url":"https://catavel.com","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://catavel.com/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Catavel","url":"https://catavel.com","sameAs":["https://t.me/CatavelSGTravelDeals","https://t.me/CatavelMYTravelDeals","https://t.me/CatavelHKTravelDeals","https://t.me/CatavelPHTravelDeals"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Catavel","url":"https://catavel.com"}</script>
 <style>
 /* ===========================================
    TOKENS
@@ -811,6 +811,121 @@ ul,ol{list-style:none}
 .ess-arr{font-size:10px;color:var(--teal);margin-top:2px}
 @media(max-width:640px){.ess-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:360px){.ess-grid{grid-template-columns:repeat(2,1fr)}}
+/* ===========================================
+   TRIP FINDER (hero) - Dec 2026
+   =========================================== */
+.hero.tf-hero{padding:26px 0 22px}
+.tf-hero h1{font-size:clamp(24px,4.2vw,40px);font-weight:700;letter-spacing:-.6px;line-height:1.12;max-width:640px;margin-bottom:8px;white-space:normal;overflow:visible}
+.tf-hero h1 i{font-style:normal;color:var(--teal)}
+.tf-sub{font-size:14px;color:var(--text2);max-width:560px;line-height:1.55;margin-bottom:16px}
+.tf-sub .tf-sub-s{display:none}
+.tf-box{background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:16px;max-width:760px}
+.tf-top{display:flex;align-items:center;gap:10px;margin-bottom:10px;min-height:28px}
+.tf-q{font-size:17px;font-weight:700;color:var(--text);outline:none;flex:1}
+.tf-back{font-size:12.5px;font-weight:600;color:var(--teal);min-height:32px;padding:0 6px;border-radius:var(--r)}
+.tf-back[hidden]{display:none}
+.tf-dots{display:flex;gap:5px}
+.tf-dots span{width:7px;height:7px;border-radius:50%;background:var(--bdr2)}
+.tf-dots span.on{background:var(--teal)}
+.tf-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tf-chip{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:8px 10px;background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--r);font-size:14px;font-weight:600;color:var(--text);text-align:center;line-height:1.2;transition:border-color .12s,background .12s}
+.tf-chip:hover{border-color:var(--teal)}
+.tf-chip:focus-visible,.tf-back:focus-visible,.tf-skip:focus-visible,.tf-btn:focus-visible,.tf-card a:focus-visible,.tf-card button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.tf-chip.on{border-color:var(--teal);background:var(--teal-lt)}
+.tf-chip small{display:block;font-size:11px;font-weight:500;color:var(--muted)}
+.tf-chip-ns{color:var(--teal)}
+.tf-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:12px;font-size:12px;color:var(--muted)}
+.tf-skip{font-size:12.5px;font-weight:600;color:var(--teal);min-height:32px}
+.tf-skip[hidden]{display:none}
+.tf-mkt{display:inline-flex;align-items:center;gap:6px}
+.tf-mkt select{font:inherit;font-size:12.5px;color:var(--text2);background:var(--white);border:1px solid var(--bdr2);border-radius:var(--r);padding:4px 6px;min-height:32px}
+.tf-welcome{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;padding:8px 10px;background:var(--teal-lt);border:1px solid var(--teal-bd);border-radius:var(--r);font-size:13px}
+.tf-welcome[hidden]{display:none}
+.tf-step{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:360px;margin-top:10px}
+.tf-step label{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:6px 8px;font-size:13px;font-weight:600}
+.tf-step select{font:inherit;font-size:14px;border:1px solid var(--bdr2);border-radius:var(--r);padding:4px 6px;min-height:36px;background:var(--white)}
+.tf-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;background:var(--orange);color:#fff;border-radius:var(--r);font-size:14px;font-weight:700;margin-top:10px}
+.tf-btn:hover{background:var(--orange-d)}
+.tf-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* Trip Kit */
+.tf-kit-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:6px}
+.tf-sum{display:inline-flex;flex-wrap:wrap;gap:4px}
+.tf-sum button{font-size:12.5px;font-weight:600;color:var(--teal-d);background:var(--white);border:1px solid var(--teal-bd);border-radius:20px;padding:3px 10px;min-height:32px}
+.tf-sum button:hover{border-color:var(--teal)}
+.tf-kit-t{font-size:20px;font-weight:700;letter-spacing:-.3px;margin:4px 0 2px;outline:none}
+.tf-prices{font-size:13px;color:var(--text2);margin-bottom:12px}
+.tf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tf-card{background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tf-card:hover{border-color:var(--bdr2)}
+.tf-card h3{font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--muted)}
+.tf-card .tf-l{font-size:14px;font-weight:600;color:var(--text);line-height:1.35}
+.tf-card .tf-m{font-size:12px;color:var(--muted);line-height:1.45}
+.tf-card .tf-p{font-size:15px;font-weight:700;color:var(--text)}
+.tf-card .tf-p s{font-size:12px;font-weight:400;color:var(--muted);margin-left:4px}
+.tf-cta{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 14px;background:var(--orange);color:#fff;border-radius:var(--r);font-size:13px;font-weight:700;align-self:flex-start}
+.tf-cta:hover{background:var(--orange-d)}
+.tf-cta.tf-alt{background:var(--white);color:var(--teal-d);border:1px solid var(--teal-bd)}
+.tf-cta.tf-alt:hover{border-color:var(--teal)}
+.tf-lnk{font-size:13px;font-weight:600;color:var(--teal);min-height:32px;display:inline-flex;align-items:center}
+.tf-row{display:flex;flex-direction:column;gap:4px;padding:8px 0;border-top:1px solid var(--bdr)}
+.tf-row:first-of-type{border-top:none;padding-top:0}
+.tf-code{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tf-code b{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--bg);border:1px dashed var(--bdr2);border-radius:4px;padding:2px 8px}
+.tf-code button,.tf-code a{font-size:12.5px;font-weight:700;min-height:36px;padding:0 12px;border-radius:var(--r);display:inline-flex;align-items:center}
+.tf-code button{background:var(--teal);color:#fff}
+.tf-code a{border:1px solid var(--teal-bd);color:var(--teal-d)}
+.tf-tcs{font-size:11.5px;color:var(--muted);line-height:1.45}
+.tf-row[hidden]{display:none}
+.tf-more{font-size:12.5px;font-weight:600;color:var(--teal);min-height:32px;align-self:flex-start}
+.tf-note{font-size:11.5px;color:var(--muted)}
+.tf-wide{grid-column:1/-1}
+.tf-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tf-tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--r);padding:10px 12px;min-height:56px;text-align:left}
+.tf-tile:hover{border-color:var(--teal)}
+.tf-tile b{font-size:14px}
+.tf-tile span{font-size:12px;color:var(--muted)}
+/* Deal list additions */
+.ls{display:flex;gap:6px;margin-bottom:10px;max-width:520px}
+.ls input{flex:1;min-width:0;font:inherit;font-size:14px;border:1.5px solid var(--bdr2);border-radius:var(--r);padding:0 12px;min-height:44px;background:var(--white)}
+.ls input:focus{border-color:var(--teal);outline:2px solid rgba(0,137,123,.12)}
+.ls button{min-height:44px;padding:0 16px;background:var(--teal);color:#fff;border-radius:var(--r);font-size:13.5px;font-weight:600}
+.dh-focus{font-size:12px;color:var(--teal-d);background:var(--teal-lt);border:1px solid var(--teal-bd);border-radius:20px;padding:2px 10px;display:inline-flex;gap:6px;align-items:center}
+.dh-focus[hidden]{display:none}
+.dh-focus button{font-size:12px;font-weight:700;color:var(--teal);text-decoration:underline;min-height:24px}
+.list-note{font-size:12.5px;color:var(--text2);background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:10px 12px;margin-bottom:8px}
+a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
+/* Popular trips */
+.pt-s{padding:28px 0 8px}
+.pt-s h2{font-size:18px;font-weight:700;margin-bottom:4px}
+.pt-s > .w > p{font-size:13px;color:var(--text2);margin-bottom:12px}
+.pt-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pt-c{background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);padding:12px 14px}
+.pt-c h3{font-size:14px;font-weight:700;margin-bottom:4px}
+.pt-c a{display:block;font-size:13px;color:var(--teal);padding:3px 0;min-height:24px}
+@media(max-width:860px){
+  .tf-chips{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pt-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .hero.tf-hero{padding:14px 0 14px}
+  .tf-hero h1{font-size:23px;white-space:normal;overflow:visible;margin-bottom:6px}
+  .tf-sub{display:block;font-size:13px;margin-bottom:12px}
+  .tf-box{padding:12px}
+  .tf-q{font-size:16px}
+  .tf-chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .tf-chip{min-height:44px;font-size:13.5px}
+  .tf-grid{grid-template-columns:1fr}
+  .tf-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pt-g{grid-template-columns:1fr}
+}
+@media(max-width:600px) and (max-height:700px){
+  .tf-sub .tf-sub-l{display:none}
+  .tf-sub .tf-sub-s{display:inline}
+  .tf-hero h1{font-size:20px}
+  .tf-chips{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .tf-chip{font-size:12.5px;padding:6px 4px}
+  .tf-foot{margin-top:8px}
+}
 </style>
 </head>
 <body>
@@ -833,7 +948,7 @@ ul,ol{list-style:none}
           <a href="/trip-com-promo-codes/" role="menuitem">Trip.com</a>
           <a href="/agoda-promo-codes/" role="menuitem">Agoda</a>
           <div class="nav-vd-sep"></div>
-          <a href="https://tp.media/r?campaign_id=100&marker=709139&p=4114&trs=505880&u=https%3A%2F%2Faviasales.com" target="_blank" rel="noopener sponsored" role="menuitem">Aviasales Deals ↗</a>
+          <a href="https://tp.media/r?campaign_id=100&marker=709139&p=4114&trs=505880&u=https%3A%2F%2Faviasales.com" target="_blank" rel="nofollow noopener sponsored" role="menuitem">Aviasales Deals ↗</a>
         </div>
       </div>
       <a href="/blog/">Blog</a>
@@ -899,29 +1014,41 @@ ul,ol{list-style:none}
 <!-- ══════════════════════════════════
      HERO
      ══════════════════════════════════ -->
-<section class="hero" aria-labelledby="h1">
+<section class="hero tf-hero" aria-labelledby="h1">
   <div class="w">
-    <p class="hero-live" aria-live="polite"><span class="dot" aria-hidden="true"></span>Updated every 6 hours &middot; 60+ OTAs</p>
-    <h1 id="h1">We did the searching.<br><i>You do the traveling.</i></h1>
-    <p class="hero-sub">Flights, hotels, activities and voucher codes - updated every 6 hours. No sign-up needed.</p>
-    <form class="sf" role="search" action="/" method="get" onsubmit="doSearch(event)">
-      <label class="sf-in" for="q">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <input type="search" id="q" name="q" placeholder="Destination, hotel, airline…" autocomplete="off" spellcheck="false">
-      </label>
-      <select class="sf-cat" name="type" id="scat" aria-label="Category">
-        <option value="all">All</option>
-        <option value="flight">Flights</option>
-        <option value="hotel">Hotels</option>
-        <option value="voucher">Promo Codes</option>
-        <option value="activity">Activities</option>
-      </select>
-      <button type="submit" class="sf-btn">Search</button>
-    </form>
-    <div class="stats" aria-label="Summary stats">
-      <div><span class="stat-n" id="sn">-</span><br><span class="stat-l">Live deals</span></div>
-      <div><span class="stat-n" id="smax">-</span><br><span class="stat-l">Max savings</span></div>
-      <div><span class="stat-n" id="last-updated">-</span><br><span class="stat-l">Last updated</span></div>
+    <h1 id="h1">Tell us your trip. <i>We'll find the travel deals.</i></h1>
+    <p class="tf-sub" id="tf-sub"><span class="tf-sub-l" id="tf-sub-l">Live promo codes plus today's flight and hotel deals, matched to where you're going, when, and who's coming.</span><span class="tf-sub-s" id="tf-sub-s">Live promo codes, flight and hotel deals, matched to your trip.</span></p>
+    <div class="tf-box" id="tf">
+      <p class="tf-welcome" id="tf-welcome" hidden></p>
+      <div class="tf-top">
+        <button type="button" class="tf-back" id="tf-back" hidden aria-label="Back to the previous question">&larr; Back</button>
+        <h2 class="tf-q" id="tf-q" tabindex="-1">Where are you going next?</h2>
+        <div class="tf-dots" id="tf-dots" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
+      </div>
+      <p class="tf-live" id="tf-live" aria-live="polite"></p>
+      <div id="tf-body">
+        <div class="tf-chips" id="tf-dest-chips">
+          <a class="tf-chip" href="/destinations/tokyo/" data-dest="japan">Japan</a>
+          <a class="tf-chip" href="/blog/south-korea-itinerary-7-days/" data-dest="korea">Korea</a>
+          <a class="tf-chip" href="/destinations/bangkok/" data-dest="thailand">Thailand</a>
+          <a class="tf-chip" href="/destinations/hong-kong/" data-dest="hong-kong">Hong Kong</a>
+          <a class="tf-chip" href="/destinations/bali/" data-dest="bali">Bali</a>
+          <a class="tf-chip" href="/destinations/singapore/" data-dest="singapore">Singapore</a>
+          <a class="tf-chip tf-chip-ns" href="/destinations/" data-dest="any">Not sure yet</a>
+        </div>
+      </div>
+      <div class="tf-foot">
+        <span>3 taps. No sign-up. Updated daily.</span>
+        <button type="button" class="tf-skip" id="tf-skip" hidden>Skip, show my trip</button>
+        <label class="tf-mkt">Travelling from
+          <select id="tf-mkt" aria-label="Travelling from">
+            <option value="SGD">Singapore</option>
+            <option value="MYR">Malaysia</option>
+            <option value="HKD">Hong Kong</option>
+            <option value="PHP">Philippines</option>
+          </select>
+        </label>
+      </div>
     </div>
   </div>
 </section>
@@ -956,12 +1083,6 @@ ul,ol{list-style:none}
         <label class="sb-lbl" for="f-dest">Destination</label>
         <select class="sb-sel" id="f-dest">
           <option value="all">All Destinations</option>
-          <option value="Bali">Bali</option>
-          <option value="Bangkok">Bangkok</option>
-          <option value="Tokyo">Tokyo</option>         
-          <option value="Istanbul">Istanbul</option>
-          <option value="London">London</option>
-          <option value="Singapore">Singapore</option>
         </select>
       </div>
       <div>
@@ -994,9 +1115,15 @@ ul,ol{list-style:none}
 
     <!-- DEALS LIST -->
     <section aria-labelledby="dh-t">
+      <div class="ls" role="search">
+        <label for="q" class="tf-live">Search all deals</label>
+        <input type="search" id="q" placeholder="Search all deals: city, hotel, airline, OTA" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <button type="button" id="q-btn" onclick="doSearch()">Search</button>
+      </div>
       <div class="dh">
         <h2 class="dh-title" id="dh-t">Today's Deals</h2>
         <span class="dh-ct" id="dh-ct" aria-live="polite" aria-atomic="true">0 deals</span>
+        <span class="dh-focus" id="dh-focus" hidden></span>
         <span class="dh-upd" id="dh-upd"></span>
         <div class="dh-sort">
           Sort:
@@ -1018,6 +1145,24 @@ ul,ol{list-style:none}
 </main>
 
 <!-- ══════════════════════════════════
+     POPULAR TRIPS (static internal links)
+     ══════════════════════════════════ -->
+<section class="pt-s" aria-labelledby="pt-h">
+  <div class="w">
+    <h2 id="pt-h">Popular trips</h2>
+    <p>Guides, travel deals and promo codes for the trips our readers plan most.</p>
+    <div class="pt-g">
+      <div class="pt-c"><h3>Japan</h3><a href="/destinations/tokyo/">Tokyo deals</a><a href="/blog/japan-itinerary-7-days/">Japan itinerary, 7 days</a><a href="/blog/japan-travel-planner/">Japan travel planner</a></div>
+      <div class="pt-c"><h3>Korea</h3><a href="/blog/south-korea-itinerary-7-days/">South Korea itinerary, 7 days</a></div>
+      <div class="pt-c"><h3>Thailand</h3><a href="/destinations/bangkok/">Bangkok deals</a><a href="/blog/things-to-do-in-bangkok-on-a-budget/">Bangkok on a budget</a><a href="/blog/thailand-travel-budget-guide/">Thailand travel budget</a></div>
+      <div class="pt-c"><h3>Hong Kong</h3><a href="/destinations/hong-kong/">Hong Kong deals</a><a href="/blog/hong-kong-travel-tips/">Hong Kong travel tips</a></div>
+      <div class="pt-c"><h3>Bali</h3><a href="/destinations/bali/">Bali deals</a><a href="/blog/singapore-to-bali-cheap-flights-guide/">Singapore to Bali cheap flights</a></div>
+      <div class="pt-c"><h3>Singapore</h3><a href="/destinations/singapore/">Singapore deals</a><a href="/blog/best-weekend-getaways-from-singapore/">Weekend getaways from Singapore</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
      TRAVEL ESSENTIALS
      ══════════════════════════════════ -->
 <section class="ess-s" aria-labelledby="ess-h">
@@ -1031,7 +1176,7 @@ ul,ol{list-style:none}
     </div>
     <div class="ess-grid">
       <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=541&marker=709139&p=8310&trs=505880&u=https%3A%2F%2Fairalo.com" class="ess-card-link" target="_blank" rel="noopener sponsored" aria-label="Airalo eSIM"></a>
+        <a href="https://tp.media/r?campaign_id=541&marker=709139&p=8310&trs=505880&u=https%3A%2F%2Fairalo.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Airalo eSIM"></a>
         <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=airalo.com&sz=64" alt="Airalo" loading="lazy">
         <div class="ess-name">Airalo</div>
         <div class="ess-cat">eSIM</div>
@@ -1043,25 +1188,25 @@ ul,ol{list-style:none}
         <div class="ess-cat">Activities</div>
       </div>
       <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=627&marker=709139&p=8919&trs=505880&u=https%3A%2F%2Fwelcomepickups.com" class="ess-card-link" target="_blank" rel="noopener sponsored" aria-label="Welcome Pickups transfer"></a>
+        <a href="https://tp.media/r?campaign_id=627&marker=709139&p=8919&trs=505880&u=https%3A%2F%2Fwelcomepickups.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Welcome Pickups transfer"></a>
         <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=welcomepickups.com&sz=64" alt="Welcome Pickups" loading="lazy">
         <div class="ess-name">Welcome Pickups</div>
         <div class="ess-cat">Transfers</div>
       </div>
       <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=120&marker=709139&p=3670&trs=505880&u=https%3A%2F%2Fairhelp.com" class="ess-card-link" target="_blank" rel="noopener sponsored" aria-label="AirHelp flight claims"></a>
+        <a href="https://tp.media/r?campaign_id=120&marker=709139&p=3670&trs=505880&u=https%3A%2F%2Fairhelp.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="AirHelp flight claims"></a>
         <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=airhelp.com&sz=64" alt="AirHelp" loading="lazy">
         <div class="ess-name">AirHelp</div>
         <div class="ess-cat">Flight Claims</div>
       </div>
       <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=89&marker=709139&p=2074&trs=505880&u=https%3A%2F%2Ftiqets.com" class="ess-card-link" target="_blank" rel="noopener sponsored" aria-label="Tiqets tickets"></a>
+        <a href="https://tp.media/r?campaign_id=89&marker=709139&p=2074&trs=505880&u=https%3A%2F%2Ftiqets.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Tiqets tickets"></a>
         <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=tiqets.com&sz=64" alt="Tiqets" loading="lazy">
         <div class="ess-name">Tiqets</div>
         <div class="ess-cat">Tickets</div>
       </div>
       <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=172&marker=709139&p=4845&trs=505880&u=https%3A%2F%2Fqeeq.com" class="ess-card-link" target="_blank" rel="noopener sponsored" aria-label="QEEQ car rental"></a>
+        <a href="https://tp.media/r?campaign_id=172&marker=709139&p=4845&trs=505880&u=https%3A%2F%2Fqeeq.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="QEEQ car rental"></a>
         <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=qeeq.com&sz=64" alt="QEEQ" loading="lazy">
         <div class="ess-name">QEEQ</div>
         <div class="ess-cat">Car Rental</div>
@@ -1091,7 +1236,7 @@ ul,ol{list-style:none}
     <div class="ft-g">
       <div class="ft-brand">
         <a href="/" class="logo" aria-label="Catavel home" style="color:#fff">Catavel<em aria-hidden="true" style="background:#E8622A"></em></a>
-        <p>Travel deal aggregator.<br>Updated every 6 hours.</p>
+        <p>Travel deals and promo codes.<br>Updated daily.</p>
         <div class="ft-social">
           <a href="#" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer" class="ft-soc-lnk">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.261 5.636L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -1144,12 +1289,6 @@ ul,ol{list-style:none}
         <label class="mf-lbl" for="mf-dest">Destination</label>
         <select class="mf-sel" id="mf-dest">
           <option value="all">All Destinations</option>
-          <option value="Bali">🌴 Bali</option>
-          <option value="Bangkok">🇹🇭 Bangkok</option>
-          <option value="Tokyo">🗼 Tokyo</option>
-          <option value="Istanbul">🕌 Istanbul</option>
-          <option value="London">🎡 London</option>
-          <option value="Singapore">🇸🇬 Singapore</option>
         </select>
       </div>
       <!-- Market -->
@@ -1228,6 +1367,8 @@ ul,ol{list-style:none}
 
 /* ─── SAMPLE DATA ─── */
 const DEALS=[];
+/* Raw feeds kept for the Trip Finder (flights deduped, hotels and vouchers as published). */
+const FEEDS={flights:[],hotels:[],vouchers:[],loaded:false};
 
 let cur=[...DEALS], activeCat='all', activeDest=null, mfSort='discount';
 
@@ -1290,10 +1431,17 @@ function mktPills(market){
    The .mc row is rendered always in HTML; shown/hidden via CSS display.
 */
 function cardNormal(d){
+  /* Flight "original" prices are a fixed reference per route, not a real
+     previous price: no strike-through, saving or discount badge for flights. */
+  const isFl=d.category==='flight';
   const sv=(d.original_price||0)-(d.discounted_price||0);
+  const origH=(!isFl&&sv>0)?`<span class="dp-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>`:'';
+  const saveH=(!isFl&&sv>0)?`<span class="dp-save">Save ${esc(d.currency)} ${sv.toLocaleString()}</span>`:(isFl?'<span class="dp-save" style="color:var(--muted)">One-way, per person</span>':'');
+  const morigH=(!isFl&&sv>0)?`<span class="mc-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>`:'';
+  const msaveH=(!isFl&&sv>0)?`<span class="mc-save">Save ${esc(d.currency)} ${sv.toLocaleString()}</span>`:(isFl?'<span class="mc-save" style="color:var(--muted)">One-way</span>':'');
   const urg=isUrgent(d.valid_until);
   const urgCls=urg?' urg':'';
-  const hot=d.is_hot?'<span class="tag-hot">Hot</span>':'';
+  const hot=(d.is_hot&&!isFl)?'<span class="tag-hot">Hot</span>':'';
   const exp=d.is_expiring?'<span class="tag-exp">Expiring</span>':'';
   return`<li class="di">
 <article class="dc" data-cat="${escAttr(d.category)}" itemscope itemtype="https://schema.org/Offer">
@@ -1303,7 +1451,7 @@ function cardNormal(d){
   <!-- accent strip -->
   <div class="da" aria-hidden="true">
     <span class="da-ico">${ICON[d.category]||'🌐'}</span>
-    <span class="da-pct">−${esc(d.discount_percent)}%</span>
+    ${isFl?'':`<span class="da-pct">−${esc(d.discount_percent)}%</span>`}
   </div>
   <!-- body -->
   <div class="db">
@@ -1323,11 +1471,11 @@ function cardNormal(d){
   <!-- desktop: price + CTA (hidden on mobile via CSS) -->
   <div class="dp">
     <div class="dp-g">
-      <span class="dp-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>
-      <span class="dp-price" itemprop="price">${esc(d.currency)} ${(d.discounted_price||0).toLocaleString()}</span>
-      <span class="dp-save">Save ${esc(d.currency)} ${sv.toLocaleString()}</span>
+      ${origH}
+      <span class="dp-price" itemprop="price">${isFl?'From ':''}${esc(d.currency)} ${(d.discounted_price||0).toLocaleString()}</span>
+      ${saveH}
     </div>
-    <a href="${escAttr(d.link)}" class="btn-bk" target="_blank" rel="noopener noreferrer sponsored"
+    <a href="${escAttr(d.link)}" class="btn-bk" target="_blank" rel="nofollow noopener sponsored"
        aria-label="Book ${esc(d.title)} on ${esc(d.ota)}" itemprop="url"
        onclick="trackClick('${escAttr(d.title)}','${escAttr(d.ota)}',${d.discount_percent||0},${d.discounted_price||0})">
       Book
@@ -1337,11 +1485,11 @@ function cardNormal(d){
   <!-- mobile: CTA row (hidden on desktop, shown on ≤600px) -->
   <div class="mc">
     <div class="mc-price">
-      <span class="mc-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>
-      <span class="mc-val">${esc(d.currency)} ${(d.discounted_price||0).toLocaleString()}</span>
-      <span class="mc-save">Save ${esc(d.currency)} ${sv.toLocaleString()}</span>
+      ${morigH}
+      <span class="mc-val">${isFl?'From ':''}${esc(d.currency)} ${(d.discounted_price||0).toLocaleString()}</span>
+      ${msaveH}
     </div>
-    <a href="${escAttr(d.link)}" class="mc-book" target="_blank" rel="noopener noreferrer sponsored"
+    <a href="${escAttr(d.link)}" class="mc-book" target="_blank" rel="nofollow noopener sponsored"
        aria-label="Book ${esc(d.title)} - ${esc(d.currency)} ${d.discounted_price||0}"
        onclick="trackClick('${escAttr(d.title)}','${escAttr(d.ota)}',${d.discount_percent||0},${d.discounted_price||0})">
       Book Now
@@ -1393,7 +1541,7 @@ function cardVoucher(d){
   <!-- desktop voucher widget: vertical 2-row (code + button) -->
   <div class="${dvCls}" id="dv-${escAttr(d.id)}" data-code="${escAttr(d.voucher_code)}" data-link="${escAttr(d.link)}" data-ota="${escAttr(d.ota)}" data-disc="${escAttr(d.discount_value)}">
     <div class="dv-code"><span>${isNoCode?'NO CODE NEEDED':esc(d.voucher_code)}</span></div>
-    <button class="dv-btn" onclick="revealV('${escAttr(d.id)}')" aria-label="${esc(btnLabel)} for ${esc(d.ota)}">${btnLabel}</button>
+    ${revealCtl_(d,'dv-btn',btnLabel,btnLabel)}
   </div>
   ${tcsRow}
   <!-- mobile voucher widget (shown ≤600px) -->
@@ -1402,11 +1550,19 @@ function cardVoucher(d){
       <div class="mc-vch-lbl"><strong>${esc(discLabel)}</strong>voucher</div>
       <div class="mcw" id="mcw-${escAttr(d.id)}" data-code="${escAttr(d.voucher_code)}" data-link="${escAttr(d.link)}">
         <span class="mch" aria-label="Voucher code hidden">${isNoCode?'NO CODE NEEDED':esc(d.voucher_code)}</span>
-        <button class="btn-mrv" onclick="revealV('${escAttr(d.id)}')" aria-label="${esc(btnLabel)} for ${esc(d.ota)}">${isNoCode?'Get Deal':'Show'}</button>
+        ${revealCtl_(d,'btn-mrv',btnLabel,isNoCode?'Get Deal':'Show')}
       </div>
     </div>
   </div>
 </article></li>`;
+}
+
+/* Reveal control: an anchor to the affiliate link (native tap opens the OTA,
+   no popup blocker), with revealV() only revealing + copying the code. */
+function revealCtl_(d,cls,label,text){
+  const ok=d.link&&d.link!=='#';
+  if(!ok) return `<button class="${cls}" onclick="revealV('${escAttr(d.id)}')" aria-label="${esc(label)} for ${esc(d.ota)}">${esc(text)}</button>`;
+  return `<a class="${cls}" href="${escAttr(d.link)}" target="_blank" rel="nofollow noopener sponsored" onclick="revealV('${escAttr(d.id)}')" aria-label="${esc(label)} for ${esc(d.ota)}">${esc(text)}</a>`;
 }
 
 /* ─── T&Cs TOGGLE ─── */
@@ -1460,9 +1616,9 @@ function revealV(id){
   /* Clipboard */
   if(code) queueMicrotask(()=>copy(code));
   showToast(code?'Code copied: '+code:'Opening deal link...');
+  void link;
 
-  /* Open affiliate link */
-  if(link&&link!=='#') setTimeout(()=>window.open(link,'_blank','noopener,noreferrer'),420);
+  /* The affiliate link opens through the anchor itself (no window.open). */
 
   /* GA tracking */
   trackClick(code||'no-code',ota,disc,0);
@@ -1491,15 +1647,31 @@ function render(arr){
   const list=document.getElementById('dl');
   const ct=document.getElementById('dh-ct');
   if(!arr.length){
-    list.innerHTML='<li><div class="empty" role="status"><p>No deals match your filters. Adjusting filters or check back in 6 hours.</p></div></li>';
-    ct.textContent='0 deals';
-    toggleHotelNote([]);
+    /* Never an empty list: show today's best for the market instead. */
+    const best=bestForMarket_();
+    if(!best.length){
+      list.innerHTML='<li><div class="empty" role="status"><p>Deals are taking a moment to load. Check back soon, or get daily deals on <a href="https://t.me/CatavelSGTravelDeals" target="_blank" rel="noopener noreferrer">Telegram</a>.</p></div></li>';
+      ct.textContent='0 deals';
+      toggleHotelNote([]);
+      return;
+    }
+    list.innerHTML='<li><p class="list-note" role="status">No deals match these filters right now. Here are today\'s best.</p></li>'+best.map(d=>d.category==='voucher'?cardVoucher(d):cardNormal(d)).join('');
+    ct.textContent=best.length+' deal'+(best.length!==1?'s':'');
+    toggleHotelNote(best);
     return;
   }
   list.innerHTML=arr.map(d=>d.category==='voucher'?cardVoucher(d):cardNormal(d)).join('');
   ct.textContent=arr.length+' deal'+(arr.length!==1?'s':'');
   toggleHotelNote(arr);
   injectSchema(arr);
+}
+
+/* Today's best deals for the active market (fallback for empty results). */
+function activeMkt_(){const b=document.querySelector('.curr-btn.active');return b?b.dataset.curr:'SGD';}
+function mktMatch_(d,mkt){return !mkt||mkt==='all'||d.market==='All'||d.market===mkt||String(d.market).indexOf(mkt)>-1;}
+function bestForMarket_(){
+  const m=activeMkt_();
+  return DEALS.filter(d=>mktMatch_(d,m)).sort((a,b)=>(b.discount_percent||0)-(a.discount_percent||0)).slice(0,30);
 }
 
 /* Show the indicative-price note only when hotel cards are on screen. */
@@ -1526,7 +1698,12 @@ function catMatch_(d, cat){
   return false;
 }
 
+/* Approximate SGD value of one unit, for the price slider only. */
+const FX_SGD={SGD:1,MYR:0.303,HKD:0.172,PHP:0.0233,THB:0.0392,TWD:0.0417,USD:1.33,EUR:1.45,GBP:1.70,JPY:0.0087,KRW:0.00097,CNY:0.185,IDR:0.000083,VND:0.000052,AUD:0.87,INR:0.0157};
+function toSGD_(v,cur){const r=FX_SGD[String(cur||'SGD').toUpperCase()];return r?v*r:v;}
+
 function runFilter(dest,mkt,maxSGD,otas){
+  if(typeof window.setListFocus_==='function') window.setListFocus_(null,true);
   let r=[...DEALS];
   /* Category pill */
   if(activeCat!=='all') r=r.filter(d=>catMatch_(d,activeCat));
@@ -1539,11 +1716,10 @@ function runFilter(dest,mkt,maxSGD,otas){
   if(mkt&&mkt!=='all') r=r.filter(d=>d.market==='All'||d.market===mkt||d.market.indexOf(mkt)>-1);
   /* OTA filter */
   if(otas&&otas.length>0) r=r.filter(d=>otas.includes(d.ota));
-  /* Max price (normalise MYR → SGD at 3.3 rate) */
+  /* Max price: normalise every currency to SGD (approximate rates) */
   r=r.filter(d=>{
     if(!d.discounted_price) return true;
-    const p=d.currency==='MYR'?d.discounted_price/3.3:d.discounted_price;
-    return p<=(maxSGD||2000);
+    return toSGD_(d.discounted_price,d.currency)<=(maxSGD||2000);
   });
   cur=r;
   render(r);
@@ -1570,7 +1746,7 @@ function applyFilters(){
 }
 
 function clearFilters(){
-  const dest=document.getElementById('f-dest'); if(dest) dest.value='';
+  const dest=document.getElementById('f-dest'); if(dest) dest.value='all';
   const mkt=document.getElementById('f-mkt');   if(mkt)  mkt.value='';
   const pr=document.getElementById('f-pr');     if(pr)   pr.value=2000;
   const prv=document.getElementById('f-pr-v');  if(prv)  prv.textContent='SGD 2,000';
@@ -1634,23 +1810,27 @@ document.querySelectorAll('.pill[data-dest]').forEach(el=>{
 
 /* ─── SEARCH ─── */
 function doSearch(e){
-  e.preventDefault();
-  const q=document.getElementById('q').value.toLowerCase().trim();
-  const cat=document.getElementById('scat')?.value||'all';
-  /* Sync category pill with #scat selection */
-  if(cat!=='all'){
-    document.querySelectorAll('.pill[data-cat]').forEach(x=>{
-      x.setAttribute('aria-selected','false');x.classList.remove('on');
-    });
-    const matchPill=document.querySelector('.pill[data-cat="'+cat+'"]');
-    if(matchPill){matchPill.setAttribute('aria-selected','true');matchPill.classList.add('on');}
-    activeCat=cat;
-  }
-  let r=[...DEALS];
-  if(q) r=r.filter(d=>d.title.toLowerCase().includes(q)||d.destination.toLowerCase().includes(q)||d.ota.toLowerCase().includes(q));
+  if(e&&e.preventDefault) e.preventDefault();
+  const q=(document.getElementById('q').value||'').toLowerCase().trim();
+  const cat=activeCat||'all';
+  const m=activeMkt_();
+  let r=DEALS.filter(d=>mktMatch_(d,m));
+  if(q) r=r.filter(d=>String(d.title).toLowerCase().includes(q)||String(d.destination).toLowerCase().includes(q)||String(d.ota).toLowerCase().includes(q)||String(d.applicable_for||'').toLowerCase().includes(q));
   if(cat!=='all') r=r.filter(d=>catMatch_(d,cat));
-  cur=r;render(r);
+  if(q&&!r.length&&typeof gtag==='function') gtag('event','list_search_empty',{query:q.slice(0,60)});
+  if(typeof setListFocus_==='function') setListFocus_(null);
+  cur=r;
+  if(q&&!r.length){
+    const best=bestForMarket_();
+    const list=document.getElementById('dl');
+    list.innerHTML='<li><p class="list-note" role="status">No live deals for &quot;'+esc(q)+'&quot; right now. Here are today\'s best.</p></li>'+best.map(d=>d.category==='voucher'?cardVoucher(d):cardNormal(d)).join('');
+    document.getElementById('dh-ct').textContent=best.length+' deal'+(best.length!==1?'s':'');
+    toggleHotelNote(best);
+    return;
+  }
+  render(r);
 }
+document.getElementById('q')?.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();doSearch();}});
 
 /* ─── MOBILE FILTER SHEET ─── */
 function openMF(){
@@ -1706,6 +1886,7 @@ function applyMF(){
 /* ─── TOAST ─── */
 let _tt;
 function showToast(msg){
+  if(window.__quiet) return;
   const t=document.getElementById('toast');
   document.getElementById('tmsg').textContent=msg;
   t.classList.add('on');clearTimeout(_tt);
@@ -1745,10 +1926,21 @@ function normaliseHotelDeal(h){
   };
 }
 
+/* Aviasales needs DDMM dates; the feed still sends DDMMYY (fix at source: Code.gs, Paket D) */
+function fixAviaLink_(l){
+  l = String(l || '');
+  if(l.indexOf('aviasales') < 0) return l;
+  const fix = u => u.replace(/(search\/[A-Z]{3}\d{4})\d{2}([A-Z]{3})/, '$1$2');
+  const m = l.match(/([?&]u=)([^&]+)/);
+  if(m){ let u; try{ u = decodeURIComponent(m[2]); }catch(_){ return l; } return l.replace(m[0], m[1] + encodeURIComponent(fix(u))); }
+  return fix(l);
+}
+
 /* ─── NORMALISE deal from pipeline → website field names ─── */
 function normaliseDeal(x){
   if(!x.link && x.affiliate_link) x.link = x.affiliate_link;
   if(!x.link) x.link = '#';
+  x.link = fixAviaLink_(x.link);
   if(x.discount_percent) x.discount_percent = parseInt(x.discount_percent)||0;
   if(x.original_price)   x.original_price   = parseFloat(x.original_price)||0;
   if(x.discounted_price) x.discounted_price  = parseFloat(x.discounted_price)||0;
@@ -1865,7 +2057,17 @@ async function init(){
                 : null;
       if(arr && arr.length){
         DEALS.length=0;
-        arr.forEach(x=>DEALS.push(normaliseDeal(x)));
+        /* Dedupe by link (6-hourly snapshots stack up, C12) and drop expired rows. */
+        const byLink={}, nowMs=Date.now();
+        arr.forEach(x=>{
+          const k=x.affiliate_link||x.link||x.id;
+          const vu=Date.parse(x.valid_until||'');
+          if(!isNaN(vu)&&vu<nowMs) return;
+          if(!byLink[k]||String(x.valid_until)>String(byLink[k].valid_until)) byLink[k]=x;
+        });
+        const fresh=Object.values(byLink);
+        FEEDS.flights=fresh.map(x=>Object.assign({},x));
+        fresh.forEach(x=>DEALS.push(normaliseDeal(x)));
       }
       if(raw.lastUpdated){
         const lu=document.getElementById('last-updated');
@@ -1889,6 +2091,7 @@ async function init(){
         for(let i=DEALS.length-1;i>=0;i--){
           if(DEALS[i].id && String(DEALS[i].id).startsWith('hotel-')) DEALS.splice(i,1);
         }
+        FEEDS.hotels=hotels.slice();
         hotels.forEach(h=>DEALS.push(normaliseHotelDeal(h)));
       }
     }
@@ -1899,6 +2102,7 @@ async function init(){
     if(voucherRes.status==='fulfilled' && voucherRes.value.ok){
       const vouchers=await voucherRes.value.json();
       if(Array.isArray(vouchers) && vouchers.length){
+        FEEDS.vouchers=vouchers.slice();
         /* Remove any previously merged vouchers (prevents duplication on re-init) */
         for(let i=DEALS.length-1;i>=0;i--){
           if(DEALS[i].id && String(DEALS[i].id).startsWith('voucher-')) DEALS.splice(i,1);
@@ -1918,15 +2122,30 @@ async function init(){
 
   cur=[...DEALS];
   render(DEALS);
-  const sn=document.getElementById('sn');
-  if(sn) sn.textContent=DEALS.length;
-  const smax=document.getElementById('smax');
-  if(smax){
-    const maxDisc=DEALS.reduce((m,d)=>Math.max(m,d.discount_percent||0),0);
-    smax.textContent=maxDisc>0?'Up to '+maxDisc+'% off':'-';
-  }
   buildOtaList();
   buildMarketDropdowns();
+  buildDestDropdowns_();
+  FEEDS.loaded=true;
+  /* Apply the visitor's market (stored, guessed or SGD) to the list, quietly. */
+  window.__quiet=true;
+  try{ if(typeof window.setCurr==='function') window.setCurr(window.TF?TF.market():'SGD'); }catch(_){}
+  window.__quiet=false;
+  /* Old category URLs: /?type=flight etc. */
+  try{
+    const t=new URLSearchParams(location.search).get('type');
+    const pill=t&&document.querySelector('.pill[data-cat="'+t.replace(/[^a-z]/g,'')+'"]');
+    if(pill&&t!=='all') pill.click();
+  }catch(_){}
+  if(window.TF) TF.onData();
+}
+
+/* Destination dropdowns built from the live data (flight city, hotel country). */
+function buildDestDropdowns_(){
+  const counts={};
+  DEALS.forEach(d=>{const k=d.destination;if(!k||k==='All Destinations')return;counts[k]=(counts[k]||0)+1;});
+  const keys=Object.keys(counts).sort();
+  const html='<option value="all">All Destinations</option>'+keys.map(k=>`<option value="${escAttr(k)}">${esc(k)} (${counts[k]})</option>`).join('');
+  ['f-dest','mf-dest'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=html;});
 }
 document.readyState==='loading'
   ?document.addEventListener('DOMContentLoaded',init)
@@ -2065,6 +2284,719 @@ document.addEventListener('click', function(e) {
   const d = document.getElementById('navVd');
   if (d && !d.contains(e.target)) d.classList.remove('open');
 });
+</script>
+<script>
+/* ═══════════════════════════════════════════════════════════
+   TRIP FINDER (Dec 2026) - spec: catavel-homepage-trip-finder-spec-v1.1
+   Where -> When -> Who -> Trip Kit. State lives in #trip= hash.
+   Every card: feed data first, deep-link fallback second. Never empty.
+   ═══════════════════════════════════════════════════════════ */
+(function(){
+'use strict';
+
+/* ─── Clock (tests may set window.__TF_NOW) ─── */
+function NOW(){ return window.__TF_NOW ? new Date(window.__TF_NOW) : new Date(); }
+function sod(d){ return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+function addDays(d, n){ const x = sod(d); x.setDate(x.getDate() + n); return x; }
+function pad(n){ return String(n).padStart(2, '0'); }
+function ymd(d){ return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+/* Aviasales date token: DDMM only (verified 1 Dec 2026; DDMMYY fails to launch the search) */
+function ddmm(d){ return pad(d.getDate()) + pad(d.getMonth() + 1); }
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const MONL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+function fmtD(d){ return d.getDate() + ' ' + MON[d.getMonth()]; }
+function money(cur, v){ return cur + ' ' + Math.round(v).toLocaleString('en'); }
+
+/* ─── Config ─── */
+const MKT = {
+  SGD: { city: 'Singapore',    iata: 'SIN', name: 'Singapore',       loc: 'en-SG', tg: 'CatavelSGTravelDeals', tgName: 'Singapore' },
+  MYR: { city: 'Kuala Lumpur', iata: 'KUL', name: 'Malaysia',        loc: 'en-MY', tg: 'CatavelMYTravelDeals', tgName: 'Malaysia' },
+  HKD: { city: 'Hong Kong',    iata: 'HKG', name: 'Hong Kong',       loc: 'en-HK', tg: 'CatavelHKTravelDeals', tgName: 'Hong Kong' },
+  PHP: { city: 'Manila',       iata: 'MNL', name: 'the Philippines', loc: 'en-PH', tg: 'CatavelPHTravelDeals', tgName: 'Philippines' }
+};
+/* Agoda city IDs: catavel-agoda-hotel-pipeline-v1 §4 (Singapore 4064: verify manually). */
+const CITY = {
+  'Tokyo':     { iata: 'TYO', agoda: 5085,  klook: 'c28-tokyo' },
+  'Osaka':     { iata: 'OSA', agoda: 9590,  klook: 'c29-osaka' },
+  'Seoul':     { iata: 'SEL', agoda: 14690, klook: 'c13-seoul' },
+  'Bangkok':   { iata: 'BKK', agoda: 9395,  klook: 'c4-bangkok' },
+  'Hong Kong': { iata: 'HKG', agoda: 16808, klook: 'c2-hong-kong' },
+  'Bali':      { iata: 'DPS', agoda: 17193, klook: 'c8-bali' },
+  'Singapore': { iata: 'SIN', agoda: 4064,  klook: 'c6-singapore' }
+};
+const DEST = {
+  'japan':     { label: 'Japan',     city: 'Tokyo',     cities: ['Tokyo','Osaka'], re: /japan|tokyo|osaka|kyoto|hokkaido|okinawa|\bUSJ\b/i,
+                 guides: [['/blog/japan-itinerary-7-days/','Japan itinerary, 7 days'],['/blog/japan-travel-planner/','Japan travel planner: what to book and when'],['/destinations/tokyo/','Tokyo deals']] },
+  'korea':     { label: 'Korea',     city: 'Seoul',     cities: ['Seoul'], re: /korea|seoul|busan|jeju/i,
+                 guides: [['/blog/south-korea-itinerary-7-days/','South Korea itinerary, 7 days']] },
+  'thailand':  { label: 'Thailand',  city: 'Bangkok',   cities: ['Bangkok'], re: /thailand|bangkok/i,
+                 guides: [['/blog/things-to-do-in-bangkok-on-a-budget/','Things to do in Bangkok on a budget'],['/blog/thailand-travel-budget-guide/','Thailand travel budget guide'],['/destinations/bangkok/','Bangkok deals']] },
+  'hong-kong': { label: 'Hong Kong', city: 'Hong Kong', cities: ['Hong Kong'], re: /hong kong/i,
+                 guides: [['/blog/hong-kong-travel-tips/','Hong Kong travel tips for first-timers'],['/destinations/hong-kong/','Hong Kong deals']] },
+  'bali':      { label: 'Bali',      city: 'Bali',      cities: ['Bali','Denpasar'], re: /\bbali\b|denpasar/i,
+                 guides: [['/blog/singapore-to-bali-cheap-flights-guide/','Singapore to Bali cheap flights guide'],['/destinations/bali/','Bali deals']] },
+  'singapore': { label: 'Singapore', city: 'Singapore', cities: ['Singapore'], re: /singapore|sentosa|mandai/i,
+                 guides: [['/destinations/singapore/','Singapore deals'],['/blog/best-weekend-getaways-from-singapore/','Weekend getaways from Singapore']] }
+};
+const ORDER = ['japan','korea','thailand','hong-kong','bali','singapore'];
+const CHIP_HREF = { 'japan': '/destinations/tokyo/', 'korea': '/blog/south-korea-itinerary-7-days/', 'thailand': '/destinations/bangkok/',
+  'hong-kong': '/destinations/hong-kong/', 'bali': '/destinations/bali/', 'singapore': '/destinations/singapore/', 'any': '/destinations/' };
+const AFF = 'target="_blank" rel="nofollow noopener sponsored"';
+const AIRALO = 'https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click';
+
+/* ─── Small helpers ─── */
+const $ = id => document.getElementById(id);
+function h(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function ga(name, p){ try{ if(typeof gtag === 'function') gtag('event', name, p || {}); }catch(_){} }
+function lsGet(k){ try{ return localStorage.getItem(k); }catch(_){ return null; } }
+function lsSet(k, v){ try{ localStorage.setItem(k, v); }catch(_){} }
+function plural(n, w){ return n + ' ' + w + (n === 1 ? '' : 's'); }
+function whoText(a, c){ return plural(a, 'adult') + (c ? ', ' + plural(c, c === 1 ? 'kid' : 'kid') : ''); }
+function feeds(){ return (typeof FEEDS !== 'undefined') ? FEEDS : { flights: [], hotels: [], vouchers: [], loaded: true }; }
+
+/* ─── Market ─── */
+let MK = null;
+function guessMarket(){
+  const st = lsGet('catavel_mkt');
+  if(st && MKT[st]) return st;
+  let tz = '';
+  try{ tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; }catch(_){}
+  if(tz === 'Asia/Kuala_Lumpur' || tz === 'Asia/Kuching') return 'MYR';
+  if(tz === 'Asia/Hong_Kong') return 'HKD';
+  if(tz === 'Asia/Manila') return 'PHP';
+  return 'SGD';
+}
+function market(){ if(!MK) MK = guessMarket(); return MK; }
+
+/* ─── Link builders (catavel-reference §3) ─── */
+function pax(a, c){ return String(a) + (c ? String(c) : ''); }
+function aviaUrl(o, ci, d, co, a, c){
+  const inner = 'https://www.aviasales.com/search/' + o + ddmm(ci) + d + (co ? ddmm(co) : '') + pax(a, c);
+  return 'https://tp.media/r?marker=709139&trs=505880&p=4114&u=' + encodeURIComponent(inner);
+}
+function agodaUrl(city, ci, co, a, c, mkt){
+  const C = CITY[city];
+  const rooms = Math.max(1, Math.ceil(a / 2));
+  return 'https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=' + C.agoda +
+    '&checkin=' + ymd(ci) + '&checkout=' + ymd(co) + '&NumberofAdults=' + a + '&NumberofChildren=' + c +
+    (c ? '&childages=' + Array(c).fill(6).join(',') : '') + '&Rooms=' + rooms + '&currency=' + mkt;
+}
+function klookUrl(city, mkt){
+  return 'https://affiliate.klook.com/redirect?aid=115333&k_site=' +
+    encodeURIComponent('https://www.klook.com/' + MKT[mkt].loc + '/destination/' + CITY[city].klook + '/1-things-to-do/');
+}
+function tgUrl(mkt){ return 'https://t.me/' + MKT[mkt].tg; }
+
+/* ─── Feed flights (deduped + unexpired in init) ─── */
+function parseFlights(){
+  const today = sod(NOW());
+  const out = [];
+  (feeds().flights || []).forEach(f => {
+    const link = String(f.affiliate_link || f.link || '');
+    let inner = link;
+    const m0 = link.match(/[?&]u=([^&]+)/);
+    if(m0){ try{ inner = decodeURIComponent(m0[1]); }catch(_){ inner = m0[1]; } }
+    const m = inner.match(/search\/([A-Z]{3})(\d{4}|\d{6})([A-Z]{3})(\d*)$/);
+    if(!m) return;
+    const dd = +m[2].slice(0, 2), mm = +m[2].slice(2, 4);
+    let d;
+    if(m[2].length === 6) d = new Date(2000 + (+m[2].slice(4, 6)), mm - 1, dd);
+    else {
+      d = new Date(today.getFullYear(), mm - 1, dd);
+      if(d < addDays(today, -1)) d = new Date(today.getFullYear() + 1, mm - 1, dd);
+    }
+    if(d < addDays(today, 1)) return;                       /* departs today or earlier: skip */
+    const vu = Date.parse(f.valid_until || '');
+    if(!isNaN(vu) && vu < NOW().getTime()) return;
+    const price = parseFloat(f.discounted_price);
+    if(!(price > 0)) return;
+    out.push({ origin: f.origin, dest: f.destination, date: d, price: price, cur: f.currency || '',
+               link: link, inner: inner });
+  });
+  return out;
+}
+function flightLink(f, a, c){
+  /* rewrite the passenger digits of a one-way feed link */
+  const inner2 = f.inner.replace(/search\/([A-Z]{3})(\d{4})(?:\d{2})?([A-Z]{3})\d*$/, 'search/$1$2$3' + pax(a, c));
+  if(/[?&]u=/.test(f.link)) return f.link.replace(/([?&]u=)[^&]+/, '$1' + encodeURIComponent(inner2));
+  return inner2;
+}
+
+/* ─── Vouchers: blog live-block selection rules (seo doc §2.2) ─── */
+const CJK = /[぀-ヿ㐀-鿿가-힯฀-๿]/;
+const HINT = { SGD: /S\$|\bSGD\b/, MYR: /\bRM\s?\d|\bMYR\b/, HKD: /HK\$|\bHKD\b/, PHP: /\bPHP\b|₱/ };
+const OTHER = /\bTHB\b|฿|\bAED\b|\bEUR\b|€|\bGBP\b|£|UK rail|\bIDR\b|\bRp\s?\d/;
+const NOCODE = /^(|no code needed|no code - via link)$/i;
+function vMarkets(v){ return String(v.market || 'ALL').split(',').map(x => x.trim().toUpperCase()).filter(Boolean); }
+function usableCodes(mkt){
+  const today = ymd(sod(NOW()));
+  return (feeds().vouchers || []).filter(v => {
+    if(String(v.status || v.Status || 'active').toLowerCase() !== 'active') return false;
+    const vu = String(v.valid_until || '');
+    if(vu && vu < today) return false;
+    const ms = vMarkets(v);
+    if(!(ms.includes(mkt) || ms.includes('ALL'))) return false;
+    const txt = String(v.description || '') + ' ' + String(v.applicable_for || '');
+    if(CJK.test(txt)) return false;
+    for(const k in HINT){ if(k !== mkt && HINT[k].test(txt)) return false; }
+    if(OTHER.test(txt)) return false;
+    return true;
+  });
+}
+function discNum(v){ const m = String(v.discount || '').match(/(\d+(?:\.\d+)?)/); return m ? parseFloat(m[1]) : 0; }
+function rankCodes(list, mkt, re){
+  const grp = v => { const ms = vMarkets(v); if(ms.includes(mkt)) return 0; return v.ota === 'Klook' ? 2 : 1; };
+  const txt = v => String(v.description || '') + ' ' + String(v.applicable_for || '');
+  return list.slice().sort((a, b) =>
+    (grp(a) - grp(b)) ||
+    ((re && re.test(txt(b)) ? 1 : 0) - (re && re.test(txt(a)) ? 1 : 0)) ||
+    ((NOCODE.test(String(a.promo_code || '').trim()) ? 1 : 0) - (NOCODE.test(String(b.promo_code || '').trim()) ? 1 : 0)) ||
+    (discNum(b) - discNum(a)));
+}
+function validity(vu){
+  vu = String(vu || '').trim();
+  if(/^\d{4}-\d{2}-\d{2}$/.test(vu)) return ' · Ends ' + h(fmtD(new Date(vu + 'T00:00:00')));
+  if(vu) return ' · Valid ' + h(vu.replace(/day\(s\)/, 'days'));
+  return '';
+}
+function vLink(v){ const l = String(v.affiliate_link || '#'); return (typeof withAgodaCid_ === 'function') ? withAgodaCid_(l) : l; }
+
+/* ─── State / hash ─── */
+let S = { dest: null, when: null, a: null, c: null };
+let EDIT = null;           /* 'dest' | 'when' | 'who' while changing one answer from the kit */
+let WHO_PICK = null;       /* 'family' | 'group' while the stepper is open */
+let busy = false, userAct = false, lastKitKey = '';
+
+function monthOk(when){
+  if(when === 'ns') return 'ns';
+  const m = /^(\d{4})-(\d{2})$/.exec(when || '');
+  if(!m) return null;
+  const y = +m[1], mo = +m[2] - 1;
+  if(mo < 0 || mo > 11) return null;
+  const t = sod(NOW());
+  const first = new Date(t.getFullYear(), t.getMonth(), 1);
+  const sel = new Date(y, mo, 1);
+  if(sel < first) return 'ns';                               /* past month: flexible */
+  if(sel.getFullYear() * 12 + sel.getMonth() > first.getFullYear() * 12 + first.getMonth() + 18) return null;
+  return y + '-' + pad(mo + 1);
+}
+function parseHash(raw){
+  const hs = raw == null ? location.hash : raw;
+  if(!hs || hs.indexOf('#trip=') !== 0) return null;
+  const parts = decodeURIComponent(hs.slice(6)).split('_');
+  const st = { dest: null, when: null, a: null, c: null };
+  if(!(DEST[parts[0]] || parts[0] === 'any')) return { dest: null, when: null, a: null, c: null };
+  st.dest = parts[0];
+  if(parts[1]){ const w = monthOk(parts[1]); if(!w) return { dest: st.dest, when: null, a: null, c: null }; st.when = w; }
+  if(parts[2]){
+    const m = /^(\d)a(\d)c$/.exec(parts[2]);
+    if(m && +m[1] >= 1 && +m[2] <= 6){ st.a = +m[1]; st.c = +m[2]; }
+  }
+  return st;
+}
+function encode(st){
+  let s = st.dest || '';
+  if(st.dest && st.when) s += '_' + st.when;
+  if(st.dest && st.when && st.a) s += '_' + st.a + 'a' + (st.c || 0) + 'c';
+  return s;
+}
+function setHash(st){
+  const e = encode(st);
+  EDIT = null; WHO_PICK = null;
+  if(e){
+    if(location.hash !== '#trip=' + e) location.hash = 'trip=' + e;
+    else renderAll();
+  } else {
+    try{ history.pushState(null, '', location.pathname + location.search); }catch(_){ location.hash = ''; }
+    S = { dest: null, when: null, a: null, c: null };
+    renderAll();
+  }
+}
+function lock(){ busy = true; setTimeout(() => { busy = false; }, 200); }
+
+/* ─── Month options ─── */
+function monthOptions(){
+  const t = sod(NOW());
+  const dim = new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate();
+  const skipThis = (dim - t.getDate()) < 10;
+  const out = [];
+  for(let i = skipThis ? 1 : 0; out.length < 6; i++){
+    const d = new Date(t.getFullYear(), t.getMonth() + i, 1);
+    const key = d.getFullYear() + '-' + pad(d.getMonth() + 1);
+    let label = MON[d.getMonth()] + (d.getFullYear() !== t.getFullYear() ? ' ' + d.getFullYear() : '');
+    let small = '';
+    if(i === 0){ small = MONL[d.getMonth()]; label = 'This month'; }
+    else if(i === 1){ small = MONL[d.getMonth()] + (d.getFullYear() !== t.getFullYear() ? ' ' + d.getFullYear() : ''); label = 'Next month'; }
+    out.push({ key: key, label: label, small: small });
+  }
+  return out;
+}
+function whenText(w){
+  if(w === 'ns') return 'Flexible dates';
+  const m = /^(\d{4})-(\d{2})$/.exec(w || ''); if(!m) return '';
+  return MON[+m[2] - 1] + ' ' + m[1];
+}
+
+/* ─── Trip computation (spec §3.2, §3.6) ─── */
+function buildTrip(st){
+  const mkt = market(), M = MKT[mkt], D = DEST[st.dest];
+  const today = sod(NOW());
+  const all = parseFlights().filter(f => f.origin === M.city);
+  let flight = null, city = D.city, ci, example = false;
+  let cand = all.filter(f => D.cities.indexOf(f.dest) > -1 && CITY[f.dest]);
+  if(st.when === 'ns') cand = cand.filter(f => f.date >= addDays(today, 3));
+  else {
+    const m = /^(\d{4})-(\d{2})$/.exec(st.when);
+    cand = cand.filter(f => f.date.getFullYear() === +m[1] && f.date.getMonth() === +m[2] - 1);
+  }
+  if(cand.length){ cand.sort((a, b) => a.price - b.price); flight = cand[0]; city = flight.dest; ci = sod(flight.date); }
+  else if(st.when === 'ns'){ ci = addDays(today, 30); example = true; }
+  else {
+    const m = /^(\d{4})-(\d{2})$/.exec(st.when);
+    ci = new Date(+m[1], +m[2] - 1, 15);
+    const min = addDays(today, 7);
+    if(ci < min) ci = min;
+  }
+  const co = addDays(ci, 3);
+  const stay = CITY[city].iata === M.iata;
+  /* Feed hotels: SGD market only, same city, stay inside the trip window */
+  let hotels = [];
+  if(mkt === 'SGD'){
+    hotels = (feeds().hotels || []).filter(x => x.city === city && x.stay_start && x.stay_start >= ymd(ci) && x.stay_start < ymd(co) && parseFloat(x.deal_price) > 0)
+      .sort((a, b) => (parseInt(b.discount_percent) || 0) - (parseInt(a.discount_percent) || 0)).slice(0, 2);
+  }
+  const codes = rankCodes(usableCodes(mkt), mkt, D.re);
+  return { mkt, M, D, city, flight, ci, co, example, stay, hotels, codes };
+}
+
+/* ─── Render: steps ─── */
+function setTop(q, step){
+  $('tf-q').textContent = q;
+  const dots = $('tf-dots').children;
+  for(let i = 0; i < dots.length; i++) dots[i].classList.toggle('on', step === 4 ? true : i < step);
+  $('tf-back').hidden = (step === 1 && !EDIT);
+  $('tf-skip').hidden = (step === 4);
+}
+function destChips(){
+  const sel = EDIT === 'dest' ? S.dest : null;
+  return '<div class="tf-chips">' + ORDER.map(k =>
+    '<a class="tf-chip' + (sel === k ? ' on' : '') + '" href="' + CHIP_HREF[k] + '" data-dest="' + k + '">' + h(DEST[k].label) + '</a>').join('') +
+    '<a class="tf-chip tf-chip-ns' + (sel === 'any' ? ' on' : '') + '" href="' + CHIP_HREF.any + '" data-dest="any">Not sure yet</a></div>';
+}
+function renderStep1(){
+  setTop('Where are you going next?', 1);
+  $('tf-body').innerHTML = destChips();
+  announce('Question 1 of 3: where are you going next?');
+  showWelcome();
+}
+function renderStep2(){
+  setTop('When are you going?', 2);
+  const opts = monthOptions();
+  $('tf-body').innerHTML = '<div class="tf-chips">' + opts.map(o =>
+    '<button type="button" class="tf-chip' + (S.when === o.key ? ' on' : '') + '" data-when="' + o.key + '"><span>' + h(o.label) + (o.small ? '<small>' + h(o.small) + '</small>' : '') + '</span></button>').join('') +
+    '<button type="button" class="tf-chip tf-chip-ns' + (S.when === 'ns' ? ' on' : '') + '" data-when="ns">Not sure</button></div>';
+  announce('Question 2 of 3: when are you going?');
+}
+function renderStep3(){
+  setTop("Who's coming along?", 3);
+  const cur = S.a ? (S.c ? 'family' : (S.a === 1 ? 'solo' : (S.a === 2 ? 'couple' : 'group'))) : null;
+  let html = '<div class="tf-chips">' +
+    chip('solo', 'Solo', '1 adult', cur) + chip('couple', 'Couple', '2 adults', cur) +
+    chip('family', 'Family', 'adults + kids', cur) + chip('group', 'Group', '3+ adults', cur) + '</div>';
+  if(WHO_PICK){
+    const a0 = S.a && cur === WHO_PICK ? S.a : (WHO_PICK === 'family' ? 2 : 4);
+    const c0 = S.a && cur === WHO_PICK ? S.c : (WHO_PICK === 'family' ? 1 : 0);
+    html += '<div class="tf-step"><label>Adults <select id="tf-a">' + range(1, 9).map(n => '<option' + (n === a0 ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></label>' +
+      '<label>Kids <select id="tf-c">' + range(0, 6).map(n => '<option' + (n === c0 ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></label></div>' +
+      '<button type="button" class="tf-btn" id="tf-go">Show my trip</button>';
+  }
+  $('tf-body').innerHTML = html;
+  announce('Question 3 of 3: who is coming along?');
+  function chip(k, l, sm, c){ return '<button type="button" class="tf-chip' + ((c === k || WHO_PICK === k) ? ' on' : '') + '" data-who="' + k + '"><span>' + l + '<small>' + sm + '</small></span></button>'; }
+}
+function range(a, b){ const o = []; for(let i = a; i <= b; i++) o.push(i); return o; }
+function announce(t){ $('tf-live').textContent = t; }
+
+/* ─── Render: Trip Kit ─── */
+function summary(){
+  return '<div class="tf-sum">' +
+    '<button type="button" data-edit="dest" aria-label="Change destination">' + h(S.dest === 'any' ? 'Not sure yet' : DEST[S.dest].label) + ' ✎</button>' +
+    '<button type="button" data-edit="when" aria-label="Change dates">' + h(whenText(S.when)) + ' ✎</button>' +
+    '<button type="button" data-edit="who" aria-label="Change travellers">' + h(whoText(S.a, S.c)) + ' ✎</button></div>';
+}
+function card(title, inner, wide){ return '<div class="tf-card' + (wide ? ' tf-wide' : '') + '"><h3>' + h(title) + '</h3>' + inner + '</div>'; }
+
+function renderKit(){
+  const T = buildTrip(S);
+  const { mkt, M, D, city, flight, ci, co, example, stay, hotels, codes } = T;
+  const a = S.a, c = S.c;
+  setTop('Your trip kit', 4);
+  const cards = [];
+
+  /* 1. Flights */
+  if(!stay){
+    if(flight){
+      cards.push(card('Flights',
+        '<p class="tf-l">' + h(M.city) + ' to ' + h(city) + ', ' + fmtD(flight.date) + '</p>' +
+        '<p class="tf-p">' + h(money(flight.cur, flight.price)) + '</p>' +
+        '<p class="tf-m">One-way, per person. Cheapest fare in our live feed for your dates.</p>' +
+        '<a class="tf-cta" href="' + h(flightLink(flight, a, c)) + '" ' + AFF + ' data-kc="flight" data-src="feed">See this flight</a>' +
+        '<a class="tf-lnk" href="' + h(aviaUrl(M.iata, ci, CITY[city].iata, co, a, c)) + '" ' + AFF + ' data-kc="flight" data-src="fallback">Or search return flights</a>'));
+    } else {
+      cards.push(card('Flights',
+        '<p class="tf-l">' + h(M.city) + ' to ' + h(city) + '</p>' +
+        '<p class="tf-m">Return trip, ' + fmtD(ci) + ' to ' + fmtD(co) + ', ' + h(whoText(a, c)) + '.' + (example ? ' Example dates, change them on Aviasales.' : '') + '</p>' +
+        '<a class="tf-cta" href="' + h(aviaUrl(M.iata, ci, CITY[city].iata, co, a, c)) + '" ' + AFF + ' data-kc="flight" data-src="fallback">Search flights</a>'));
+    }
+  }
+
+  /* 2. Hotels */
+  let hHtml = '';
+  hotels.forEach(x => {
+    const url = (typeof withAgodaCid_ === 'function') ? withAgodaCid_(x.url) : x.url;
+    const orig = parseFloat(x.original_price) || 0, deal = parseFloat(x.deal_price) || 0;
+    hHtml += '<div class="tf-row"><p class="tf-l">' + h(x.name) + (x.stars ? ' <span class="tf-m">' + h(x.stars) + '★</span>' : '') + '</p>' +
+      '<p class="tf-p">' + h(money(x.currency || 'SGD', deal)) + (orig > deal ? ' <s>' + h(money(x.currency || 'SGD', orig)) + '</s>' : '') + ' <span class="tf-m">per night</span></p>' +
+      '<p class="tf-note">Indicative price for 2 adults, 1 night from ' + h(fmtD(new Date(x.stay_start + 'T00:00:00'))) + '. Final price shows on Agoda.</p>' +
+      '<a class="tf-lnk" href="' + h(url) + '" ' + AFF + ' data-kc="hotel" data-src="feed">See this hotel on Agoda</a></div>';
+  });
+  hHtml += '<p class="tf-m">' + fmtD(ci) + ' to ' + fmtD(co) + ', ' + h(whoText(a, c)) + '.' + (c ? " Change kids' ages on Agoda." : '') + (example ? ' Example dates, change them on Agoda.' : '') + '</p>' +
+    '<a class="tf-cta' + (hotels.length ? ' tf-alt' : '') + '" href="' + h(agodaUrl(city, ci, co, a, c, mkt)) + '" ' + AFF + ' data-kc="hotel" data-src="fallback">Search ' + h(city) + ' hotels</a>';
+  cards.push(card(stay ? 'Staycation hotels' : 'Hotels in ' + city, hHtml));
+
+  /* 3. Things to do */
+  cards.push(card('Things to do',
+    '<p class="tf-l">Tours, tickets and passes in ' + h(city) + '</p>' +
+    '<p class="tf-m">Book ahead on Klook, often with instant confirmation.</p>' +
+    '<a class="tf-cta" href="' + h(klookUrl(city, mkt)) + '" ' + AFF + ' data-kc="activity" data-src="fallback">Browse activities</a>'));
+
+  if(!stay){
+  /* 5. Plan it */
+  cards.push(card('Plan it', D.guides.map(g => '<a class="tf-lnk" href="' + g[0] + '" data-kc="guide" data-src="feed">' + h(g[1]) + '</a>').join('')));
+
+  /* 4. Promo codes */
+  let cHtml = '';
+  if(codes.length){
+    codes.slice(0, 8).forEach((v, i) => {
+      const code = String(v.promo_code || '').trim();
+      const noCode = NOCODE.test(code);
+      const tcs = String(v.tcs || '').replace(/\s+/g, ' ').trim();
+      cHtml += '<div class="tf-row"' + (i >= 3 ? ' data-more hidden' : '') + '>' +
+        '<p class="tf-l">' + h(v.description || (v.ota + ' promo')) + '</p>' +
+        '<p class="tf-m">' + h(v.ota) + validity(v.valid_until) + '</p>' +
+        '<div class="tf-code">' + (noCode ? '<span class="tf-m">No code needed</span>' :
+          '<b>' + h(code) + '</b><button type="button" data-code="' + h(code) + '" data-ota="' + h(v.ota) + '">Copy</button>') +
+        '<a href="' + h(vLink(v)) + '" ' + AFF + ' data-kc="code" data-src="feed">Get deal</a></div>' +
+        (tcs ? '<p class="tf-tcs">T&amp;Cs: ' + h(tcs.length > 180 ? tcs.slice(0, 177).replace(/\s+\S*$/, '') + '...' : tcs) + '</p>' : '') + '</div>';
+    });
+    if(codes.length > 3) cHtml += '<button type="button" class="tf-more" data-more-btn>Show more codes</button>';
+  } else {
+    cHtml = '<p class="tf-m">No working codes for ' + h(M.name) + ' in our feed right now.</p>' +
+      '<a class="tf-cta tf-alt" href="' + h(tgUrl(mkt)) + '" target="_blank" rel="noopener noreferrer" data-kc="telegram" data-src="fallback">Get fresh codes on Telegram</a>';
+  }
+  cards.push(card(codes.length ? 'Promo codes for this trip' : 'Promo codes', cHtml, true));
+
+  /* 6. Essentials */
+  cards.push(card('Essentials',
+    '<p class="tf-l">Mobile data for ' + h(D.label) + '</p><p class="tf-m">Set up an eSIM before you fly.</p>' +
+    '<a class="tf-cta tf-alt" href="' + AIRALO + '" ' + AFF + ' data-kc="esim" data-src="fallback">Get an eSIM with Airalo</a>'));
+
+  /* 7. Telegram */
+  cards.push(card('Deal alerts',
+    '<p class="tf-l">Get daily ' + h(M.tgName) + ' travel deals on Telegram</p><p class="tf-m">Free. Leave anytime.</p>' +
+    '<a class="tf-cta tf-alt" href="' + h(tgUrl(mkt)) + '" target="_blank" rel="noopener noreferrer" data-kc="telegram" data-src="fallback">Join on Telegram</a>', stay));
+
+  } else {
+  /* 4. Promo codes */
+  let cHtml = '';
+  if(codes.length){
+    codes.slice(0, 8).forEach((v, i) => {
+      const code = String(v.promo_code || '').trim();
+      const noCode = NOCODE.test(code);
+      const tcs = String(v.tcs || '').replace(/\s+/g, ' ').trim();
+      cHtml += '<div class="tf-row"' + (i >= 3 ? ' data-more hidden' : '') + '>' +
+        '<p class="tf-l">' + h(v.description || (v.ota + ' promo')) + '</p>' +
+        '<p class="tf-m">' + h(v.ota) + validity(v.valid_until) + '</p>' +
+        '<div class="tf-code">' + (noCode ? '<span class="tf-m">No code needed</span>' :
+          '<b>' + h(code) + '</b><button type="button" data-code="' + h(code) + '" data-ota="' + h(v.ota) + '">Copy</button>') +
+        '<a href="' + h(vLink(v)) + '" ' + AFF + ' data-kc="code" data-src="feed">Get deal</a></div>' +
+        (tcs ? '<p class="tf-tcs">T&amp;Cs: ' + h(tcs.length > 180 ? tcs.slice(0, 177).replace(/\s+\S*$/, '') + '...' : tcs) + '</p>' : '') + '</div>';
+    });
+    if(codes.length > 3) cHtml += '<button type="button" class="tf-more" data-more-btn>Show more codes</button>';
+  } else {
+    cHtml = '<p class="tf-m">No working codes for ' + h(M.name) + ' in our feed right now.</p>' +
+      '<a class="tf-cta tf-alt" href="' + h(tgUrl(mkt)) + '" target="_blank" rel="noopener noreferrer" data-kc="telegram" data-src="fallback">Get fresh codes on Telegram</a>';
+  }
+  cards.push(card(codes.length ? 'Promo codes for this trip' : 'Promo codes', cHtml, true));
+
+  /* 5. Plan it */
+  cards.push(card('Plan it', D.guides.map(g => '<a class="tf-lnk" href="' + g[0] + '" data-kc="guide" data-src="feed">' + h(g[1]) + '</a>').join('')));
+
+  /* 6. Essentials */
+  cards.push(card('Essentials',
+    '<p class="tf-l">Mobile data for ' + h(D.label) + '</p><p class="tf-m">Set up an eSIM before you fly.</p>' +
+    '<a class="tf-cta tf-alt" href="' + AIRALO + '" ' + AFF + ' data-kc="esim" data-src="fallback">Get an eSIM with Airalo</a>'));
+
+  /* 7. Telegram */
+  cards.push(card('Deal alerts',
+    '<p class="tf-l">Get daily ' + h(M.tgName) + ' travel deals on Telegram</p><p class="tf-m">Free. Leave anytime.</p>' +
+    '<a class="tf-cta tf-alt" href="' + h(tgUrl(mkt)) + '" target="_blank" rel="noopener noreferrer" data-kc="telegram" data-src="fallback">Join on Telegram</a>', stay));
+
+  }
+  /* Headline + real "from" prices only */
+  const parts = [];
+  if(flight) parts.push('Flights from ' + money(flight.cur, flight.price) + ' one-way');
+  if(hotels.length){ const mn = Math.min.apply(null, hotels.map(x => parseFloat(x.deal_price))); parts.push('Hotels from ' + money(hotels[0].currency || 'SGD', mn) + '/night'); }
+  if(codes.length) parts.push(plural(codes.length, 'promo code'));
+  const title = stay ? 'Your ' + D.label + ' staycation kit is ready.' : 'Your ' + D.label + ' trip kit is ready.';
+  $('tf-body').innerHTML = '<div class="tf-kit-h">' + summary() + '</div>' +
+    '<h3 class="tf-kit-t" id="tf-kt" tabindex="-1">' + h(title) + '</h3>' +
+    (parts.length ? '<p class="tf-prices">' + h(parts.join(' · ')) + '</p>' : '<p class="tf-prices">Everything for your trip in one place.</p>') +
+    '<div class="tf-grid">' + cards.join('') + '</div>';
+  announce(title);
+  const key = encode(S) + '|' + mkt;
+  if(key !== lastKitKey){
+    lastKitKey = key;
+    ga('kit_view', { destination: S.dest, market: mkt, cards_from_feed: (flight ? 1 : 0) + (hotels.length ? 1 : 0) + (codes.length ? 1 : 0) });
+  }
+  lsSet('catavel_trip', encode(S));
+}
+
+/* ─── Render: Not sure yet (spec §3.5) ─── */
+function renderNotSure(){
+  const mkt = market(), M = MKT[mkt];
+  const today = sod(NOW());
+  setTop('Trip ideas from ' + M.city, 4);
+  let fl = parseFlights().filter(f => f.origin === M.city);
+  if(S.when === 'ns') fl = fl.filter(f => f.date >= addDays(today, 3));
+  else { const m = /^(\d{4})-(\d{2})$/.exec(S.when); fl = fl.filter(f => f.date.getFullYear() === +m[1] && f.date.getMonth() === +m[2] - 1); }
+  fl.sort((x, y) => x.price - y.price);
+  let html = '<div class="tf-kit-h">' + summary() + '</div><h3 class="tf-kit-t" id="tf-kt" tabindex="-1">Trip ideas from ' + h(M.city) + '</h3>';
+  if(fl.length){
+    html += '<p class="tf-prices">Cheapest flights in our live feed' + (S.when === 'ns' ? '' : ' for ' + h(whenText(S.when))) + '. One-way, per person.</p><div class="tf-grid">' +
+      fl.slice(0, 6).map(f => card('Flight deal',
+        '<p class="tf-l">' + h(M.city) + ' to ' + h(f.dest) + ', ' + fmtD(f.date) + '</p><p class="tf-p">' + h(money(f.cur, f.price)) + '</p>' +
+        '<a class="tf-cta" href="' + h(flightLink(f, S.a, S.c)) + '" ' + AFF + ' data-ns="flight_deal">See this flight</a>')).join('') + '</div>';
+    html += '<p class="tf-prices" style="margin-top:14px">Or pick a destination for a full trip kit:</p>';
+  } else {
+    html += '<p class="tf-prices">Pick a destination and we will build your trip kit, with flights from ' + h(M.city) + '.</p>';
+  }
+  const all = parseFlights().filter(f => f.origin === M.city);
+  html += '<div class="tf-tiles">' + ORDER.map(k => {
+    const D = DEST[k];
+    const isHome = CITY[D.city].iata === M.iata;
+    let sub = isHome ? 'Staycation ideas' : 'Search flights from ' + M.city;
+    const ff = all.filter(f => D.cities.indexOf(f.dest) > -1 && (S.when === 'ns' ? f.date >= addDays(today, 3) : (() => { const m = /^(\d{4})-(\d{2})$/.exec(S.when); return f.date.getFullYear() === +m[1] && f.date.getMonth() === +m[2] - 1; })())).sort((x, y) => x.price - y.price);
+    if(ff.length && !isHome) sub = 'Flights from ' + money(ff[0].cur, ff[0].price);
+    return '<button type="button" class="tf-tile" data-tile="' + k + '"><b>' + h(D.label) + '</b><span>' + h(sub) + '</span></button>';
+  }).join('') + '</div>';
+  $('tf-body').innerHTML = html;
+  announce('Trip ideas from ' + M.city);
+}
+
+/* ─── Main render ─── */
+function renderAll(){
+  const st = parseHash();
+  S = st || { dest: null, when: null, a: null, c: null };
+  if(EDIT === 'dest') return renderStep1();
+  if(EDIT === 'when') return renderStep2();
+  if(EDIT === 'who') return renderStep3();
+  if(!S.dest) renderStep1();
+  else if(!S.when) renderStep2();
+  else if(!S.a) renderStep3();
+  else if(!feeds().loaded) { setTop('Building your trip kit...', 4); $('tf-body').innerHTML = '<p class="tf-prices">Loading live deals...</p>'; }
+  else if(S.dest === 'any') renderNotSure();
+  else renderKit();
+  hideWelcomeIfBusy();
+  updateHero();
+  if(feeds().loaded && typeof window.setListFocus_ === 'function') window.setListFocus_(S.dest || null);
+  if(userAct){
+    userAct = false;
+    const target = $('tf-kt') || $('tf-q');
+    try{ target.focus({ preventScroll: true }); }catch(_){}
+    const box = $('tf').getBoundingClientRect();
+    if(box.top < 0 || box.top > window.innerHeight * 0.6) $('tf').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+function hideWelcomeIfBusy(){ if(S.dest) $('tf-welcome').hidden = true; }
+
+/* ─── Welcome back (localStorage) ─── */
+function showWelcome(){
+  const el = $('tf-welcome');
+  el.hidden = true;
+  if(EDIT) return;
+  const saved = lsGet('catavel_trip');
+  const st = saved ? parseHash('#trip=' + saved) : null;
+  if(!st || !st.dest || st.dest === 'any' || !st.when || !st.a) return;
+  el.innerHTML = 'Still planning ' + h(DEST[st.dest].label) + '? <button type="button" class="tf-lnk" id="tf-wb">Show my trip</button>';
+  el.hidden = false;
+  $('tf-wb').onclick = () => { userAct = true; setHash(st); };
+}
+
+/* ─── Hero count (usable codes for the visitor's market) ─── */
+function updateHero(){
+  if(!feeds().loaded) return;
+  const mkt = market();
+  const n = usableCodes(mkt).length;
+  const el = $('tf-sub-l');
+  if(n > 0) el.textContent = n + ' live promo codes for ' + MKT[mkt].name + " plus today's flight and hotel deals, matched to where you're going, when, and who's coming.";
+  else el.textContent = "Live promo codes plus today's flight and hotel deals, matched to where you're going, when, and who's coming.";
+  const sel = $('tf-mkt'); if(sel && sel.value !== mkt) sel.value = mkt;
+}
+
+/* ─── Deal list: re-sort for a destination (spec §7) ─── */
+let FOCUS = null;
+window.setListFocus_ = function(key, quiet){
+  const el = $('dh-focus');
+  if(!el) return;
+  if(!key || key === 'any' || !DEST[key]){
+    if(FOCUS && !quiet){ FOCUS = null; el.hidden = true; el.innerHTML = ''; if(typeof sortDeals === 'function') sortDeals(($('srt') || {}).value || 'discount'); return; }
+    FOCUS = null; el.hidden = true; el.innerHTML = ''; return;
+  }
+  if(quiet) return;
+  const D = DEST[key];
+  const isMatch = d => (d.category === 'flight' && D.cities.indexOf(d.destination) > -1) ||
+    (d.category === 'hotel' && D.cities.some(cn => String(d.title).indexOf(' - ' + cn + ',') > -1)) ||
+    (d.category === 'voucher' && D.re.test(String(d.title) + ' ' + String(d.applicable_for || '')));
+  const base = (typeof cur !== 'undefined' ? cur : []).slice();
+  const hit = base.filter(isMatch), rest = base.filter(d => !isMatch(d));
+  FOCUS = key;
+  if(typeof render === 'function') render(hit.concat(rest));
+  el.innerHTML = hit.length ? h(D.label) + ' deals first · <button type="button" id="dh-all">Show all</button>'
+                            : 'No live ' + h(D.label) + ' deals in the list right now · showing all';
+  el.hidden = false;
+  const b = $('dh-all'); if(b) b.onclick = () => window.setListFocus_(null);
+};
+
+/* ─── Events ─── */
+function onBodyClick(e){
+  const t = e.target.closest('[data-dest],[data-when],[data-who],[data-edit],[data-tile],[data-code],[data-more-btn],[data-kc],[data-ns],#tf-go');
+  if(!t || !$('tf').contains(t)) return;
+  if(t.hasAttribute('data-kc')){ ga('kit_click', { type: t.getAttribute('data-kc'), source: t.getAttribute('data-src') || 'feed', destination: S.dest || '' }); return; }
+  if(t.hasAttribute('data-ns')){ ga('notsure_click', { type: 'flight_deal' }); return; }
+  if(t.hasAttribute('data-code')){
+    const code = t.getAttribute('data-code');
+    if(typeof copy === 'function') copy(code);
+    t.textContent = 'Copied!'; setTimeout(() => { t.textContent = 'Copy'; }, 1800);
+    if(typeof showToast === 'function') showToast('Code copied: ' + code);
+    ga('kit_click', { type: 'code_copy', source: 'feed', destination: S.dest || '', ota: t.getAttribute('data-ota') || '' });
+    return;
+  }
+  if(t.hasAttribute('data-more-btn')){
+    $('tf-body').querySelectorAll('[data-more]').forEach(r => { r.hidden = false; });
+    t.remove(); return;
+  }
+  e.preventDefault();
+  if(t.hasAttribute('data-edit')){
+    EDIT = t.getAttribute('data-edit'); WHO_PICK = null;
+    if(EDIT === 'dest') renderStep1(); else if(EDIT === 'when') renderStep2(); else renderStep3();
+    try{ $('tf-q').focus({ preventScroll: true }); }catch(_){}
+    return;
+  }
+  const locking = t.hasAttribute('data-dest') || t.hasAttribute('data-when') || t.hasAttribute('data-tile') || t.id === 'tf-go' ||
+    (t.hasAttribute('data-who') && /^(solo|couple)$/.test(t.getAttribute('data-who')));
+  if(locking){ if(busy) return; lock(); }
+  userAct = true;
+  if(t.hasAttribute('data-dest')){
+    const k = t.getAttribute('data-dest');
+    ga('finder_dest', { destination: k });
+    const keep = EDIT === 'dest' && S.when && S.a;
+    setHash(keep ? { dest: k, when: S.when, a: S.a, c: S.c } : { dest: k, when: S.when && EDIT === 'dest' ? S.when : null, a: null, c: null });
+    return;
+  }
+  if(t.hasAttribute('data-when')){
+    const w = t.getAttribute('data-when');
+    ga('finder_when', { month: w });
+    const keep = EDIT === 'when' && S.a;
+    setHash({ dest: S.dest, when: w, a: keep ? S.a : null, c: keep ? S.c : null });
+    return;
+  }
+  if(t.hasAttribute('data-who')){
+    const k = t.getAttribute('data-who');
+    if(k === 'solo' || k === 'couple'){
+      const a = k === 'solo' ? 1 : 2;
+      ga('finder_who', { type: k, adults: a, kids: 0 });
+      setHash({ dest: S.dest, when: S.when, a: a, c: 0 });
+    } else { WHO_PICK = k; renderStep3(); const s = $('tf-a'); if(s) s.focus(); }
+    return;
+  }
+  if(t.id === 'tf-go'){
+    const a = parseInt($('tf-a').value, 10) || 2, c = parseInt($('tf-c').value, 10) || 0;
+    const type = c ? 'family' : (a >= 3 ? 'group' : (a === 1 ? 'solo' : 'couple'));
+    ga('finder_who', { type: type, adults: a, kids: c });
+    setHash({ dest: S.dest, when: S.when, a: a, c: c });
+    return;
+  }
+  if(t.hasAttribute('data-tile')){
+    const k = t.getAttribute('data-tile');
+    ga('notsure_click', { type: 'tile', destination: k });
+    setHash({ dest: k, when: S.when || 'ns', a: S.a || 2, c: S.c || 0 });
+    return;
+  }
+}
+function onBack(){
+  if(busy) return; lock(); userAct = true;
+  if(EDIT){ EDIT = null; WHO_PICK = null; renderAll(); return; }
+  if(WHO_PICK){ WHO_PICK = null; renderStep3(); return; }
+  if(S.a) setHash({ dest: S.dest, when: S.when, a: null, c: null });
+  else if(S.when) setHash({ dest: S.dest, when: null, a: null, c: null });
+  else setHash({ dest: null });
+}
+function onSkip(){
+  if(busy) return; lock(); userAct = true;
+  const step = !S.dest ? 1 : (!S.when ? 2 : 3);
+  ga('finder_skip', { step: step });
+  setHash({ dest: S.dest || 'any', when: S.when || 'ns', a: S.a || 2, c: S.a ? S.c : 0 });
+}
+
+/* ─── Market change (header buttons or the Finder select) ─── */
+function onMarket(m){
+  if(!MKT[m]) return;
+  MK = m; lsSet('catavel_mkt', m);
+  if(!$('tf')) return;
+  lastKitKey = lastKitKey.split('|')[0] + '|';
+  if(S.dest && S.when && S.a && feeds().loaded) renderAll(); else updateHero();
+}
+
+/* ─── Boot ─── */
+function boot(){
+  if(!$('tf')) return;
+  $('tf').addEventListener('click', onBodyClick);
+  $('tf-back').addEventListener('click', onBack);
+  $('tf-skip').addEventListener('click', onSkip);
+  const sel = $('tf-mkt');
+  sel.value = market();
+  sel.addEventListener('change', () => { if(typeof window.setCurr === 'function') window.setCurr(sel.value); else onMarket(sel.value); });
+  /* header market buttons reflect the visitor's market right away */
+  document.querySelectorAll('.curr-btn').forEach(b => b.classList.toggle('active', b.dataset.curr === market()));
+  /* wrap the existing market switcher */
+  const orig = window.setCurr;
+  if(typeof orig === 'function' && !orig.__tf){
+    const wrapped = function(c){ orig(c); onMarket(c); const s2 = $('tf-mkt'); if(s2) s2.value = c; };
+    wrapped.__tf = true;
+    window.setCurr = wrapped;
+  }
+  window.addEventListener('hashchange', () => {
+    const hs = location.hash;
+    if(hs && hs.indexOf('#trip=') !== 0) return;        /* skip link and other anchors: ignore */
+    EDIT = null; WHO_PICK = null; renderAll();
+  });
+  window.addEventListener('popstate', () => {
+    const hs = location.hash;
+    if(hs && hs.indexOf('#trip=') !== 0) return;
+    EDIT = null; WHO_PICK = null; renderAll();
+  });
+  renderAll();
+}
+
+window.TF = {
+  market: market,
+  onData: function(){ renderAll(); },
+  onMarket: onMarket,
+  _debug: { buildTrip: buildTrip, usableCodes: usableCodes, parseFlights: parseFlights, parseHash: parseHash, monthOptions: monthOptions }
+};
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();
 </script>
 </body>
 </html>
