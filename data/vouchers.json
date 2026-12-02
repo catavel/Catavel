@@ -3468,23 +3468,6 @@
     "is_expiring": false
   },
   {
-    "id": "vc_blck26",
-    "ota": "Radisson Hotels",
-    "promo_code": "BLCK26",
-    "description": "Radisson Hotels Black Friday",
-    "type": "percent",
-    "discount": "35%",
-    "min_spend": "",
-    "max_discount": "",
-    "applicable_for": "Other - Radisson Hotels_CPS_Web_Global",
-    "valid_until": "2026-12-02",
-    "market": "ALL",
-    "affiliate_link": "https://clk.omgt1.com/?PID=56894&AID=2361654&Type=21&r=https%3A%2F%2Fwww.radissonhotels.com%2Fen-us%2Fhotel-deals%2Fblack-friday",
-    "tcs": "Save up to 35% OFF stays at 685+ hotels across EMEA and APAC. Radisson Rewards members also receive 3,000 bonus points per stay.",
-    "status": "active",
-    "is_expiring": true
-  },
-  {
     "id": "vc_jpwin1127",
     "ota": "Klook",
     "promo_code": "JPWIN1127",
