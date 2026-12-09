@@ -4503,5 +4503,22 @@
     "tcs": "This \"10%\" discount coupon is valid for the following selected train tickets. Max discount of 15 USD.\nApplicable train tickets:\n\"Japan Shinkansen and Train tickets\"\n\"Korea Train tickets\"\n\"Europe Train tickets\"\n\"China Train tickets\"\nEach user is allowed to use it for 2 times. The number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
     "status": "active",
     "is_expiring": false
+  },
+  {
+    "id": "vc_no_code_needed_14",
+    "ota": "Traveloka",
+    "promo_code": "NO CODE NEEDED",
+    "description": "Traveloka 12.12 EPIC Sale",
+    "type": "percent",
+    "discount": "12%",
+    "min_spend": "",
+    "max_discount": "",
+    "applicable_for": "Other - Traveloka_CPS_Web_App_JP",
+    "valid_until": "2026-12-12",
+    "market": "ALL",
+    "affiliate_link": "https://clk.omgt6.com/?PID=56552&AID=2361654&Type=21&r=https%3A%2F%2Ftraveloka.cmail19.com%2Ft%2Fr-l-illjlluk-pdylltltkk-o%2F",
+    "tcs": "📌 Campaign Highlights 📌\nUp to 12% OFF one-way flights  \nJPY 1,212 OFF sitewide coupon  \nUp to JPY 12,000 OFF multi-night hotel stays",
+    "status": "active",
+    "is_expiring": true
   }
 ]
