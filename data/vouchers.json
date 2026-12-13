@@ -2615,7 +2615,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "10% off up to 300K no minspend. Applicable to almost all attractions, activities, tours, train and bus tickets in South Korea. For VN users with VN phone number. Each customer can use the offer once. Limited availability.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_pm26cn100",
@@ -3533,7 +3533,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"20%\" discount coupon is valid only for the following selected \"Mahanakhon SkyWalk Ticket in Bangkok\" packages. \n\nApplicable packages:\n\"Skywalk (10:00-15:30) + Skyverse\"\n\"Skywalk (16:00-19:00) + Skyverse\"\n\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_post264001123",
