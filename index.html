@@ -14,22 +14,27 @@
      crossorigin="anonymous"></script>
    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta charset="UTF-8">
+<script>
+/* Old deal filter links (/?type=hotel) now live on /deals/. */
+(function(){ try { if(/[?&]type=/.test(location.search)) location.replace('/deals/' + location.search + location.hash); } catch(e){} })();
+</script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="agd-partner-manual-verification" />
-<title>Catavel: Travel Deals and Promo Codes for Your Trip</title>
-<meta name="description" content="Tell us where, when and who's going. Catavel matches live promo codes, flight and hotel deals for travellers from SG, MY, HK and PH.">
+<title>Catavel: Know Exactly When to Book Your Trip</title>
+<meta name="description" content="Popular tickets and rooms sell out on fixed sale dates. Enter your trip dates and see when to book each one, plus today&#39;s travel deals.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://catavel.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catavel.com/">
-<meta property="og:title" content="Catavel: Travel Deals and Promo Codes for Your Trip">
-<meta property="og:description" content="Tell us your trip. We match live promo codes, flight and hotel deals to where you're going, when, and who's coming.">
+<meta property="og:title" content="Catavel: Know Exactly When to Book Your Trip">
+<meta property="og:description" content="Popular tickets and rooms sell out on fixed sale dates. Enter your trip dates and see when to book each one, plus today&#39;s travel deals.">
 <meta property="og:image" content="https://catavel.com/og-image.jpg">
 <meta property="og:locale" content="en_SG">
 <meta property="og:site_name" content="Catavel">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Catavel: Travel Deals and Promo Codes for Your Trip">
-<meta name="twitter:description" content="Tell us your trip. We match live promo codes, flight and hotel deals to it. Updated daily.">
+<meta name="twitter:title" content="Catavel: Know Exactly When to Book Your Trip">
+<meta name="twitter:description" content="Popular tickets and rooms sell out on fixed sale dates. Enter your trip dates and see when to book each one, plus today&#39;s travel deals.">
 <meta name="twitter:image" content="https://catavel.com/og-image.jpg">
 <meta name="p:domain_verify" content="eeb39ee72043c5e4e694282da8403fe3"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -926,6 +931,92 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
   .tf-chip{font-size:12.5px;padding:6px 4px}
   .tf-foot{margin-top:8px}
 }
+
+/* HOMEPAGE REVAMP (Dec 2026): Know exactly when to book */
+:root{--bh:0px}
+.wb{background:var(--white);border-bottom:1px solid var(--bdr);padding:36px 0 32px}
+.wb-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.wb-eye{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:800;color:var(--orange-d);background:#FFF1EA;border:1.5px solid #F6C3AA;border-radius:20px;padding:6px 14px;margin-bottom:14px}
+.wb-eye::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);animation:pulse 2s ease-in-out infinite}
+.wb h1{font-size:clamp(30px,4.8vw,50px);font-weight:800;letter-spacing:-1px;line-height:1.05;margin-bottom:14px}
+.wb h1 i{font-style:normal;color:var(--teal)}
+.wb-sub{font-size:15.5px;color:var(--text2);line-height:1.55;max-width:520px;margin-bottom:20px}
+.wb-f label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.wb-f label span{font-weight:500;color:var(--muted)}
+.wb-row{display:flex;gap:8px;max-width:520px}
+.wb-row input{flex:1;min-width:0;height:52px;border:1.5px solid var(--bdr2);border-radius:var(--r);padding:0 12px;font:inherit;font-size:16px;background:var(--white);color:var(--text)}
+.wb-row input:focus{outline:3px solid rgba(0,137,123,.18);border-color:var(--teal)}
+.wb-row button{height:52px;padding:0 20px;background:var(--orange);color:#fff;font-weight:700;font-size:15px;border-radius:var(--r);white-space:nowrap;transition:background .12s}
+.wb-row button:hover{background:var(--orange-d)}
+.wb-note{font-size:12px;color:var(--muted);margin-top:9px}
+.wb-lbl{font-size:13px;font-weight:700;margin-bottom:6px}
+.wb-dest{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;max-width:520px}
+.wb-dest button{min-height:40px;padding:0 14px;border:1.5px solid var(--bdr2);border-radius:20px;background:var(--white);font-size:13.5px;font-weight:600;color:var(--text2);display:inline-flex;align-items:center;gap:6px}
+.wb-dest button.on{border-color:var(--teal);background:var(--teal-lt);color:var(--teal-d)}
+.wb-dest button small{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--muted)}
+.wb-dest button[data-soon]{color:var(--muted)}
+.wb-soon{font-size:12.5px;color:var(--text2);background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:8px 10px;margin:-6px 0 12px;max-width:520px}
+.wb-soon a{color:var(--teal);font-weight:700}
+.wb-dest button[data-else]{border-style:dashed;color:var(--teal-d)}
+.wb-else{background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:10px 12px;margin:-6px 0 12px;max-width:520px}
+.wb-else p{font-size:12.5px;color:var(--text2);margin-bottom:8px}
+.wb-else div{display:flex;flex-wrap:wrap;gap:6px}
+.wb-else a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 12px;border-radius:20px;background:var(--white);border:1px solid var(--bdr2);font-size:13px;font-weight:600;color:var(--text)}
+.wb-else a span{font-size:11.5px;color:var(--muted);font-weight:600}
+.wb-else a:hover{border-color:var(--teal);color:var(--teal)}
+.wb-card{background:var(--bg);border:1px solid var(--bdr);border-radius:12px;padding:16px}
+.wb-ct{font-size:13.5px;font-weight:700;margin-bottom:10px}
+.wb-ct span{font-weight:500;color:var(--muted)}
+.wb-list li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:11px;align-items:center;background:var(--white);border:1px solid var(--bdr);border-radius:8px;padding:8px 10px;margin-bottom:6px}
+.wb-dt{display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:6px;background:var(--teal-lt);color:var(--teal-d);font-weight:800;font-size:17px;line-height:1.05;padding:5px 0}
+.wb-dt small{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.3px}
+.wb-it b{display:block;font-size:13.5px;font-weight:600;line-height:1.3}
+.wb-it em{font-style:normal;font-size:12px;color:var(--muted)}
+.wb-it em.now{color:var(--orange-d);font-weight:700}
+.wb-more{font-size:12.5px;color:var(--text2);margin:4px 0 10px}
+.wb-all{display:block;text-align:center;font-weight:700;color:var(--teal);font-size:14px;padding:11px;border:1.5px solid var(--teal);border-radius:var(--r);background:var(--white);margin-top:8px}
+.wb-all:hover{background:var(--teal-lt)}
+.hw{background:var(--white);border-bottom:1px solid var(--bdr)}
+.hw-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:16px;padding-bottom:16px}
+.hw-i{display:flex;gap:10px;align-items:flex-start}
+.hw-n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.hw-i b{display:block;font-size:13.5px;line-height:1.35}
+.hw-i span{font-size:12.5px;color:var(--text2)}
+.hs{padding:32px 0 6px}
+.hs-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 20px;margin-bottom:12px;flex-wrap:wrap}
+.hs-hd h2{font-size:21px;font-weight:800;letter-spacing:-.3px;line-height:1.2}
+.hs-hd p{font-size:13px;color:var(--text2);margin-top:3px}
+.hs-cats{display:flex;gap:6px;flex-wrap:wrap}
+.hs-cats a{font-size:12.5px;font-weight:600;color:var(--text2);background:var(--white);border:1px solid var(--bdr);border-radius:20px;padding:6px 12px;min-height:32px;display:inline-flex;align-items:center}
+.hs-cats a:hover{border-color:var(--teal);color:var(--teal)}
+.home-deals .dh-focus{margin-bottom:10px}
+.hs-all{display:flex;justify-content:center;align-items:center;margin:14px auto 0;max-width:440px;height:52px;border-radius:var(--r);background:var(--teal);color:#fff;font-weight:700;font-size:15px;transition:background .12s}
+.hs-all:hover{background:var(--teal-d)}
+.tfs .tf-box{max-width:none;background:var(--white)}
+.tfs .tf-sub{margin:3px 0 0;font-size:13px}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;background:var(--white);border:1px solid var(--bdr);border-left:4px solid var(--orange);border-radius:var(--r);padding:18px 20px}
+.pl-eye{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--orange);margin-bottom:4px}
+.pl h2{font-size:18px;font-weight:800;margin-bottom:4px}
+.pl p{font-size:13.5px;color:var(--text2);max-width:620px}
+.pl-btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border-radius:var(--r);background:var(--orange);color:#fff;font-weight:700;font-size:14px;white-space:nowrap}
+.pl-btn:hover{background:var(--orange-d)}
+@media(max-width:860px){
+  .wb-g{grid-template-columns:1fr;gap:22px}
+  .hw-g{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:600px){
+  .wb{padding:20px 0 22px}
+  .wb h1{font-size:32px;letter-spacing:-.7px}
+  .wb-sub{font-size:14.5px;margin-bottom:16px}
+  .wb-row{flex-direction:column}
+  .wb-row input{flex:none;width:100%}
+  .wb-row button{flex:none;width:100%}
+  .hs{padding:24px 0 4px}
+  .hs-hd h2{font-size:19px}
+  .pl{grid-template-columns:1fr;padding:16px}
+  .pl-btn{width:100%}
+}
+
 </style>
 </head>
 <body>
@@ -939,7 +1030,8 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
     <a href="/" class="logo" aria-label="Catavel home">Catavel<em aria-hidden="true"></em></a>
      <button class="mob-menu-btn" onclick="var m=document.getElementById('mobNav');m.classList.toggle('open');this.textContent=m.classList.contains('open')?'✕':'☰'" aria-label="Menu">☰</button>
     <nav class="nav" aria-label="Primary">
-      <a href="/" aria-current="page">Deals</a>
+      <a href="/when-to-book/japan/">When to book</a>
+      <a href="/deals/">Deals</a>
       <div class="nav-vd" id="navVd">
         <button class="nav-vd-btn" onclick="toggleVd()" aria-expanded="false" aria-haspopup="true">Vouchers <span class="nav-vd-caret">▾</span></button>
         <div class="nav-vd-menu" role="menu">
@@ -992,7 +1084,8 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
     </div>
   </div>
   <nav id="mobNav" aria-label="Mobile navigation">
-    <a href="/">Deals</a>
+    <a href="/when-to-book/japan/">When to book: Japan</a>
+    <a href="/deals/">All deals</a>
     <div class="mn-section">Promo Codes</div>
     <a href="/klook-promo-codes/">Klook Promo Codes</a>
     <a href="/trip-com-promo-codes/">Trip.com Promo Codes</a>
@@ -1011,18 +1104,92 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
   </nav>
 </header>
 
+<main id="main">
 <!-- ══════════════════════════════════
-     HERO
+     HERO: know exactly when to book
      ══════════════════════════════════ -->
-<section class="hero tf-hero" aria-labelledby="h1">
+<section class="wb" aria-labelledby="h1">
+  <div class="w wb-g">
+    <div>
+      <p class="wb-eye">Sold out before you even checked?</p>
+      <h1 id="h1">Know exactly <i>when to book</i>.</h1>
+      <p class="wb-sub">Ghibli tickets, Disney days, the sunset slot at Shibuya Sky. The good stuff opens on one exact day and goes fast. Give us your trip dates, we'll give you the day.</p>
+      <form class="wb-f" id="wb-f" action="/when-to-book/japan/" method="get">
+        <p class="wb-lbl" id="wb-dl">Where to?</p>
+        <div class="wb-dest" role="group" aria-labelledby="wb-dl">
+          <button type="button" class="on" aria-pressed="true" data-dest="japan">Japan</button>
+          <button type="button" aria-pressed="false" data-soon="korea">South Korea <small>Soon</small></button>
+          <button type="button" aria-pressed="false" data-soon="europe">Europe <small>Soon</small></button>
+          <button type="button" aria-pressed="false" data-soon="thailand">Thailand <small>Soon</small></button>
+          <button type="button" aria-expanded="false" aria-controls="wb-else" data-else="1">Somewhere else</button>
+        </div>
+        <div class="wb-else" id="wb-else" hidden></div>
+        <p class="wb-soon" id="wb-soon" role="status" hidden></p>
+        <label for="wb-d">When does your trip start? <span id="wb-hint">(example date, change it)</span></label>
+        <div class="wb-row">
+          <input type="date" id="wb-d" min="2026-01-01" max="2030-12-31">
+          <button type="submit">Get my booking dates</button>
+        </div>
+        <p class="wb-note">No sign-up. Japan is live now: 12 bookings, rules checked against official sites in Dec 2026.</p>
+      </form>
+    </div>
+    <div class="wb-card">
+      <p class="wb-ct">Coming up in Japan <span id="wb-for">for your trip</span></p>
+      <ol class="wb-list" id="wb-list">
+        <li><span class="wb-dt">10<small>th</small></span><span class="wb-it"><b>Book Ghibli Museum tickets</b><em>10th of the month before, 10:00 JST</em></span></li>
+        <li><span class="wb-dt">2<small>mo</small></span><span class="wb-it"><b>Book Tokyo Disneyland or DisneySea</b><em>Same date 2 months before, 14:00 JST</em></span></li>
+        <li><span class="wb-dt">1<small>mo</small></span><span class="wb-it"><b>Book your Shinkansen seats</b><em>Same date 1 month before, 10:00 JST</em></span></li>
+        <li><span class="wb-dt">14<small>days</small></span><span class="wb-it"><b>Book Shibuya Sky (sunset slot)</b><em>14 days before, 00:00 JST</em></span></li>
+      </ol>
+      <p class="wb-more" id="wb-more" hidden></p>
+      <a class="wb-all" id="wb-all" href="/when-to-book/japan/">See all 12 dates, with calendar reminders</a>
+    </div>
+  </div>
+</section>
+
+<section class="hw" aria-label="How it works">
+  <div class="w hw-g">
+    <div class="hw-i"><span class="hw-n">1</span><div><b>Drop in your dates</b><span>Pick which day you do what, or skip what you don't need.</span></div></div>
+    <div class="hw-i"><span class="hw-n">2</span><div><b>See every sale date</b><span>In Japan time and your own, sorted by what opens first.</span></div></div>
+    <div class="hw-i"><span class="hw-n">3</span><div><b>Get pinged, then book</b><span>Add them to your calendar and book with the deal for each one.</span></div></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TODAY'S BEST DEALS (preview, full list on /deals/)
+     ══════════════════════════════════ -->
+<section class="hs home-deals" aria-labelledby="dh-t">
   <div class="w">
-    <h1 id="h1">Tell us your trip. <i>We'll find the travel deals.</i></h1>
-    <p class="tf-sub" id="tf-sub"><span class="tf-sub-l" id="tf-sub-l">Live promo codes plus today's flight and hotel deals, matched to where you're going, when, and who's coming.</span><span class="tf-sub-s" id="tf-sub-s">Live promo codes, flight and hotel deals, matched to your trip.</span></p>
+    <div class="hs-hd">
+      <div>
+        <h2 id="dh-t">Deals worth grabbing today</h2>
+        <p><span id="dh-ct" aria-live="polite">Loading deals</span> <span class="dh-upd" id="dh-upd"></span></p>
+      </div>
+      <nav class="hs-cats" aria-label="Deal categories">
+        <a href="/deals/?type=flight">Flights</a>
+        <a href="/deals/?type=hotel">Hotels</a>
+        <a href="/deals/?type=voucher">Promo codes</a>
+        <a href="/deals/?type=activity">Activities</a>
+      </nav>
+    </div>
+    <span class="dh-focus" id="dh-focus" hidden></span>
+    <p class="hotel-note" id="hotel-note">Hotel prices are <b>indicative</b>, based on a 1 night stay for 2 adults on the dates shown, checked when this page was last updated. Agoda may apply extra coupons at checkout, so the price you pay is often lower.</p>
+    <ul class="dl" id="dl" aria-label="Top travel deals today"></ul>
+    <a class="hs-all" href="/deals/" onclick="if(typeof gtag==='function')gtag('event','home_all_deals_click')"><span>See all<span id="hs-all-n"></span> deals</span></a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     TRIP FINDER
+     ══════════════════════════════════ -->
+<section class="hs tfs" aria-labelledby="tfs-h">
+  <div class="w">
+    <div class="hs-hd"><div><h2 id="tfs-h">Already know where? We'll match the deals</h2><p class="tf-sub" id="tf-sub"><span class="tf-sub-l" id="tf-sub-l">Live promo codes plus today's flight and hotel deals, matched to where you're going, when, and who's coming.</span><span class="tf-sub-s" id="tf-sub-s">Live promo codes, flight and hotel deals, matched to your trip.</span></p></div></div>
     <div class="tf-box" id="tf">
       <p class="tf-welcome" id="tf-welcome" hidden></p>
       <div class="tf-top">
         <button type="button" class="tf-back" id="tf-back" hidden aria-label="Back to the previous question">&larr; Back</button>
-        <h2 class="tf-q" id="tf-q" tabindex="-1">Where are you going next?</h2>
+        <h3 class="tf-q" id="tf-q" tabindex="-1">Where are you going next?</h3>
         <div class="tf-dots" id="tf-dots" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
       </div>
       <p class="tf-live" id="tf-live" aria-live="polite"></p>
@@ -1049,99 +1216,22 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
           </select>
         </label>
       </div>
-    </div>
+    
   </div>
 </section>
 
-<!-- ══════════════════════════════════
-     CATEGORY NAV - primary filter navigation
-     ══════════════════════════════════ -->
-<nav class="cat-nav" aria-label="Filter deals by category">
-  <div class="w cat-nav-i" role="list">
-    <a href="/?type=all"      class="pill on" role="listitem" aria-selected="true"  data-cat="all">All</a>
-    <a href="/?type=flight"   class="pill"    role="listitem" aria-selected="false" data-cat="flight">✈ Flights</a>
-    <a href="/?type=hotel"    class="pill"    role="listitem" aria-selected="false" data-cat="hotel">🏨 Hotels</a>
-    <a href="/?type=voucher"  class="pill"    role="listitem" aria-selected="false" data-cat="voucher">🏷️ Promo Codes</a>
-    <a href="/?type=activity" class="pill"    role="listitem" aria-selected="false" data-cat="activity">🎡 Activities</a>
+<section class="hs" aria-label="Japan travel planner">
+  <div class="w">
+    <div class="pl">
+      <div>
+        <p class="pl-eye">Doing Japan properly?</p>
+        <h2>Japan travel planner for Google Sheets and Excel</h2>
+        <p>Works out these booking dates from your trip dates, inside a ready 7-day Tokyo, Hakone, Kyoto and Osaka route, with a budget tab and a Today tab for your phone.</p>
+      </div>
+      <a class="pl-btn" href="https://www.etsy.com/listing/4567892622/japan-travel-planner-spreadsheet-easy" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click')">See the planner on Etsy</a>
+    </div>
   </div>
-</nav>
-
-<!-- ══════════════════════════════════
-     VOUCHER DIRECTORY - secondary shortcuts to OTA pages
-     ══════════════════════════════════ -->
-
-
-<!-- ══════════════════════════════════
-     MAIN CONTENT
-     ══════════════════════════════════ -->
-<main id="main" class="w">
-  <div class="grid">
-
-    <!-- SIDEBAR (desktop) -->
-    <aside class="sb" aria-label="Filters">
-      <div>
-        <label class="sb-lbl" for="f-dest">Destination</label>
-        <select class="sb-sel" id="f-dest">
-          <option value="all">All Destinations</option>
-        </select>
-      </div>
-      <div>
-        <label class="sb-lbl" for="f-mkt">Market</label>
-        <select class="sb-sel" id="f-mkt">
-          <option value="all">All Markets</option>
-          <option value="SGD">🇸🇬 Singapore (SGD)</option>
-          <option value="MYR">🇲🇾 Malaysia (MYR)</option>
-          <option value="HKD">🇭🇰 Hong Kong (HKD)</option>
-          <option value="PHP">🇵🇭 Philippines (PHP)</option>
-        </select>
-      </div>
-      <div>
-        <label class="sb-lbl" for="f-pr">Max Price (SGD)</label>
-        <div class="range-wrap">
-          <input type="range" class="range" min="0" max="2000" value="2000" id="f-pr"
-            oninput="document.getElementById('prv').textContent='SGD '+parseInt(this.value).toLocaleString()">
-          <div class="range-lbl"><span>SGD 0</span><span id="prv">SGD 2,000</span></div>
-        </div>
-      </div>
-      <div>
-        <p class="sb-lbl" id="ota-g">Platform</p>
-        <div role="group" aria-labelledby="ota-g" id="ota-list">
-          <!-- populated dynamically from deals.json -->
-        </div>
-      </div>
-      <button class="btn-apply" onclick="applyFilters()">Apply Filters</button>
-      <button class="btn-clear" onclick="clearFilters()">Clear Filters</button>
-    </aside>
-
-    <!-- DEALS LIST -->
-    <section aria-labelledby="dh-t">
-      <div class="ls" role="search">
-        <label for="q" class="tf-live">Search all deals</label>
-        <input type="search" id="q" placeholder="Search all deals: city, hotel, airline, OTA" autocomplete="off" spellcheck="false" enterkeyhint="search">
-        <button type="button" id="q-btn" onclick="doSearch()">Search</button>
-      </div>
-      <div class="dh">
-        <h2 class="dh-title" id="dh-t">Today's Deals</h2>
-        <span class="dh-ct" id="dh-ct" aria-live="polite" aria-atomic="true">0 deals</span>
-        <span class="dh-focus" id="dh-focus" hidden></span>
-        <span class="dh-upd" id="dh-upd"></span>
-        <div class="dh-sort">
-          Sort:
-          <select id="srt" onchange="sortDeals(this.value)" aria-label="Sort deals">
-            <option value="discount">Best Discount</option>
-            <option value="price_asc">Price ↑</option>
-            <option value="price_desc">Price ↓</option>
-            <option value="exp_asc">Expiring Soon</option>
-            <option value="exp_desc">Expiring Last</option>
-          </select>
-        </div>
-      </div>
-
-      <p class="hotel-note" id="hotel-note">Hotel prices are <b>indicative</b>, based on a 1 night stay for 2 adults on the dates shown, checked when this page was last updated. Agoda may apply extra coupons at checkout, so the price you pay is often lower.</p>
-      <ul class="dl" id="dl" aria-label="Travel deals"></ul>
-    </section>
-
-  </div>
+</section>
 </main>
 
 <!-- ══════════════════════════════════
@@ -1158,59 +1248,6 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
       <div class="pt-c"><h3>Hong Kong</h3><a href="/destinations/hong-kong/">Hong Kong deals</a><a href="/blog/hong-kong-travel-tips/">Hong Kong travel tips</a></div>
       <div class="pt-c"><h3>Bali</h3><a href="/destinations/bali/">Bali deals</a><a href="/blog/singapore-to-bali-cheap-flights-guide/">Singapore to Bali cheap flights</a></div>
       <div class="pt-c"><h3>Singapore</h3><a href="/destinations/singapore/">Singapore deals</a><a href="/blog/best-weekend-getaways-from-singapore/">Weekend getaways from Singapore</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════════════════════════════
-     TRAVEL ESSENTIALS
-     ══════════════════════════════════ -->
-<section class="ess-s" aria-labelledby="ess-h">
-  <div class="w">
-    <div class="ess-hd">
-      <div>
-        <h2 class="ess-hd-title" id="ess-h">Travel Essentials</h2>
-        <p class="ess-hd-sub">The best tools & apps for every trip - handpicked by Catavel</p>
-      </div>
-      <a href="/travel-essentials/" class="ess-see-all">Browse all tools</a>
-    </div>
-    <div class="ess-grid">
-      <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=541&marker=709139&p=8310&trs=505880&u=https%3A%2F%2Fairalo.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Airalo eSIM"></a>
-        <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=airalo.com&sz=64" alt="Airalo" loading="lazy">
-        <div class="ess-name">Airalo</div>
-        <div class="ess-cat">eSIM</div>
-      </div>
-      <div class="ess-card">
-        <a href="https://www.klook.com/?aid=115333" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Klook Activities"></a>
-        <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=klook.com&sz=64" alt="Klook" loading="lazy">
-        <div class="ess-name">Klook</div>
-        <div class="ess-cat">Activities</div>
-      </div>
-      <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=627&marker=709139&p=8919&trs=505880&u=https%3A%2F%2Fwelcomepickups.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Welcome Pickups transfer"></a>
-        <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=welcomepickups.com&sz=64" alt="Welcome Pickups" loading="lazy">
-        <div class="ess-name">Welcome Pickups</div>
-        <div class="ess-cat">Transfers</div>
-      </div>
-      <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=120&marker=709139&p=3670&trs=505880&u=https%3A%2F%2Fairhelp.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="AirHelp flight claims"></a>
-        <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=airhelp.com&sz=64" alt="AirHelp" loading="lazy">
-        <div class="ess-name">AirHelp</div>
-        <div class="ess-cat">Flight Claims</div>
-      </div>
-      <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=89&marker=709139&p=2074&trs=505880&u=https%3A%2F%2Ftiqets.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="Tiqets tickets"></a>
-        <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=tiqets.com&sz=64" alt="Tiqets" loading="lazy">
-        <div class="ess-name">Tiqets</div>
-        <div class="ess-cat">Tickets</div>
-      </div>
-      <div class="ess-card">
-        <a href="https://tp.media/r?campaign_id=172&marker=709139&p=4845&trs=505880&u=https%3A%2F%2Fqeeq.com" class="ess-card-link" target="_blank" rel="nofollow noopener sponsored" aria-label="QEEQ car rental"></a>
-        <img class="ess-logo" src="https://www.google.com/s2/favicons?domain=qeeq.com&sz=64" alt="QEEQ" loading="lazy">
-        <div class="ess-name">QEEQ</div>
-        <div class="ess-cat">Car Rental</div>
-      </div>
     </div>
   </div>
 </section>
@@ -1236,7 +1273,7 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
     <div class="ft-g">
       <div class="ft-brand">
         <a href="/" class="logo" aria-label="Catavel home" style="color:#fff">Catavel<em aria-hidden="true" style="background:#E8622A"></em></a>
-        <p>Travel deals and promo codes.<br>Updated daily.</p>
+        <p>Know exactly when to book.<br>Deals updated daily.</p>
         <div class="ft-social">
           <a href="#" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer" class="ft-soc-lnk">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.261 5.636L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
@@ -1251,6 +1288,9 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
       </div>
        <nav aria-label="Explore" class="ft-col">
         <h3>Explore</h3>
+        <a href="/when-to-book/japan/">When to book: Japan</a>
+        <a href="/deals/">All deals</a>
+        <a href="/hotel-deals/">Hotel deals</a>
         <a href="/destinations/bali/">Bali</a>
         <a href="/destinations/bangkok/">Bangkok</a>
         <a href="/destinations/tokyo/">Tokyo</a>
@@ -1273,90 +1313,25 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
 </footer>
 
 <!-- ══════════════════════════════════
-     MOBILE FILTER BOTTOM SHEET
-     ══════════════════════════════════ -->
-<div class="mf-ov" id="mf-ov" role="dialog" aria-modal="true" aria-label="Filter and sort deals" onclick="handleOverlayClick(event)">
-  <div class="mf-sh" id="mf-sh">
-    <div class="mf-handle" aria-hidden="true"></div>
-    <div class="mf-hd">
-      <h2>Filter &amp; Sort</h2>
-      <!-- 44×44 close button -->
-      <button class="mf-close" onclick="closeMF()" aria-label="Close filter panel">✕</button>
-    </div>
-    <div class="mf-bd">
-      <!-- Destination -->
-      <div>
-        <label class="mf-lbl" for="mf-dest">Destination</label>
-        <select class="mf-sel" id="mf-dest">
-          <option value="all">All Destinations</option>
-        </select>
-      </div>
-      <!-- Market -->
-      <div>
-        <label class="mf-lbl" for="mf-mkt">Market</label>
-        <select class="mf-sel" id="mf-mkt">
-          <option value="all">All Markets</option>
-          <option value="SGD">🇸🇬 Singapore (SGD)</option>
-          <option value="MYR">🇲🇾 Malaysia (MYR)</option>
-          <option value="HKD">🇭🇰 Hong Kong (HKD)</option>
-          <option value="PHP">🇵🇭 Philippines (PHP)</option>
-        </select>
-      </div>
-      <!-- Platform checkboxes -->
-      <div>
-        <p class="mf-lbl" id="mf-ota-g">Platform</p>
-        <div class="mf-ota" role="group" aria-labelledby="mf-ota-g" id="mf-ota-list">
-          <!-- populated dynamically by buildOtaList() -->
-        </div>
-      </div>
-      <!-- Sort -->
-      <div>
-        <p class="mf-lbl">Sort by</p>
-        <div class="mf-sort" role="group" aria-label="Sort options">
-          <button class="mf-sort-btn on" data-sort="discount" onclick="setMFSort(this)">Best Discount</button>
-          <button class="mf-sort-btn"    data-sort="price_asc" onclick="setMFSort(this)">Price ↑</button>
-          <button class="mf-sort-btn"    data-sort="price_desc" onclick="setMFSort(this)">Price ↓</button>
-          <button class="mf-sort-btn"    data-sort="exp_asc" onclick="setMFSort(this)">Expiring Soon</button>
-          <button class="mf-sort-btn"    data-sort="exp_desc" onclick="setMFSort(this)">Expiring Last</button>
-        </div>
-      </div>
-      <!-- Apply -->
-      <button class="mf-apply" onclick="applyMF()">Show Deals</button>
-      <button class="btn-clear" style="margin-top:8px;width:100%" onclick="clearMF()">Clear Filters</button>
-    </div>
-  </div>
-</div>
-
-<!-- ══════════════════════════════════
-     MOBILE BOTTOM BAR
-     Shown only ≤860px via CSS.
-     Three equal-width tappable actions.
-     ══════════════════════════════════ -->
-<nav class="mob-bar" aria-label="Quick actions">
-  <button class="mb-filter" onclick="openMF()" aria-haspopup="dialog" aria-label="Open filter and sort">
-    <span class="mob-ico" aria-hidden="true">⚙️</span>
-    Filter
-  </button>
-  <a href="https://t.me/CatavelSGTravelDeals" class="mb-sg" target="_blank" rel="noopener noreferrer" aria-label="Singapore">
-    <span class="mob-ico">🇸🇬</span>SG
-  </a>
-  <a href="https://t.me/CatavelMYTravelDeals" class="mb-my" target="_blank" rel="noopener noreferrer" aria-label="Malaysia">
-    <span class="mob-ico">🇲🇾</span>MY
-  </a>
-  <a href="https://t.me/CatavelHKTravelDeals" class="mb-hk" target="_blank" rel="noopener noreferrer" aria-label="Hong Kong">
-    <span class="mob-ico">🇭🇰</span>HK
-  </a>
-  <a href="https://t.me/CatavelPHTravelDeals" class="mb-ph" target="_blank" rel="noopener noreferrer" aria-label="Philippines">
-    <span class="mob-ico">🇵🇭</span>PH
-  </a>
-</nav>
-
-<!-- ══════════════════════════════════
      TOAST
      ══════════════════════════════════ -->
 <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
   <span class="t-ok" aria-hidden="true">✓</span>
   <span id="tmsg"></span>
+</div>
+
+<!-- Hidden controls the shared deals script reads. Filters live on /deals/. -->
+<div hidden aria-hidden="true">
+  <select id="f-dest"><option value="all">All</option></select>
+  <select id="f-mkt"><option value="all">All</option></select>
+  <input type="range" id="f-pr" min="0" max="2000" value="2000"><span id="prv"></span>
+  <div id="ota-list"></div>
+  <select id="mf-dest"><option value="all">All</option></select>
+  <select id="mf-mkt"><option value="all">All</option></select>
+  <div id="mf-ota-list"></div>
+  <select id="srt"><option value="discount">Best Discount</option></select>
+  <input type="search" id="q">
+  <div id="mf-ov"></div>
 </div>
 
 <!-- ══════════════════════════════════
@@ -2043,7 +2018,7 @@ function normaliseVoucher(v, idx){
 async function init(){
   /* Fetch deals.json + hotel-deals.json + vouchers.json in parallel */
   const [dealsRes, hotelRes, voucherRes] = await Promise.allSettled([
-    fetch('deals.json',             {cache:'no-cache'}),
+    fetch('/deals.json',             {cache:'no-cache'}),
     fetch('/data/hotel-deals.json', {cache:'no-cache'}),
     fetch('/data/vouchers.json',    {cache:'no-cache'})
   ]);
@@ -2284,6 +2259,26 @@ document.addEventListener('click', function(e) {
   const d = document.getElementById('navVd');
   if (d && !d.contains(e.target)) d.classList.remove('open');
 });
+</script>
+<script>
+/* Homepage: show 6 of today's deals (max 2 per category), full list on /deals/. */
+(function(){
+  var R = window.render; if(typeof R !== 'function') return;
+  function pick(a){
+    var by = {}, top = [], rest = [];
+    a.forEach(function(d){ var c = d.category || 'x'; by[c] = (by[c] || 0) + 1; (by[c] <= 2 ? top : rest).push(d); });
+    return top.concat(rest).slice(0, 6);
+  }
+  window.render = function(arr){
+    var a = (arr && arr.length) ? arr.slice() : (typeof bestForMarket_ === 'function' ? bestForMarket_() : []);
+    var shown = window.__focusing ? a.slice(0, 6)
+      : pick(a.sort(function(x, y){ return (y.discount_percent || 0) - (x.discount_percent || 0); }));
+    R(shown);
+    var n = a.length, ct = document.getElementById('dh-ct'), all = document.getElementById('hs-all-n');
+    if(ct) ct.textContent = n ? 'Top ' + shown.length + ' of ' + n + ' live deals' : 'Deals are loading';
+    if(all) all.textContent = n ? ' ' + n : '';
+  };
+})();
 </script>
 <script>
 /* ═══════════════════════════════════════════════════════════
@@ -2998,5 +2993,192 @@ window.TF = {
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
 </script>
+<script>
+/* Trip finder re-sorts the preview for a destination: keep its order. */
+(function(){
+  var F = window.setListFocus_; if(typeof F !== 'function') return;
+  window.setListFocus_ = function(k, q){
+    window.__focusing = !!(k && k !== 'any' && !q);
+    try { return F.apply(this, arguments); } finally { window.__focusing = false; }
+  };
+})();
+</script>
+<script>
+/* Hero: live preview of the Japan booking dates. Same logic as /when-to-book/japan/. */
+/* Catavel when-to-book logic. Pure functions, no DOM.
+ * Dates are plain objects {y, m, d} (m = 1..12) on the destination calendar.
+ * Rules mirror the planner engine (usp-sop 3.2):
+ *   days_before n  -> visit - n days
+ *   month_day k d  -> day d of the month k months before the visit month
+ *   same_date n    -> same date n months before; if that date does not exist, the 1st of the next month
+ *   month_window n -> the whole month n months before the visit month
+ *   lead n / lead_peak normal peak -> book by visit - n days (Catavel tip, no official date)
+ */
+var WTB = (function () {
+  var DAY = 86400000;
+
+  function toUTC(o) { return Date.UTC(o.y, o.m - 1, o.d); }
+  function fromUTC(t) { var x = new Date(t); return { y: x.getUTCFullYear(), m: x.getUTCMonth() + 1, d: x.getUTCDate() }; }
+  function addDays(o, n) { return fromUTC(toUTC(o) + n * DAY); }
+  function daysIn(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+  function shiftMonth(o, n) { var t = o.y * 12 + (o.m - 1) + n; var y = Math.floor(t / 12); return { y: y, m: t - y * 12 + 1 }; }
+  function addMonths(o, n) { var s = shiftMonth(o, n); return { y: s.y, m: s.m, d: Math.min(o.d, daysIn(s.y, s.m)) }; }
+  function diffDays(a, b) { return Math.round((toUTC(b) - toUTC(a)) / DAY); }
+  function parseISO(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ''));
+    if (!m) return null;
+    var o = { y: +m[1], m: +m[2], d: +m[3] };
+    if (o.m < 1 || o.m > 12 || o.d < 1 || o.d > daysIn(o.y, o.m)) return null;
+    return o;
+  }
+  function iso(o) { return o.y + '-' + (o.m < 10 ? '0' : '') + o.m + '-' + (o.d < 10 ? '0' : '') + o.d; }
+
+  function inPeak(o, peaks) {
+    var x = o.m * 100 + o.d;
+    return (peaks || []).some(function (p) {
+      var a = p[0] * 100 + p[1], b = p[2] * 100 + p[3];
+      return a <= b ? (x >= a && x <= b) : (x >= a || x <= b);
+    });
+  }
+
+  // Instant (UTC ms) of a destination-local date and "HH:MM", for a fixed UTC offset in hours.
+  function instant(o, hhmm, offset) {
+    var h = 0, mi = 0;
+    if (hhmm) { var p = hhmm.split(':'); h = +p[0]; mi = +p[1]; }
+    return Date.UTC(o.y, o.m - 1, o.d, h - offset, mi);
+  }
+  // Destination-local calendar date of an instant.
+  function localDate(ms, offset) { return fromUTC(ms + offset * 3600000); }
+
+  // One row -> what to do and when, for a visit date.
+  function compute(row, visit, peaks) {
+    var r = row.rule, kind = row.kind, out = { kind: kind, visit: visit };
+    if (kind === 'release') {
+      var op;
+      if (r[0] === 'days_before') op = addDays(visit, -r[1]);
+      else if (r[0] === 'month_day') { var s = shiftMonth(visit, -r[1]); op = { y: s.y, m: s.m, d: Math.min(r[2], daysIn(s.y, s.m)) }; }
+      else if (r[0] === 'same_date') { var e = addMonths(visit, -r[1]); op = e.d < visit.d ? addDays(e, 1) : e; }
+      else throw new Error('unknown release rule ' + r[0]);
+      out.date = op; out.time = row.time || ''; out.approx = !!row.approx;
+    } else if (kind === 'window') {
+      if (r[0] !== 'month_window') throw new Error('unknown window rule ' + r[0]);
+      var w = shiftMonth(visit, -r[1]);
+      out.date = { y: w.y, m: w.m, d: 1 }; out.end = { y: w.y, m: w.m, d: daysIn(w.y, w.m) }; out.time = '';
+    } else if (kind === 'lead') {
+      var n = r[0] === 'lead_peak' ? (inPeak(visit, peaks) ? r[2] : r[1]) : r[1];
+      out.date = addDays(visit, -n); out.lead = n; out.peak = r[0] === 'lead_peak' && n === r[2];
+    } else throw new Error('unknown kind ' + kind);
+    return out;
+  }
+
+  // Status text for "now" (UTC ms), judged on the destination calendar like the planner's TODAY().
+  function status(res, nowMs, offset, verb) {
+    var today = localDate(nowMs, offset);
+    var plural = function (n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); };
+    if (diffDays(res.visit, today) > 0) return { code: 'passed', text: 'Date passed' };
+    var dd = diffDays(today, res.date);
+    if (res.kind === 'release') {
+      if (dd === 1 && !res.approx) return { code: 'soon', text: 'Opens tomorrow' };
+      if (dd > 0) return { code: 'soon', text: (res.approx ? 'Opens in about ' : 'Opens in ') + plural(dd, 'day') };
+      if (dd === 0 && res.time && nowMs < instant(res.date, res.time, offset)) return { code: 'today', text: 'Opens today' };
+      return { code: 'now', text: 'On sale now' };
+    }
+    if (res.kind === 'window') {
+      if (dd > 0) return { code: 'soon', text: 'Lottery opens in ' + plural(dd, 'day') };
+      var left = diffDays(today, res.end);
+      if (left > 0) return { code: 'now', text: 'Lottery open, closes in ' + plural(left, 'day') };
+      if (left === 0) return { code: 'now', text: 'Lottery closes today' };
+      return { code: 'late', text: 'Lottery closed, watch for resale' };
+    }
+    if (dd > 0) return { code: 'soon', text: (verb || 'Book') + ' within ' + plural(dd, 'day') };
+    if (dd === 0) return { code: 'now', text: (verb || 'Book') + ' today' };
+    return { code: 'late', text: 'Past our tip date, ' + (verb || 'book').toLowerCase() + ' ASAP' };
+  }
+
+  // Sort key (UTC ms) for the timeline.
+  function sortKey(res, offset) { return instant(res.date, res.time || '00:00', offset); }
+
+  return {
+    parseISO: parseISO, iso: iso, addDays: addDays, diffDays: diffDays, inPeak: inPeak,
+    instant: instant, localDate: localDate, compute: compute, status: status, sortKey: sortKey
+  };
+})();
+(function(){
+  var D = {"offset": 9, "peaks": [[3, 20, 4, 10], [4, 29, 5, 5], [11, 1, 11, 30], [12, 28, 1, 3]], "rows": [{"key": "hotels", "action": "Book hotels in Tokyo, Kyoto and Osaka", "kind": "lead", "rule": ["lead_peak", 60, 90], "day": 1, "verb": "Book"}, {"key": "hakone", "action": "Book your Hakone ryokan", "kind": "lead", "rule": ["lead_peak", 60, 90], "day": 4, "verb": "Book"}, {"key": "nintendo", "action": "Enter the Nintendo Museum lottery", "kind": "window", "rule": ["month_window", 3], "day": 6, "verb": "Apply"}, {"key": "disney", "action": "Book Tokyo Disneyland or DisneySea", "kind": "release", "rule": ["same_date", 2], "time": "14:00", "day": 2, "verb": "Book"}, {"key": "usj", "action": "Book USJ tickets and Express Pass", "kind": "release", "rule": ["days_before", 60], "approx": true, "day": 7, "verb": "Book"}, {"key": "ghibli", "action": "Book Ghibli Museum tickets", "kind": "release", "rule": ["month_day", 1, 10], "time": "10:00", "day": 3, "verb": "Book"}, {"key": "pokemon", "action": "Book Pokemon Cafe", "kind": "release", "rule": ["month_day", 1, 1], "time": "18:00", "approx": true, "day": 1, "verb": "Book"}, {"key": "shinkansen", "action": "Book your Shinkansen seats", "kind": "release", "rule": ["same_date", 1], "time": "10:00", "day": 5, "verb": "Book"}, {"key": "teamlab", "action": "Book teamLab", "kind": "lead", "rule": ["lead", 21], "day": 3, "verb": "Book"}, {"key": "shibuyasky", "action": "Book Shibuya Sky (sunset slot)", "kind": "release", "rule": ["days_before", 14], "time": "00:00", "day": 2, "verb": "Book"}, {"key": "vjw", "action": "Register on Visit Japan Web", "kind": "lead", "rule": ["lead", 3], "day": 1, "verb": "Register"}, {"key": "esim", "action": "Buy your Japan eSIM", "kind": "lead", "rule": ["lead", 2], "day": 1, "verb": "Buy"}]};
+  var $ = function(id){ return document.getElementById(id); };
+  var inp = $('wb-d'), list = $('wb-list'), more = $('wb-more'), all = $('wb-all'), hint = $('wb-hint'), forEl = $('wb-for');
+  if(!inp || !list) return;
+  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function ga(n, p){ try { if(typeof gtag === 'function') gtag('event', n, p || {}); } catch(e){} }
+  var now = Date.now(), today = WTB.localDate(now, D.offset);
+  var def = WTB.iso(WTB.addDays(today, 75)), touched = false;
+  inp.value = def;
+  inp.min = WTB.iso(WTB.addDays(today, 1));
+  function url(){ var v = inp.value; return '/when-to-book/japan/' + (touched && WTB.parseISO(v) ? '#start=' + v : ''); }
+  function draw(){
+    var start = WTB.parseISO(inp.value);
+    if(!start){ return; }
+    var items = D.rows.map(function(r){
+      var res = WTB.compute(r, WTB.addDays(start, r.day - 1), D.peaks);
+      return { r: r, res: res, st: WTB.status(res, now, D.offset, r.verb), k: WTB.sortKey(res, D.offset) };
+    });
+    var up = items.filter(function(x){ return x.st.code === 'soon' || x.st.code === 'today'; }).sort(function(a, b){ return a.k - b.k; });
+    var open = items.filter(function(x){ return x.st.code === 'now' || x.st.code === 'late'; });
+    var show = open.slice(0, 2).concat(up).slice(0, 4);
+    list.innerHTML = show.map(function(x){
+      var d = x.res.date, isNow = x.st.code === 'now' || x.st.code === 'late';
+      return '<li><span class="wb-dt">' + d.d + '<small>' + MON[d.m - 1] + '</small></span><span class="wb-it"><b>' + esc(x.r.action) + '</b><em' + (isNow ? ' class="now"' : '') + '>' + esc(x.st.text) + '</em></span></li>';
+    }).join('');
+    var rest = items.length - show.length;
+    more.hidden = rest <= 0;
+    more.textContent = rest > 0 ? '+ ' + rest + ' more bookings on your list' : '';
+    forEl.textContent = 'for a trip starting ' + start.d + ' ' + MON[start.m - 1] + ' ' + start.y;
+    all.href = url();
+  }
+  inp.addEventListener('input', function(){ touched = true; if(hint) hint.hidden = true; draw(); });
+  inp.addEventListener('change', function(){ touched = true; if(hint) hint.hidden = true; draw(); ga('home_wtb_date'); });
+  $('wb-f').addEventListener('submit', function(e){ e.preventDefault(); ga('home_wtb_go', { placement: 'hero', changed: touched ? 'yes' : 'no' }); location.href = url(); });
+  all.addEventListener('click', function(){ ga('home_wtb_go', { placement: 'preview', changed: touched ? 'yes' : 'no' }); });
+  var soon = $('wb-soon'), NAMES = { korea: 'South Korea', europe: 'Europe', thailand: 'Thailand' };
+  var elseBox = $('wb-else'), elseBtn = document.querySelector('.wb-dest [data-else]');
+  function fillElse(tries){
+    var deals = (typeof DEALS !== 'undefined') ? DEALS : [];
+    if(!deals.length && tries < 20){ elseBox.innerHTML = '<p>Loading destinations...</p>'; setTimeout(function(){ fillElse(tries + 1); }, 250); return; }
+    var mk = (typeof activeMkt_ === 'function') ? activeMkt_() : 'all', c = {};
+    deals.forEach(function(d){
+      var k = d.destination; if(!k || k === 'All Destinations' || /japan|tokyo|osaka|kyoto|hokkaido|sapporo|okinawa|fukuoka/i.test(k)) return;
+      if(typeof mktMatch_ === 'function' && !mktMatch_(d, mk)) return;
+      c[k] = (c[k] || 0) + 1;
+    });
+    var keys = Object.keys(c).sort(function(a, b){ return c[b] - c[a] || (a < b ? -1 : 1); }).slice(0, 10);
+    if(!keys.length){ elseBox.innerHTML = '<p>No destination deals right now. <a href="/deals/">See all deals</a></p>'; return; }
+    elseBox.innerHTML = '<p>No booking calendar there yet, but these places have live deals today:</p><div>' +
+      keys.map(function(k){ return '<a href="/deals/?dest=' + encodeURIComponent(k) + '" data-dd="' + esc(k) + '">' + esc(k) + '</a>'; }).join('') +
+      '<a href="/deals/">All deals</a></div>';
+  }
+  if(elseBtn) elseBtn.addEventListener('click', function(){
+    var open = elseBox.hidden;
+    elseBox.hidden = !open; elseBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    soon.hidden = true;
+    if(open){ fillElse(0); ga('home_dest_else'); }
+  });
+  if(elseBox) elseBox.addEventListener('click', function(e){
+    var a = e.target.closest('a'); if(!a) return;
+    ga('home_dest_deals', { destination: a.getAttribute('data-dd') || 'all' });
+  });
+  document.querySelectorAll('.wb-dest [data-soon]').forEach(function(b){
+    b.addEventListener('click', function(){
+      if(elseBox){ elseBox.hidden = true; elseBtn.setAttribute('aria-expanded', 'false'); }
+      var k = b.getAttribute('data-soon');
+      soon.innerHTML = NAMES[k] + ' is on our list. Japan is ready now. <a href="https://t.me/CatavelSGTravelDeals" target="_blank" rel="noopener noreferrer">Get updates on Telegram</a>';
+      soon.hidden = false;
+      ga('home_dest_interest', { destination: k });
+    });
+  });
+  draw();
+})();
+</script>
+
 </body>
 </html>
