@@ -2394,7 +2394,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Melco Food & Dining Products and get $50 off when making a single net transaction of HK$100 or above with AlipayHK. Offer is not applicable to certain products as specified by Klook from time to time. Each HK users can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ctbcmar261000",
@@ -2565,23 +2565,6 @@
     "tcs": "This discount coupon is valid only for \"Huis Ten Bosch Ticket + JR Kyushu Round Trip Ticket\". Max discount of USD$15.\nApplicable package:\n\"Huis Ten Bosch Ticket - Enjoy! Huis Ten Bosch Ticket (1-Day Passport + round-trip train from Hakata Station)\"\n\"Enjoy! Huis Ten Bosch Ticket - Huis Ten Bosch 1day Ticket+ JR Kyushu Round Trip Discount Ticket\"\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: March 31st 2027",
     "status": "active",
     "is_expiring": false
-  },
-  {
-    "id": "vc_vuihqaff2026",
-    "ota": "Klook",
-    "promo_code": "VUIHQAFF2026",
-    "description": "South Korea Activities & Rail 10% off",
-    "type": "percent",
-    "discount": "10%",
-    "min_spend": "",
-    "max_discount": "",
-    "applicable_for": "All activities",
-    "valid_until": "2026-12-20",
-    "market": "VND",
-    "affiliate_link": "https://www.klook.com/deals?aid=115333",
-    "tcs": "10% off up to 300K no minspend. Applicable to almost all attractions, activities, tours, train and bus tickets in South Korea. For VN users with VN phone number. Each customer can use the offer once. Limited availability.",
-    "status": "active",
-    "is_expiring": true
   },
   {
     "id": "vc_pm26cn100",
@@ -3432,23 +3415,6 @@
     "tcs": "Save up to 40% OFF Suites and Studios, including breakfast and a bottle of champagne.",
     "status": "active",
     "is_expiring": false
-  },
-  {
-    "id": "vc_yrendmstb",
-    "ota": "Klook",
-    "promo_code": "YRENDMSTB",
-    "description": "Mahanakhon SkyWalk Ticket in Bangkok 20% off",
-    "type": "percent",
-    "discount": "20%",
-    "min_spend": "",
-    "max_discount": "",
-    "applicable_for": "All activities",
-    "valid_until": "2026-12-20",
-    "market": "THB",
-    "affiliate_link": "https://www.klook.com/deals?aid=115333",
-    "tcs": "This \"20%\" discount coupon is valid only for the following selected \"Mahanakhon SkyWalk Ticket in Bangkok\" packages. \n\nApplicable packages:\n\"Skywalk (10:00-15:30) + Skyverse\"\n\"Skywalk (16:00-19:00) + Skyverse\"\n\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
-    "status": "active",
-    "is_expiring": true
   },
   {
     "id": "vc_post264001123",
