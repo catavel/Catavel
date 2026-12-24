@@ -14,7 +14,7 @@
     "affiliate_link": "https://www.klook.com/en-SG/deals/coureg/15-singapore-things-to-do/?aid=115333",
     "tcs": "DBS/POSB Cardmembers with Singapore phone number and residence only. Valid with no min. spend on StarDream Cruises. Max discount of SGD870. Available for use on a first-come, first-served basis; code redemption does not guarantee availability for use.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_dbs5offklk2026",
@@ -31,7 +31,7 @@
     "affiliate_link": "https://www.klook.com/en-SG/deals/coureg/15-singapore-things-to-do/?aid=115333",
     "tcs": "DBS/POSB Cardmembers with Singapore phone number and residence only. Valid with no min. spend on Dream Cruises. Max discount of SGD870. Available for use on a first-come, first-served basis; code redemption does not guarantee availability for use.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klooknew",
@@ -65,7 +65,7 @@
     "affiliate_link": "https://www.klook.com/?aid=115333",
     "tcs": "Valid for new users in selected regions. One per customer.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_visa_cardholders_15_off_sitewide_every_f",
@@ -82,7 +82,7 @@
     "affiliate_link": "https://www.klook.com/?aid=115333",
     "tcs": "Pay with Visa. Auto-applied at checkout. No code needed.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_tripcar8",
@@ -99,7 +99,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56282&AID=2361654",
     "tcs": "Verified working March 2026. One-time use.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_tripflight26",
@@ -167,7 +167,7 @@
     "affiliate_link": "https://www.klook.com/en-SG/tetris/promo/goplay/?aid=115333",
     "tcs": "No stacking with other promotions (direct discounts on product, promocodes, discount codes, special rate packages etc.). First-come-first-serve basis. Limited check-outs only.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jpski25",
@@ -252,7 +252,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "All Trip.com SG users. 2% off flight bookings sitewide. Travel until 15 Jan 2027. Single-use per booking.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_travelersg26h",
@@ -269,7 +269,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12746&AID=2361654",
     "tcs": "All Trip.com SG users. 5% off hotel bookings sitewide. Travel until 15 Jan 2027. Single-use per booking.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_travelermy26f",
@@ -286,7 +286,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "All Trip.com MY users. 2% off flight bookings sitewide. Travel until 15 Jan 2027. Single-use per booking.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_travelermy26h",
@@ -303,7 +303,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12746&AID=2361654",
     "tcs": "All Trip.com MY users. 5% off hotel bookings sitewide. Travel until 15 Jan 2027. Single-use per booking.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_travelerhk26f",
@@ -320,7 +320,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "All Trip.com HK users. 2% off flight bookings sitewide. Travel until 15 Jan 2027. Single-use per booking.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_travelerhk26h",
@@ -337,7 +337,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12746&AID=2361654",
     "tcs": "All Trip.com HK users. 5% off hotel bookings sitewide. Travel until 15 Jan 2027. Single-use per booking.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_amex26h",
@@ -354,7 +354,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12746&AID=2361654",
     "tcs": "American Express HK only. Tiered: 6% off min. HK$1-2499, 7% off min. HK$2500-3499, 8% off min. HK$3500+. Travel until 15 Jan 2027. Cannot combine with other promos.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_amex26f",
@@ -371,7 +371,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "American Express HK only. Tiered: HK$50 off min. HK$2000-3999, higher tiers available. Travel until 15 Jan 2027. Cannot combine with other promos.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_citipf03",
@@ -388,7 +388,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "Citi Prestige HK only. HK$500 off flights with min. spend HK$2500 pre-tax. Quota refreshed monthly 1st at 00:00. One-time use. First-come first-served basis.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_trip_com_apac_visa_3_off_flights",
@@ -439,7 +439,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "Weekly flash sale every Wednesday at 12AM. Up to 50% off flights and hotels. Limited quota. First-come first-served basis. All Trip.com users.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_trip_com_new_user_welcome_up_to_20_off_h",
@@ -456,7 +456,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12746&AID=2361654",
     "tcs": "New Trip.com users only. Up to 20% off first hotel booking plus up to S$20 off flight booking. Activated upon sign-up.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agodadeal8",
@@ -473,7 +473,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "Universal code for all Agoda users. Up to 8% off hotel bookings worldwide. Max discount US$21. No min. spend required. Valid 1 month after redemption.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_app_10_off_first_booking",
@@ -490,7 +490,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "New app users only. 10% off first hotel booking via Agoda mobile app. Auto-applied on app checkout. One-time use.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_malaysia_visa_up_to_16_off_hotels",
@@ -507,7 +507,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "Visa cards issued in Malaysia only. Up to 16% off hotel bookings. Activated via agoda.com/visamy landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_hk_hsbc_up_to_25_off_hotels",
@@ -524,7 +524,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "HSBC Hong Kong credit card holders only. Up to 25% off hotels. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_hk_citi_7_off_hotels",
@@ -541,7 +541,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "Citi Hong Kong credit card holders only. 7% off hotels. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_hk_bea_7_off_hotels",
@@ -558,7 +558,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "Bank of East Asia HK credit card holders only. 7% off global hotels. Stay until 30 Jun 2027. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_sg_dbs_posb_extra_15_off",
@@ -575,7 +575,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "DBS and POSB Singapore cardholders only. Extra 15% off overseas stays. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_sg_hsbc_15_off",
@@ -592,7 +592,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "HSBC Singapore credit card holders only. 15% off hotels. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_eco_deals_15_off_green_hotels",
@@ -609,7 +609,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "Eco-certified participating hotels only. 15% off. $1 donation per booking to WWF. Ongoing program. All users.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_agoda_welcome_back_global_up_to_30_off",
@@ -626,7 +626,7 @@
     "affiliate_link": "https://www.agoda.com/?cid=1961800",
     "tcs": "Up to 30% off hotels in Bangkok Tokyo Paris Dubai Singapore and more. Check-in within 90 days of booking. Property-dependent availability.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_welcome5",
@@ -643,7 +643,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "New users only. 5% off first booking on tours and activities worldwide. Min. spend US$30. Max discount US$3. One-time use.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_app_first_order_5_off",
@@ -660,7 +660,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "New app users only. 5% off first in-app booking. Auto-applied on app checkout. One-time use.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_student_beans_12_off",
@@ -677,7 +677,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Verified students only via Student Beans registration. 12% off selected activities. Activated via Student Beans link.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_southeast_asia_5_off_tours",
@@ -694,7 +694,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Selected Southeast Asia tours and attractions only. 5% off. All users.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_weekend_8_off",
@@ -711,7 +711,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Weekend promotional periods only. 8% off selected bookings across tours transport and attractions. All users.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_china_6_off",
@@ -728,7 +728,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Selected China products only. 6% off tours attraction tickets and destination experiences. All users.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_charter_up_to_92_off",
@@ -762,7 +762,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Selected Chimelong attraction tickets only. Up to 80% off. All users.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_app_12_off_travel_activities",
@@ -779,7 +779,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "App-only bookings. 12% off travel activities and experiences with min. spend $300. Max discount $50.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_hk_app_macau_hk_100_off",
@@ -796,7 +796,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Hong Kong users only. App-only bookings. HK$100 off Macau travel bookings with min. spend HK$800.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_sg_private_charter_11_off",
@@ -813,7 +813,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Singapore users only. 11% off private charters with min. spend S$233. One-time use per account.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_sg_transport_s_7_off",
@@ -830,7 +830,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Singapore users only. S$7 off transport bookings with min. spend S$100. One-time use per account.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_malaysia_cimb_new_user_rm15_off",
@@ -847,7 +847,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "CIMB Malaysia new users only. RM15 off with no min. spend. One-time use per account.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_malaysia_cimb_existing_5_off",
@@ -864,7 +864,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "CIMB Malaysia existing users. 5% off eligible activities.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_malaysia_hong_leong_rm10_off",
@@ -881,7 +881,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Hong Leong Bank Malaysia only. RM10 off with min. spend RM150. One-time use per account.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kkday_malaysia_hong_leong_rm25_off",
@@ -898,7 +898,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=33463&AID=2361654",
     "tcs": "Hong Leong Bank Malaysia only. RM25 off with min. spend RM300. One-time use per account.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_triptrain2p",
@@ -949,7 +949,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56499&AID=2361654&Type=21&r=",
     "tcs": "Railcard 10% off existing user",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ukra20",
@@ -1102,7 +1102,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=",
     "tcs": "Weekly Up to RM80 OFF\n\nAttractions & Tours Flash Sale\n\nDrop time - 12:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_3",
@@ -1119,7 +1119,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=",
     "tcs": "Attractions & Tours Flash Sale\n\nDrop time - 12:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_4",
@@ -1136,7 +1136,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fmy.trip.com%2Fsale%2Fw%2F27386%2Ffamilytraveldeals.html%3Flocale%3Den-my%26curr%3Dmyr%26transparentBar%3D1",
     "tcs": "Hotel Discount up to 40% OFF\n\nHotel up to RM50/RM250\n\nDrop time -07:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_5",
@@ -1153,7 +1153,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fmy.trip.com%2Fsale%2Fw%2F24663%2Fsuperlokal.html%3Flocale%3Den-my%26curr%3Dmyr%26transparentBar%3D1",
     "tcs": "Flight RM15/RM300 Hotel RM15/RM300\n\nDrop time - 12:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_6",
@@ -1170,7 +1170,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fmy.trip.com%2Fsale%2Fw%2F26497%2Fgo-thailand.html%3Flocale%3Den-my%26curr%3Dmyr",
     "tcs": "30% OFF Flight (Cap RM100) 30% OFF Hotel (Cap RM70)\n\nDrop time - 12:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_7",
@@ -1187,7 +1187,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fzoo.ibu.ctripcorp.com%2Fpromo%2Fdetail%2F15500%2Fbasic%3Flocale%3Den-MY",
     "tcs": "*varies\n\nDrop time - 10:00 AM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_8",
@@ -1204,7 +1204,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fmy.trip.com%2Fsale%2Fw%2F27386%2Ffamilytraveldeals.html%3Flocale%3Den-my%26curr%3Dmyr%26transparentBar%3D1",
     "tcs": "Flight up to RM100 OFF Hotel up to RM65 OFF Attractions & Tours up to RM15 OFF\n\nDrop time - 10:00 AM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_9",
@@ -1221,7 +1221,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fmy.trip.com%2Fsale%2Fw%2F19280%2Fgochina.html%3Flocale%3Den-MY",
     "tcs": "Weekly Up To RM120 OFF Flights & Hotel\n\nDrop time - 12:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_10",
@@ -1238,7 +1238,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56314&AID=2361654&Type=21&r=https%3A%2F%2Fmy.trip.com%2Fsale%2Fw%2F24663%2Fsuperlokal.html%3Flocale%3Den-my%26curr%3Dmyr%26transparentBar%3D1",
     "tcs": "10% OFF (Cap RM50) Flights (Min 2 Pax Return)\n\n20% Car Rental (Cap RM40)\n\nDrop time - 12:00 PM",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_hotelonapp",
@@ -1272,7 +1272,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Enjoy HK$100 instant discount at Klook Platform upon making a Single Net Transaction of HK$1,000 on Selected Global Hotel Room Only with Standard Chartered Visa and Mastercard® & Multi-Currency Mastercard debit card (Except Standard Chartered Cathay Mastercard) and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only while the quota lasts. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_scbcx26ht100",
@@ -1289,7 +1289,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Enjoy HK$100 instant discount at Klook Platform upon making a Single Net Transaction of HK$900 on Selected Global Hotel Room Only with Standard Chartered Cathay Mastercard® and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only while the quota lasts. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_protecthk26",
@@ -1306,7 +1306,7 @@
     "affiliate_link": "https://www.klook.com/?aid=115333",
     "tcs": "Valid for Hong Kong residents only. One-time use per account. Applicable to selected travel insurance products.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ct350p",
@@ -1544,7 +1544,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "일본 어트랙션 5% 할인(일부 상품 제외) / 최소 구매 금액 없음 / 최대 4천원 할인 가능 / 1 계정당 1회 사용 가능 / 쿠폰 유효기간: 2026년 12월 31일까지 / 쿠폰 예산 조기 소진 시 별도 고지 없이 쿠폰 마감 / 상품 환불 시 쿠폰 반환 불가",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_boctb26tta",
@@ -1561,7 +1561,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Cardholders who spend upon single net spending of HK$800 on Global Attractions and Theme Parks with BOC Taobao World Mastercard can enjoy HK$100 instant discount at Klook Platform and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to the related products of Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only each month. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_takayama2800",
@@ -1595,7 +1595,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Cardholders who spend upon single net spending of HK$1,000 on Global Hotel and Staycation Package with BOC Taobao World Mastercard can enjoy HK$200 instant discount at Klook Platform and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to the related products of Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only each month. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_sunmstb",
@@ -1629,7 +1629,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 透過指定連結進入Klook，結帳輸入指定活動優惠碼，並以指定信用卡全額付款，方可適用「Klook海外飯店85折 」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣700元。\n- 優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ctbccihot262h8",
@@ -1646,7 +1646,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 透過指定連結進入Klook，結帳輸入指定活動優惠碼，並以指定信用卡全額付款，方可適用「Klook海外飯店8折 」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_esunsks2688",
@@ -1663,7 +1663,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/7/15 00:00 - 2026/12/31 23:59。\n活動優惠辦法：不限新舊客，單筆消費綁定玉山信用卡並全額付款，結帳輸入指定活動優惠碼「ESUNSKS2688」方可適用。\n優惠碼每個帳號每月限使用1次，最高折抵金額為新台幣300元。\n優惠碼於7/15凌晨0時開放領取。\n優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_cmlq4hotel",
@@ -1680,7 +1680,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "1. Promotion period from August 21 2026 18:30 to December 31, 2026 23:59, both dates inclusive.\n2. Promo code(s) are valid till December 31, 2026 23:59.\n3. Applicable to HK users enjoy $310 OFF discount on Chimelong Hotels (Staycation Package) without minimum spend (only applicable to Guangzhou and Qingyuan hotels)\n4. Each user can use this discount only once.\n5. Limited quota. Discount is available on a first-come-first-served basis and while stocks last.\n6. Discount code will become invalid once it reaches the usage limit.\n7. Terms and conditions apply.\n6. Discount code will become invalid once it reaches the usage limit.\n7. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_cmlq4park",
@@ -1697,7 +1697,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "1. Promotion period from August 21 2026 18:30 to December 31, 2026 23:59.\n2. Promo code(s) are valid till December 31, 2026 23:59.\n3. Applicable to HK users enjoy 50% OFF discount on Chimelong tickets (only applicable to Guangzhou and Qingyuan parks). Maximum discount is HK$50.\n4. Each user can use this discount only once.\n5. Limited quota. Discount is available on a first-come-first-served basis and while stocks last.\n6. Discount code will become invalid once it reaches the usage limit.\n7. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_alp25ht100",
@@ -1714,7 +1714,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Selected Hotel Room Only and get HKD 100 off when making a single net transaction of HKD 1,000 or more with AlipayHK. To redeem the offer, enter promo code: ALP25HT100. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_hkeumobq4",
@@ -1731,7 +1731,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is applicable to European transportation products. A minimum spend of HK$1500 is required, with a maximum discount of HK$350.\nEach user is limited to one use. The number of discount codes is limited and will be applied on a first-come, first-served basis at checkout. If a warning appears at checkout indicating that the discount code is not applicable, it means the usage limit for that discount code has been reached. The final discount amount will be subject to what is displayed on the checkout page. Valid until: December 31st, 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_no_code_needed_11",
@@ -1782,7 +1782,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "For Hong Kong users, a HK$586 discount will be applied to purchases of HK$1,172 or more on selected Shenzhen Qianhai products on the Klook platform with UnionPay credit card or debit card. Users must successfully enter the designated promo code on the checkout page. (The offer is not applicable to certain products specified by Klook from time to time.) Each user can use this promo code once, while supplies last. The number of promo codes is limited and available on a first-come, first-served basis, while supplies last. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upiszqhhtl3",
@@ -1799,7 +1799,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "For Hong Kong users, a HK$410 discount will be applied to purchases of HK$820 or more on selected Shenzhen Qianhai products on the Klook platformwith UnionPay credit card or debit card. Users must successfully enter the designated promo code on the checkout page. (The offer is not applicable to certain products specified by Klook from time to time.) Each user can use this promo code once, while supplies last. The number of promo codes is limited and available on a first-come, first-served basis, while supplies last. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upiszqhatt1",
@@ -1816,7 +1816,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "For Hong Kong users, a HK$465 discount will be applied to purchases of HK$930 or more on selected Shenzhen Qianhai products on the Klook platform with UnionPay credit card or debit card. Users must successfully enter the designated promo code on the checkout page. (The offer is not applicable to certain products specified by Klook from time to time.) Each user can use this promo code once, while supplies last. The number of promo codes is limited and available on a first-come, first-served basis, while supplies last. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upiszqhatt2",
@@ -1833,7 +1833,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "For Hong Kong users, a HK$293 discount will be applied to purchases of HK$586 or more on selected Shenzhen Qianhai products on the Klook platform with UnionPay credit card or debit card. Users must successfully enter the designated promo code on the checkout page. (The offer is not applicable to certain products specified by Klook from time to time.) Each user can use this promo code once, while supplies last. The number of promo codes is limited and available on a first-come, first-served basis, while supplies last. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_zhhqcmlhtl1",
@@ -2445,7 +2445,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book selected Shenzhen Qianhai products and get HKD 1,172 off when making a single net transaction of HKD 2,344 or more with PayMe. To redeem the offer, enter promo code: PMSZQHHTL1. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_dbs26ht100",
@@ -2479,7 +2479,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/10/1 - 2026/12/31\n活動優惠辦法：消費Klook全站商品，綁定彰化銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「全球指定樂園9折」優惠。\n優惠碼每個帳號限使用1次，最高折抵金額為新台幣400元。\n優惠碼限量2,000組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。\n上述優惠不得於日本環球影城/日本環球影城快速通關券等相關商品使用，獨家及優惠商品恕不提供折扣，詳細不適用商品請參閱服務條款。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klehot7526q4",
@@ -2496,7 +2496,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 透過指定連結進入Klook，於Klook飯店服務頁面搜尋預訂飯店，結帳輸入指定活動優惠碼，並以國泰世華長榮航空聯名卡極致無限卡/無限卡全額付款，方可適用「Klook海外飯店75折」優惠。\n- 優惠碼每個帳號每季限使用1次，最高折抵金額為新台幣1,500元。\n- 優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klehot8526q4",
@@ -2513,7 +2513,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 透過指定連結進入Klook，於Klook飯店服務頁面搜尋預訂飯店，結帳輸入指定活動優惠碼，並以國泰世華長榮航空聯名卡極致御璽卡/御璽卡全額付款，方可適用「Klook海外飯店85折」優惠。\n- 優惠碼每個帳號每季限使用1次，最高折抵金額為新台幣500元。\n- 優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_loveph300",
@@ -2530,7 +2530,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "僅限台灣用戶，使用Klook訂購菲律賓商品，輸入優惠碼享8折優惠，最高可折抵新台幣$300，使用期限至2026/12/31。優惠碼不得於JR交通票券、日本環球影城快速通關、東京迪士尼、機票、禮券/商品卡與部分餐券相關商品使用，獨家及優惠商品恕不提供折扣，優惠碼數量有限，以結帳先後順序為主，若結帳畫面出現不適用，表示此優惠碼已達到使用上限。商品頁面顯示的價格可能因匯率與季節因素變動，請以實際訂購時的結帳金額為準。優惠每會員限用乙次，逾期視同放棄，不得主張折現、點數或以其他商品替代。優惠券使用後即失效，不論任何原因（包含不可抗力之因素）取消訂單，優惠券恕無法返還。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_sgforfun",
@@ -2547,7 +2547,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "僅限台灣用戶，使用Klook訂購新加坡商品，輸入優惠碼享8折優惠，最高可折抵新台幣$300，使用期限至2026/12/31。優惠碼不得於JR交通票券、日本環球影城快速通關、東京迪士尼、機票、禮券/商品卡與部分餐券相關商品使用，獨家及優惠商品恕不提供折扣，優惠碼數量有限，以結帳先後順序為主，若結帳畫面出現不適用，表示此優惠碼已達到使用上限。商品頁面顯示的價格可能因匯率與季節因素變動，請以實際訂購時的結帳金額為準。優惠每會員限用乙次，逾期視同放棄，不得主張折現、點數或以其他商品替代。優惠券使用後即失效，不論任何原因（包含不可抗力之因素）取消訂單，優惠券恕無法返還。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jrbusan26",
@@ -2581,7 +2581,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Mainland China Activities and get HKD 100 off when making a single net transaction of HKD 800 or more with PayMe. To redeem the offer, enter promo code: PM26CN100. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_pm26hk100b",
@@ -2598,7 +2598,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Local Food & Dining and Theme Park and get HKD 100 off when making a single net transaction of HKD 800 or more with PayMe. To redeem the offer, enter promo code: PM26HK100B. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_twsim1001",
@@ -2615,7 +2615,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "僅限台灣用戶使用 Klook 訂購指定 Klook eSIM ( 日本 / 韓國 / 泰國 / 香港 / 中國 / 越南) 之7天總流量1GB方案，輸入優惠碼享 NT$10 起優惠價，可補價差購買其他天數方案，實際折扣以最終結帳頁面為準。優惠碼使用期限至2026年12月31日 23:59。優惠碼數量有限，以結帳先後順序為主，若結帳畫面出現不適用，表示此優惠碼已達到使用上限。商品頁面顯示的價格可能因匯率與季節因素變動，請以實際訂購時的結帳金額為準。優惠每會員限用乙次，逾期視同放棄，不得主張折現、點數或以其他商品替代。優惠券使用後即失效，不論任何原因（包含不可抗力之因素）取消訂單，優惠券恕無法返還。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_bonskiq48off",
@@ -2632,7 +2632,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "1. Promotion period from now to Dec 31, 2026 23:59, both dates inclusive.\n2. Promo code(s) are valid till Dec 31, 2026 23:59.\n3. Applicable to HK users enjoy 8% OFF discount, capped at $75 when purchase over HK$800 , on all Guangzhou Bonski Ticket packages. \n4. Each user can use this discount only once.\n5. Limited quota. Discount is available on a first-come-first-served basis and while stocks last.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_euatt5off1022",
@@ -2649,7 +2649,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Europe Attractions\".\nApplicable Activities:\n\"Seville: Royal Alcazar Ticket - UNESCO World Heritage Site\"\n\"Royal Palace of Madrid: Entry Tickets and Guided Tours\"\n\"Granada: Alhambra & Nasrid Palaces Ticket\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendhkmoatt5",
@@ -2666,7 +2666,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"HK & Macau Attractions\".\nApplicable Activities:\n\"M+ Museum Ticket\"\n\"Ngong Ping 360 Cable Car Ticket in Hong Kong\"\n\"Ocean Park Hong Kong Ticket\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendidatt5",
@@ -2683,7 +2683,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Trans Studio Bali Ticket\".\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendjpatt5",
@@ -2700,7 +2700,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Japan Attractions\".\nApplicable Activities:\n\"Enjoy! Huis Ten Bosch Ticket\"\n\"Enoshima Aquarium Ticket in Fujisawa\"\n\"Kyoto Aquarium Admission Ticket\"\n\"UZUMASA KYOTO VILLAGE Ticket\"\n\"Sumida Aquarium Ticket in Tokyo\"\n\"HARUKAS 300 Observatory Ticket\"\n\"Huis Ten Bosch Ticket\"\n\"LEGOLAND® Japan Ticket\"\n\"Sanrio Puroland Tokyo Ticket\"\n\"teamLab Borderless Tickets: MORI Building DIGITAL ART MUSEUM\"\n\"teamLab Planets TOKYO Ticket\"\n\"SHIBUYA SKY Ticket\"\n\"Harry Potter Studio Tour Tokyo\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendcnatt5",
@@ -2717,7 +2717,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Mainland China Attractions\".\nApplicable Activities:\n\"Chongqing 1949 - A must-see Hongyan performance in Chongqing, with a 360-degree rotating auditorium, recreating Chongqing 70 years ago.\"\n\"Shanghai Tower Ticket\"\n\"Hunan Zhangjiajie Tianmen Mountain Scenic Area Package Ticket\"\n\"POPLAND Ticket\"\n\"Zhangjiajie National Forest Park Tickets\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendmyatt5",
@@ -2734,7 +2734,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Sunway Lagoon Ticket\".\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendmeatt5",
@@ -2751,7 +2751,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Middle East Attractions\".\nApplicable Activities:\n\"Yas Island Ticket\"\n\"SeaWorld Admission in Abu Dhabi\"\n\"Ferrari World Ticket in Abu Dhabi\"\n\"Warner Bros. World Abu Dhabi Ticket\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendanzatt5",
@@ -2768,7 +2768,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Oceania Attractions\".\nApplicable Activities:\n\"Blue Mountains Scenic World Ticket\"\n\"Taronga Zoo Sydney Ticket\"\n\"Featherdale Sydney Wildlife Park Ticket\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendsgatt5",
@@ -2785,7 +2785,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Singapore Attractions\".\nApplicable Activities:\n\"Sentosa Adventure Cove Waterpark Ticket\"\n\"Singapore Oceanarium Ticket\"\n\"Rainforest Wild Adventure Ticket | Mandai Wildlife Reserve, Singapore\"\n\"Singapore Zoo Ticket | Mandai Wildlife Reserve, Singapore\"\n\"Bird Paradise Ticket | Mandai Wildlife Reserve, Singapore\"\n\"River Wonders Ticket | Mandai Wildlife Reserve, Singapore\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendtwatt5",
@@ -2802,7 +2802,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Suzuka Circuit Park Ticket in Kaohsiung\".\nApplicable Activities:\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendthatt5",
@@ -2819,7 +2819,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Thailand Attractions\".\nApplicable Activities:\n\"[Official] Muay Thai (Boxing) Match at Rajadamnern Stadium\"\n\"Mahanakhon SkyWalk Ticket in Bangkok\"\n\"Safari World Bangkok Ticket\"\n\"Sea Life Bangkok Ocean World Ticket\"\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendukatt5",
@@ -2836,7 +2836,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for the following selected \"Warner Bros. Studio Tour London - The Making of Harry Potter\".\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_oap5offyearend",
@@ -2853,7 +2853,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Osaka Amazing Pass\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ush5offyearend",
@@ -2870,7 +2870,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Universal Studios Hollywood Tickets\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearenduso5",
@@ -2887,7 +2887,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Universal studios orlando\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_hfikspp5off",
@@ -2904,7 +2904,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Have Fun in Kansai Premium Pass (Includes Universal Studios Japan)\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yearendubr5",
@@ -2921,7 +2921,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Universal studios beijing\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yegcph5off",
@@ -2938,7 +2938,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Guangzhou Chimelong Panda Hotel\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yechg5off",
@@ -2955,7 +2955,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Chimelong Hotel Guangzhou\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yechbhz5off",
@@ -2972,7 +2972,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Chimelong Hengqin Bay Hotel Zhuhai\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yechit5off",
@@ -2989,7 +2989,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Chimelong Hengqin Island Theatre\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yeqcgch5off",
@@ -3006,7 +3006,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Qingyuan Chimelong Giraffe Castle Hotel\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yecphz5off",
@@ -3023,7 +3023,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Chimelong Penguin Hotel Zhuhai\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yecsh5off",
@@ -3040,7 +3040,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Chimelong Spaceship Hotel\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yehkdlpt5off",
@@ -3057,7 +3057,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Hong Kong Disneyland Park Ticket\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_yeshdl5off",
@@ -3074,7 +3074,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"Shanghai Disneyland Ticket\". Max discount of 3 USD.\nThe number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_tokyoatt5_",
@@ -3091,7 +3091,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid for selected Tokyo attractions. Max discount of 3 USD. The number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st 2026",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_vnatt5off",
@@ -3108,7 +3108,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for selected \"Vietnam Attractions\".\nBy entering the designated promo code on the check out page, you can enjoy an immediate 5% discount on your ticket price, with a maximum discount capped at USD$3 per transaction. This offer is limited to one-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klookyes12atome",
@@ -3125,7 +3125,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Exclusively for Atome app users only - Minimum spend RM600 on all activities",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ccba26all80",
@@ -3278,7 +3278,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "미국 렌트카 10% 할인 (50만원 이상 구매 시, 최대 5만원 할인) / 유효 기간: 26년 12월 31일 23시 59분까지 / 계정별 1회 사용 가능 / 타 쿠폰과 중복 적용 불가 / 본 쿠폰은 결제 선착순 마감으로 쿠폰 등록 후 미사용시 다른 고객이 사용 가능하며 별도 고지 없이 마감됩니다 / 업체측의 취소 또는 고객 요청으로 인한 환불 발생시 본 쿠폰은 반환되지 않습니다 /  26년 12월 31일까지 반납하는 차량 서비스에 대해서만 적용 가능",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klkjpcar20000",
@@ -3295,7 +3295,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "일본 렌트카 2만원 할인 (25만원 이상 구매 시) / 유효 기간: 26년 12월 31일 23시 59분까지 / 계정별 1회 사용 가능 / 타 쿠폰과 중복 적용 불가 / 본 쿠폰은 결제 선착순 마감으로 쿠폰 등록 후 미사용시 다른 고객이 사용 가능하며 별도 고지 없이 마감됩니다 / 업체측의 취소 또는 고객 요청으로 인한 환불 발생시 본 쿠폰은 반환되지 않습니다 /  26년 12월 31일까지 반납하는 차량 서비스에 대해서만 적용 가능",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_pm26ht100d",
@@ -3312,7 +3312,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Global Selected Hotel Room only and get HKD 100 off when making a single net transaction of HKD 1,000 or more. To redeem the offer, enter promo code: PM26HT100D. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_euwinterta",
@@ -3329,7 +3329,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Get 5% off (maximum $130 HKD off) when book Europe Tours & Activities products with order worth $1300 or above (Destinations include: Belgium, Denmark, Finland, France, Germany, Greece, Iceland, Ireland, Italy, Netherlands, Norway, Portugal, Spain, Switzerland, United Kingdom) .  Each Klook user can only use this code once. Limited coupon, first come first serve. Please refer to the payment page for the actual discount amount.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_euwinteratt",
@@ -3346,7 +3346,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Get 5% off (maximum $80 HKD off) when book Europe attraction products worth more than HK$800 (Destinations include: Belgium, Denmark, Finland, France, Germany, Greece, Iceland, Ireland, Italy, Netherlands, Norway, Portugal, Spain, Switzerland, United Kingdom). Each Klook user can only use this code once. Limited coupon, first come first serve. Please refer to the payment page for the actual discount amount.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_goodtripoka10",
@@ -3363,7 +3363,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Hong Kong users who book tickets for Okinawa All Products  (including attractions, theme parks, day tours, activities, hotels, car rentals, private transfers, only applicable to instant confirmation and non-refundable car service bookings and hotel bookings) (excluding designated products determined by Klook), with minimium spending of HK$300, can enjoy 10% off, maximum discount is HK$30. Pick-up Date and Time: now-31Dec2026(23:59), Drop-off Date and Time:now-31Dec2026(23:59). Each user can only use the promo code once and it cannot be combined with other offers. Discount is available on a first-come-first-served basis and while stocks last. Discount code will become invalid once it reaches the usage limit. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_dnesim100",
@@ -3380,7 +3380,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "限台灣用戶，於 Klook 平台訂購亞洲 5G eSIM ，消費滿 NT$101輸入優惠碼享 NT$100 折抵，實際折扣以最終結帳頁面為準。優惠碼使用期限至2026年12月31日 23:59。優惠碼數量有限，以結帳先後順序為主，若結帳畫面出現不適用，表示此優惠碼已達到使用上限。商品頁面顯示的價格可能因匯率與季節因素變動，請以實際訂購時的結帳金額為準。優惠每會員限用乙次，逾期視同放棄，不得主張折現、點數或以其他商品替代。優惠券使用後即失效，不論任何原因（包含不可抗力之因素）取消訂單，優惠券恕無法返還。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_euukstp7cn",
@@ -3414,7 +3414,7 @@
     "affiliate_link": "https://clk.omgt1.com/?PID=56894&AID=2361654&Type=21&r=https%3A%2F%2Fwww.radissonhotels.com%2Fen-us%2Fhotel-deals%2Fartotel-black-friday-exclusive",
     "tcs": "Save up to 40% OFF Suites and Studios, including breakfast and a bottle of champagne.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_post264001130",
@@ -3448,7 +3448,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Exclusively for Bank Muamalat cardholders only - For All Activities",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_posths268512",
@@ -3465,7 +3465,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/4/1-2027/3/31。\n活動優惠辦法：每月消費Klook高鐵國旅聯票，綁定中華郵政VISA金融卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 高鐵國旅聯票滿1,000折100」優惠。\n優惠碼每月每個帳號限使用1次，車票消費滿新台幣1,000元，最高折抵金額為新台幣100元。 (車票消費需滿新台幣1,000元，優惠碼不適用加購商品)。\n優惠碼於每月1號凌晨0時開放領取，須於當月使用完畢，次月則失效。\n上述優惠碼每月限量100組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。\n優惠碼僅適用高鐵國旅聯票之車票，實際適用範圍Klook保有最終解釋權。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_kjcb2612",
@@ -3482,7 +3482,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 單筆消費綁定JCB晶緻等級以上信用卡或簽帳卡，購買國內指定玩樂體驗行程滿新台幣$2,000元，結帳輸入指定活動優惠碼，並以指定信用卡全額付款，方可適用優惠。\n- 優惠碼每月於每個帳號限使用1次，最高折抵金額為新台幣200元。\n- 優惠碼每月限量1,000組，以結帳先後順序為準。\n- JCB卡別確認請洽各發卡銀行。\n- 指定玩樂體驗行程可能因行程供應、季節活動等因素彈性調整，恕不另行通知，實際適用範圍依本活動頁面顯示的最新商品為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_cube269512",
@@ -3499,7 +3499,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費綁定國泰世華全信用卡，結帳輸入指定活動優惠碼，並以國泰世華全信用卡全額付款，方可適用「Klook 海外商品95折」優惠。\n- 本優惠碼適用Visa, Mastercard及JCB，實際折扣以最終結帳頁面為準。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_esun269512",
@@ -3516,7 +3516,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook海外商品，綁定玉山銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼每月限量100組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_dbs269512",
@@ -3533,7 +3533,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook海外商品，綁定星展銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼每月限量50組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_dbs2645012",
@@ -3550,7 +3550,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 結帳輸入指定活動優惠碼，並以星展銀行信用卡全額付款，方可適用「全站商品滿3,000折450」優惠。\n- 優惠碼每月每個帳號限使用1次，最高折抵金額為新台幣450元。\n- 優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ubot269512",
@@ -3567,7 +3567,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook海外商品，綁定聯邦銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼每月限量100組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ubottm2625012",
@@ -3584,7 +3584,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook全球體驗/交通商品，綁定聯邦銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook全球體驗/交通85折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣250元。\n- 優惠碼每月限量200組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_fcb269512",
@@ -3601,7 +3601,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook海外商品，綁定第一銀行信用卡結帳，並輸入指定活動優惠碼「FCB2695XX」(XX每月更新) 成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 上述優惠碼每月限量100組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_chb269512",
@@ -3618,7 +3618,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook海外商品，綁定彰化銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼每月限量50組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_chb26912",
@@ -3635,7 +3635,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook全站商品，綁定彰化銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「全站商品9折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣150元。\n- 上述優惠碼每月限量300組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_huwnan269512",
@@ -3652,7 +3652,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook海外商品，綁定華南銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 優惠碼每月限50組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_huwnan2640012",
@@ -3669,7 +3669,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 消費Klook全站商品，綁定華南銀行信用卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「全站商品滿5,000折400」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣400元。\n- 優惠碼每月限量250組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。\n-優惠碼不適用特定美食餐券及體驗活動等特殊商品，例如：家樂福、大潤發、7-11、全家、星巴克、肯德基、麥當勞等連鎖餐飲即享券(禮物卡)。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_aftee269512",
@@ -3686,7 +3686,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 活動優惠辦法：消費Klook全站商品，綁定Aftee結帳，並輸入指定活動優惠碼「AFTEE2695XX」(XX每月更新) 成功完成付款，方可適用「Klook 海外商品95折」優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 上述優惠碼每月限145組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_fcbhot268512",
@@ -3703,7 +3703,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "-活動優惠辦法：消費Klook全球飯店，綁定第一銀行信用卡結帳，並輸入指定活動優惠碼「FCBHOT2685XX」(XX每月更新) 成功完成付款，方可適用「Klook全球飯店 85 折」優惠。\n-優惠碼每個帳號限使用1次，最高折抵金額為新台幣400元。\n-上述優惠碼每月限量150組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jcardkr7512",
@@ -3720,7 +3720,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "-活動優惠辦法：消費Klook韓國鐵路商品，綁定富邦J卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 韓國鐵路75折」優惠。\n-優惠碼每月每個帳號限使用1次，最高折抵金額為新台幣200元。\n-上述優惠碼每月限量200組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jcardho0912",
@@ -3737,7 +3737,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠辦法：消費Klook星野集團指定飯店，綁定富邦J卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 星野集團指定飯店9折」優惠。\n優惠碼每月每個帳號限使用1次，最高折抵金額為新台幣500元。\n上述優惠碼每月限量100組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jcard269512",
@@ -3754,7 +3754,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠辦法：每月消費Klook海外商品，綁定富邦J卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook海外商品天天折千」優惠。\n優惠碼每月於每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n上述優惠碼每月限量30組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_esuntu26912",
@@ -3771,7 +3771,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/10/01 00:00 - 2027/03/31 23:59。活動優惠辦法：不限新舊客，單筆消費綁定玉山信用卡並全額付款，結帳輸入指定活動優惠碼方可適用「海外一日遊＆日韓滑雪行程9折」優惠：2026年10月優惠序號：「ESUNTU26910」＆2026年11月優惠序號：「ESUNTU26911」＆2026年12月優惠序號：「ESUNTU26912」＆2027年01月優惠序號：「ESUNTU27901」＆2027年02月優惠序號：「ESUNTU27902」＆2027年03月優惠序號：「ESUNTU27903」。優惠碼每個帳號每月限使用1次，最高折抵金額為新台幣1,000元。優惠碼於每月1日凌晨0時開放領取。優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_esunat26912",
@@ -3788,7 +3788,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/10/01 00:00 - 2027/03/31 23:59。活動優惠辦法：不限新舊客，單筆消費綁定玉山信用卡並全額付款，結帳輸入指定活動優惠碼方可適用：2026年10月優惠序號：「ESUNAT26910」＆2026年11月優惠序號：「ESUNAT26911」＆2026年12月優惠序號：「ESUNAT26912」＆2027年01月優惠序號：「ESUNAT27901」＆2027年02月優惠序號：「ESUNAT27902」＆2027年03月優惠序號：「ESUNAT27903」。優惠碼每個帳號每月限使用1次，最高折抵金額為新台幣1,000元。優惠碼於每月1日凌晨0時開放領取。優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jkopay269512",
@@ -3805,7 +3805,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/10/1(四)  00:00 -2026/12/31(四)  23:59。\n活動優惠辦法：消費Klook全站商品，使用街口支付結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 海外商品95折」優惠。\n優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n上述優惠碼每月限量50組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。\n使用效期：當月優惠碼須於活動當月使用完畢。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_esundc2612",
@@ -3822,7 +3822,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/10/01 00:00 - 2027/06/30 23:59。活動優惠辦法：不限新舊客，單筆消費綁定玉山信用卡並全額付款，結帳輸入指定活動優惠碼方可適用「全站商品單筆金額滿3,000元享結帳94折」優惠：2026年10月優惠序號：「ESUNDC2610」＆2026年11月優惠序號：「ESUNDC2611」＆2026年12月優惠序號：「ESUNDC2612」＆2027年01月優惠序號：「ESUNDC2701」＆2027年02月優惠序號：「ESUNDC2702」＆2027年03月優惠序號：「ESUNDC2703」＆2027年04月優惠序號：「ESUNDC2704」＆2027年05月優惠序號：「ESUNDC2705」＆2027年06月優惠序號：「ESUNDC2706」。優惠碼每個帳號每月限使用1次，最高折抵金額為新台幣400元。優惠碼於每月1日凌晨0時開放領取。優惠碼數量有限，以結帳先後順序為準。此優惠不適用美食品嚐類別商品。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_esundchot2612",
@@ -3839,7 +3839,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/10/01 00:00 - 2027/06/30 23:59。活動優惠辦法：不限新舊客，單筆消費綁定玉山信用卡並全額付款，結帳輸入指定活動優惠碼方可適用「Klook台日韓飯店85折」優惠：2026年10月優惠序號：「ESUNDCHOT2610」＆2026年11月優惠序號：「ESUNDCHOT2611」＆2026年12月優惠序號：「ESUNDCHOT2612」＆2027年01月優惠序號：「ESUNDCHOT2701」＆2027年02月優惠序號：「ESUNDCHOT2702」＆2027年03月優惠序號：「ESUNDCHOT2703」＆2027年04月優惠序號：「ESUNDCHOT2704」＆2027年05月優惠序號：「ESUNDCHOT2705」＆2027年06月優惠序號：「ESUNDCHOT2706」\n優惠碼每個帳號每月限使用1次，最高折抵金額為新台幣600元。優惠碼於每月1日凌晨0時開放領取。優惠碼數量有限，以結帳先後順序為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ctbcci269512",
@@ -3856,7 +3856,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "- 活動優惠辦法：消費Klook全站海外商品，綁定中國信託中華航空聯名卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用優惠。\n- 優惠碼每個帳號限使用1次，最高折抵金額為新台幣1,000元。\n- 上述優惠碼每月限量30組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_tatnovspa",
@@ -3873,7 +3873,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Applicable to HK or Macau users enjoy 15% off on all SPA & Massage in Thailand when purchase over HK$500, max discount HK$100. Each user can use this discount once. Discount is available on a first-come-first-served basis and while stocks last. Discount code will become invalid once it reaches the usage limit. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_tatnovall",
@@ -3890,7 +3890,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This offer is applicable to Hong Kong users. Enjoy 12% off when you purchase all Thailand activities with minimum spending of HK$650 or more, with a maximum discount of HK$80, excluding items deemed ineligible by Klook. Each user can only use this discount once. The discount is on a first-come, first-served basis and is valid while supplies last. The discount code will become invalid once the maximum usage limit is reached. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jetsoklookesim",
@@ -3907,7 +3907,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "When purchasing designated Klook eSIM products, users can enter the promo code to enjoy 100% off (capped at HKD16). This offer is applicable to Klook eSIM 3 Day 1GB Data per day only. The promotion is not stackable with other offers and is valid until 2026 Dec 31 or until the quota is exhausted, whichever comes first. Redemptions are on a first-come, first-served basis and do not guarantee successful usage. Each account is limited to a one-time use. If an order is canceled for any reason, the coupon will not be reissued.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_nosesityklookesim",
@@ -3924,7 +3924,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "When purchasing designated Klook eSIM products, users can enter the promo code to enjoy 100% off (capped at HKD16). This offer is applicable to Klook eSIM 3 Day 1GB Data per day only. The promotion is not stackable with other offers and is valid until 2026 Dec 31 or until the quota is exhausted, whichever comes first. Redemptions are on a first-come, first-served basis and do not guarantee successful usage. Each account is limited to a one-time use. If an order is canceled for any reason, the coupon will not be reissued.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klia5yearend",
@@ -3941,7 +3941,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"5%\" discount coupon is valid only for \"KLIA Ekspres Kuala Lumpur Airport Ekspres Ticket\". Max discount of 1 USD.\nEach user is allowed to use it only once. The number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_cubejp268812",
@@ -3958,7 +3958,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/12/01 00:00 - 2026/12/31 23:59止。\n活動優惠辦法：透過Klook訂購指定商品並於結帳輸入指定活動優惠碼「CUBEJP268812」，並以國泰世華CUBE信用卡全額付款，方可適用「全日本商品88折」優惠。\n優惠碼每個Klook帳號限使用1次，不限消費金額最高折抵金額為新台幣150元。\n優惠碼須於活動期間內使用完畢，逾期則優惠碼失效。\n優惠碼數量有限，以結帳先後順序為準。\n「全日本商品」係指Klook平台支日本境內之商品，包含但不限於：人氣玩樂、住宿、交通及WiFI & SIM卡等商品，非日本境內之商品不適用「全日本商品88折」優惠。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_pm26dec40",
@@ -3975,7 +3975,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities and get HKD 40 off when making a single net transaction of HKD 888 or more with PayMe. To redeem the offer, enter promo code: PM26DEC40. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_pm26dec20",
@@ -3992,7 +3992,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities and get HKD 20 off when making a single net transaction of HKD 388 or more with PayMe. To redeem the offer, enter promo code: PM26DEC20. Offer is not applicable to certain products as specified by Klook from time to time. Each User can enjoy this offer ONCE. Offer quotas are on a first-come, first-served basis, while quotas last. The code will not be available once it reaches usage limit.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upi26dec5",
@@ -4009,7 +4009,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities upon HKD 50 or above in a Single Net Transaction can enjoy HKD 5 off. Enter the Promo Code at checkout and pay with a UnionPay credit card or debit card. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upi26dec20",
@@ -4026,7 +4026,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities upon HKD 400 or above in a Single Net Transaction can enjoy HKD 20 off. Enter the Promo Code at checkout and pay with a UnionPay credit card or debit card. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upi26dec50",
@@ -4043,7 +4043,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities upon HKD 800 or above in a Single Net Transaction can enjoy HKD 50 off. Enter the Promo Code at checkout and pay with a UnionPay credit card or debit card. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upi26dec120",
@@ -4060,7 +4060,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities upon HKD 1,800 or above in a Single Net Transaction can enjoy HKD 120 off. Enter the Promo Code at checkout and pay with a UnionPay credit card or debit card. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ysf26dec120",
@@ -4077,7 +4077,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Klook Activities upon HKD 1,800 or above in a Single Net Transaction can enjoy HKD 120 off. Enter the Promo Code at checkout and pay with a UnionPay App. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_wewa50dec",
@@ -4094,7 +4094,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Enjoy HK$50 instant discount at Klook Platform upon making a Single Net Transaction of HK$500 with PrimeCredit WeWa/ EarnMORE credit card and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only while the quota lasts. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_wewa200dec",
@@ -4111,7 +4111,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Enjoy HK$200 instant discount at Klook Platform upon making a Single Net Transaction of HK$1,500 with PrimeCredit WeWa/ EarnMORE credit card and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only while the quota lasts. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_wewa26tour",
@@ -4128,7 +4128,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Enjoy HK$120 instant discount at Klook Platform upon making a Single Net Transaction of HK$800 on Global Tours & Experiences with PrimeCredit WeWa/ EarnMORE credit card and must successfully enter the designated promo code at the checkout page.  (Offer does not apply to Universal Studio Japan, Japan Rail Pass, and activities as specified by Klook from time to time). Each user can use this promo code ONCE only while the quota lasts. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_visasea12mydec26",
@@ -4145,7 +4145,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "VISA Cardmembers with registered MY phone number and residence only. Valid with min. spend USD300. Discount capped at USD40. Available for use on first-come, first-served basis; code redemption does not guarantee availability for use. One-time use per user account.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ccba26all200b",
@@ -4179,7 +4179,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "홋카이도 지역 투어 전상품 5% 할인 / 일부 상품 제외 / 최소 주문 금액: 10만원 / 최대 1만원 할인 /  유효 기간: 2026년 12월 31일까지 / 예산 소진 시 별도 고지 없이 할인 혜택 종료 / 상품 업체측 취소 또는 고객 요청 으로 인한 환불시 쿠폰 반환 불가 / 타쿠폰과 중복 적용 불가 / 쿠폰 등록 후 이용 가능하며 계정당 1회 이용 가능",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc__7_2612",
@@ -4196,7 +4196,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "일본 호텔 7% 할인 (최대 할인 금액: 2만원) / 본 쿠폰은 결제 선착순 마감으로 쿠폰 등록후 미사용시 다른 고객이 사용 가능하며 별도 고지 없이 마감됩니다 / 호텔 업체측의 취소 또는 고객 요청으로 인한 환불 발생시 본 쿠폰은 반환되지 않습니다 / 타 쿠폰과 중복 적용 불가",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ctbclp26ch5",
@@ -4213,7 +4213,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "活動優惠時間：2026/11/20-2026/12/31。\n活動優惠辦法：中國信託LINE Pay Visa信用卡持卡人需透過指定連結進入Klook並輸入指定優惠碼後，可享台港澳飯店12% LINE POINTS回饋。\n以中國信託LINE Pay Visa卡線上輸卡號或綁定LINE Pay方式，方可回饋。\n優惠碼每個帳號限用1次，單筆訂單最高回饋500點。\n優惠碼每檔限量500組，先買先得。",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_jprailyesale",
@@ -4230,7 +4230,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for “Japan Shinkansen & Rail Tickets”.\nBy entering the designated promo code on the check out page, you can enjoy an immediate 3% discount on your ticket price, with a maximum discount capped at USD$10 per transaction. This offer is limited to two-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_shinkansen4u",
@@ -4247,7 +4247,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This coupon is only applicable for “Japan Shinkansen & Rail Tickets” with a minimum spend of 5000 JPY.\nBy entering the designated promo code on the check out page, you can enjoy an immediate 4% discount on your ticket price, with a maximum discount capped at JPY$1500 per transaction. This offer is limited to two-time use per user. The offer is limited in quantity and available on a first-come, first-served basis while supplies last. Expiration date: 12/31",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upi26decht",
@@ -4264,7 +4264,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Selected Japan, South Korea, Taiwan & Thailand Hotel upon HKD 1,000 or above in a Single Net Transaction can enjoy HKD 100 off. Enter the Promo Code at checkout and pay with a UnionPay credit card or debit card. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_upi26decea",
@@ -4281,7 +4281,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Book Europe, Australia & New Zealand Activities upon HKD 1,000 or above in a Single Net Transaction can enjoy HKD 100 off. Enter the Promo Code at checkout and pay with a UnionPay credit card or debit card. Offer does not apply to activities as specified by Klook from time to time. The promo codes are available on a first-come, first-served basis while the quota lasts. All payment via eWallet or third party payment applications/ platforms are not applicable for the calculation of Eligible Transactions in the Promotion.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_klkcruisedec8",
@@ -4298,7 +4298,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"8%\" promo code is only applicable to the following selected Cruises:\n\"3-Night Cruise from Singapore on Disney Adventure (All Sailings)\"\n\"4-Night Cruise from Singapore on Disney Adventure (All Sailings)\"\n\"Genting Dream by Dream Cruises\"\n\"Genting Dream by Dream Cruises\"\n\"Star Navigator by StarCruises from Keelung, Taiwan\"\n\"Star Voyager StarCruises from Malaysia\"\n\"1-Way Genting Dream Cruises by Dream Cruises\"\n\"Star Voyager StarCruises from Singapore\"\n\"Genting Dream by Dream Cruises\"\n\"Quantum of the Seas Cruise by Royal Caribbean\"\n\"Navigator of the Seas Cruise by Royal Caribbean\"\n\"Spectrum of the Seas Cruise to Okinawa from Shanghai by Royal Caribbean\"\n\"Spectrum of the Seas Cruise to Central Japan from Shanghai by Royal Caribbean\"\n\"Spectrum of the Seas Cruise to South Korea from Shanghai by Royal Caribbean\"\n\"Spectrum of the Seas Cruise to Kyushu from Shanghai by Royal Caribbean\"\n\"Legend of the Seas Cruise by Royal Caribbean\"\n\"Anthem of the Seas Cruise by Royal Caribbean\"\nMax cap of 50USD. Each user can use it 1 times.\nPromo code quantities are limited and applied on a first-come, first-served basis at checkout. If a warning appears at checkout indicating that the promo code is unavailable, it means that the usage limit for the promo code has been reached. The actual discount is subject to the final checkout page. Expiration date: December 31st",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_globalrail",
