@@ -405,7 +405,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12745&AID=2361654",
     "tcs": "Visa cardholders in APAC region only. 3% off flights via designated landing page. Max 5 redemptions per user. Not applicable for domestic China flights. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_trip_com_apac_visa_8_off_hotels",
@@ -422,7 +422,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=12746&AID=2361654",
     "tcs": "Visa cardholders in APAC region only. 8% off hotels via designated landing page. Max 5 redemptions per user. Activated via landing page (no code input).",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_trip_com_wow_wednesday_up_to_50_off",
@@ -1000,7 +1000,7 @@
     "affiliate_link": "https://clk.omgt6.com/?PID=56499&AID=2361654&Type=21&r=",
     "tcs": "Train 5% off new user",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_mespooky8",
@@ -1442,7 +1442,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Limited Offer. Only applicable from 9 Jan - 31 Dec 2026. [Only 99.-] New user 50% off max capped 99.- when booking Unlimited Data eSIM 3 days. (Japan, China, Hong Kong, Singapore, Vietnam, Taiwan, Korea and Europe) Offer valid for one-time use per user. Can apply to applicable activities only.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_scbplanet12",
@@ -1459,7 +1459,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Promo code “SCBPLANET12” offers 12% off, up to a maximum discount of THB 400, with a minimum spend of THB 2,000 per booking. Limited offer. Valid for worldwide travel activities and applicable to selected activities only. Excludes flights and gift cards. The promo code is valid from 1 January 2026 at 12:00 AM to 31 December 2026 at 11:59 PM (Thailand time). This offer is reserved exclusively for customers who make payment using a SCB PLANET card. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ttbhotel1",
@@ -1476,7 +1476,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Limited Offer. Only applicable on 1 Jan - 31 Dec 2026. T&Cs apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ttbhotel2",
@@ -1493,7 +1493,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Limited Offer. Only applicable on 1 Jan - 31 Dec 2026. T&Cs apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_ctbclp2642",
@@ -4315,7 +4315,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"10%\" discount coupon is valid for the following selected train tickets. Max discount of 15 USD.\nApplicable train tickets:\n\"Japan Shinkansen and Train tickets\"\n\"Korea Train tickets\"\n\"Europe Train tickets\"\n\"China Train tickets\"\nEach user is allowed to use it for 2 times. The number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_train4all",
@@ -4332,7 +4332,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"10%\" discount coupon is valid for the following selected train tickets. Max discount of 15 USD.\nApplicable train tickets:\n\"Japan Shinkansen and Train tickets\"\n\"Korea Train tickets\"\n\"Europe Train tickets\"\n\"China Train tickets\"\nEach user is allowed to use it for 2 times. The number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_rail4all",
@@ -4349,6 +4349,6 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "This \"10%\" discount coupon is valid for the following selected train tickets. Max discount of 15 USD.\nApplicable train tickets:\n\"Japan Shinkansen and Train tickets\"\n\"Korea Train tickets\"\n\"Europe Train tickets\"\n\"China Train tickets\"\nEach user is allowed to use it for 2 times. The number of discount codes is limited. Discount codes will be applied based on the order of checkout. If a warning appears during checkout that the discount code is not applicable, it means the code has reached its usage limit. The final discount will be as shown on the final checkout page. Expiration date: December 31st",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   }
 ]
