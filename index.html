@@ -22,19 +22,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="agd-partner-manual-verification" />
 <title>Catavel: Know Exactly When to Book Your Trip</title>
-<meta name="description" content="Popular tickets and rooms sell out on fixed sale dates. Enter your trip dates and see when to book each one, plus today&#39;s travel deals.">
+<meta name="description" content="Pick a country and your dates. See what to book first and which places are closed that day, plus today&#39;s travel deals.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://catavel.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catavel.com/">
 <meta property="og:title" content="Catavel: Know Exactly When to Book Your Trip">
-<meta property="og:description" content="Popular tickets and rooms sell out on fixed sale dates. Enter your trip dates and see when to book each one, plus today&#39;s travel deals.">
+<meta property="og:description" content="Pick a country and your dates. See what to book first and which places are closed that day, plus today&#39;s travel deals.">
 <meta property="og:image" content="https://catavel.com/og-image.jpg">
 <meta property="og:locale" content="en_SG">
 <meta property="og:site_name" content="Catavel">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Catavel: Know Exactly When to Book Your Trip">
-<meta name="twitter:description" content="Popular tickets and rooms sell out on fixed sale dates. Enter your trip dates and see when to book each one, plus today&#39;s travel deals.">
+<meta name="twitter:description" content="Pick a country and your dates. See what to book first and which places are closed that day, plus today&#39;s travel deals.">
 <meta name="twitter:image" content="https://catavel.com/og-image.jpg">
 <meta name="p:domain_verify" content="eeb39ee72043c5e4e694282da8403fe3"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -949,21 +949,22 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
 .wb-row button{height:52px;padding:0 20px;background:var(--orange);color:#fff;font-weight:700;font-size:15px;border-radius:var(--r);white-space:nowrap;transition:background .12s}
 .wb-row button:hover{background:var(--orange-d)}
 .wb-note{font-size:12px;color:var(--muted);margin-top:9px}
-.wb-lbl{font-size:13px;font-weight:700;margin-bottom:6px}
-.wb-dest{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;max-width:520px}
-.wb-dest button{min-height:40px;padding:0 14px;border:1.5px solid var(--bdr2);border-radius:20px;background:var(--white);font-size:13.5px;font-weight:600;color:var(--text2);display:inline-flex;align-items:center;gap:6px}
-.wb-dest button.on{border-color:var(--teal);background:var(--teal-lt);color:var(--teal-d)}
-.wb-dest button small{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;color:var(--muted)}
-.wb-dest button[data-soon]{color:var(--muted)}
-.wb-soon{font-size:12.5px;color:var(--text2);background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:8px 10px;margin:-6px 0 12px;max-width:520px}
+.wb-visa{font-size:13.5px;font-weight:700;margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 18px}
+.wb-visa a{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px}
+.wb-sel{display:block;width:100%;max-width:520px;height:52px;border:1.5px solid var(--bdr2);border-radius:var(--r);padding:0 10px;margin-bottom:14px;font:inherit;font-size:16px;font-weight:600;background:var(--white);color:var(--text)}
+.wb-sel:focus{outline:3px solid rgba(0,137,123,.18);border-color:var(--teal)}
+.wb-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tile{display:flex;align-items:center;gap:11px;padding:9px;border:1px solid var(--bdr);border-radius:8px;background:var(--white);text-align:left;color:var(--text);min-width:0}
+.tile:hover{border-color:var(--teal)}
+.tile b{display:block;font-size:14px;line-height:1.3}
+.tile small{font-size:12px;color:var(--text2)}
+.ph{position:relative;flex:0 0 52px;height:52px;border-radius:8px;overflow:hidden;background:#E0F2F1;color:#00695C;font-style:normal;font-weight:700;font-size:18px;display:grid;place-items:center}
+.ph img{position:absolute;inset:0;width:52px;height:52px;object-fit:cover}
+.hw-i .hw-n{color:#fff}
+.pl-bs{display:flex;flex-wrap:wrap;gap:8px}
+.wb-card [hidden],.wb-f [hidden],.hs[hidden],.pl-bs[hidden]{display:none}
+.wb-soon{font-size:12.5px;color:var(--text2);background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:8px 10px;margin:10px 0 0;max-width:520px}
 .wb-soon a{color:var(--teal);font-weight:700}
-.wb-dest button[data-else]{border-style:dashed;color:var(--teal-d)}
-.wb-else{background:var(--bg);border:1px solid var(--bdr);border-radius:var(--r);padding:10px 12px;margin:-6px 0 12px;max-width:520px}
-.wb-else p{font-size:12.5px;color:var(--text2);margin-bottom:8px}
-.wb-else div{display:flex;flex-wrap:wrap;gap:6px}
-.wb-else a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 12px;border-radius:20px;background:var(--white);border:1px solid var(--bdr2);font-size:13px;font-weight:600;color:var(--text)}
-.wb-else a span{font-size:11.5px;color:var(--muted);font-weight:600}
-.wb-else a:hover{border-color:var(--teal);color:var(--teal)}
 .wb-card{background:var(--bg);border:1px solid var(--bdr);border-radius:12px;padding:16px}
 .wb-ct{font-size:13.5px;font-weight:700;margin-bottom:10px}
 .wb-ct span{font-weight:500;color:var(--muted)}
@@ -1030,7 +1031,7 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
     <a href="/" class="logo" aria-label="Catavel home">Catavel<em aria-hidden="true"></em></a>
      <button class="mob-menu-btn" onclick="var m=document.getElementById('mobNav');m.classList.toggle('open');this.textContent=m.classList.contains('open')?'✕':'☰'" aria-label="Menu">☰</button>
     <nav class="nav" aria-label="Primary">
-      <a href="/when-to-book/japan/">When to book</a>
+      <a href="/planner/">Trip planner</a>
       <a href="/deals/">Deals</a>
       <div class="nav-vd" id="navVd">
         <button class="nav-vd-btn" onclick="toggleVd()" aria-expanded="false" aria-haspopup="true">Vouchers <span class="nav-vd-caret">▾</span></button>
@@ -1084,7 +1085,7 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
     </div>
   </div>
   <nav id="mobNav" aria-label="Mobile navigation">
-    <a href="/when-to-book/japan/">When to book: Japan</a>
+    <a href="/planner/">Trip planner</a>
     <a href="/deals/">All deals</a>
     <div class="mn-section">Promo Codes</div>
     <a href="/klook-promo-codes/">Klook Promo Codes</a>
@@ -1113,45 +1114,40 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
     <div>
       <p class="wb-eye">Sold out before you even checked?</p>
       <h1 id="h1">Know exactly <i>when to book</i>.</h1>
-      <p class="wb-sub">Ghibli tickets, Disney days, the sunset slot at Shibuya Sky. The good stuff opens on one exact day and goes fast. Give us your trip dates, we'll give you the day.</p>
-      <form class="wb-f" id="wb-f" action="/when-to-book/japan/" method="get">
-        <p class="wb-lbl" id="wb-dl">Where to?</p>
-        <div class="wb-dest" role="group" aria-labelledby="wb-dl">
-          <button type="button" class="on" aria-pressed="true" data-dest="japan">Japan</button>
-          <button type="button" aria-pressed="false" data-soon="korea">South Korea <small>Soon</small></button>
-          <button type="button" aria-pressed="false" data-soon="europe">Europe <small>Soon</small></button>
-          <button type="button" aria-pressed="false" data-soon="thailand">Thailand <small>Soon</small></button>
-          <button type="button" aria-expanded="false" aria-controls="wb-else" data-else="1">Somewhere else</button>
-        </div>
-        <div class="wb-else" id="wb-else" hidden></div>
-        <p class="wb-soon" id="wb-soon" role="status" hidden></p>
+      <p class="wb-sub">Tickets sell out. Places close on the day you visit. Pick a country and your dates, and see what to book first.</p>
+      <form class="wb-f" id="wb-f" action="/planner/" method="get">
+        <label for="wb-c">Where to?</label>
+        <select id="wb-c" class="wb-sel"><option value="" disabled selected>Choose a country</option><option value="jp">Japan</option><option value="kr">South Korea</option><option value="th">Thailand</option><option value="hk">Hong Kong</option><option value="tw">Taiwan</option><option value="mo">Macau</option><option value="sg">Singapore</option><option value="my">Malaysia</option><optgroup label="Coming soon"><option>Austria</option><option>Canada</option><option>China</option><option>Croatia</option><option>Denmark</option><option>Egypt</option><option>France</option><option>Germany</option><option>Greece</option><option>India</option><option>Indonesia</option><option>Italy</option><option>Mexico</option><option>Morocco</option><option>Netherlands</option><option>Philippines</option><option>Poland</option><option>Portugal</option><option>Saudi Arabia</option><option>Spain</option><option>Turkey</option><option>United Arab Emirates</option><option>United Kingdom</option><option>United States</option><option>Vietnam</option></optgroup></select>
         <label for="wb-d">When does your trip start? <span id="wb-hint">(example date, change it)</span></label>
         <div class="wb-row">
-          <input type="date" id="wb-d" min="2026-01-01" max="2030-12-31">
-          <button type="submit">Get my booking dates</button>
+          <input type="date" id="wb-d" min="2027-01-01" max="2027-12-30">
+          <button type="submit">Plan my trip</button>
         </div>
-        <p class="wb-note">No sign-up. Japan is live now: 12 bookings, rules checked against official sites in Dec 2026.</p>
+        <p class="wb-soon" id="wb-msg" role="status" hidden></p>
+        <p class="wb-note">No sign-up. Opening days were checked in December 2026, mostly on official sites.</p>
       </form>
     </div>
     <div class="wb-card">
-      <p class="wb-ct">Coming up in Japan <span id="wb-for">for your trip</span></p>
-      <ol class="wb-list" id="wb-list">
-        <li><span class="wb-dt">10<small>th</small></span><span class="wb-it"><b>Book Ghibli Museum tickets</b><em>10th of the month before, 10:00 JST</em></span></li>
-        <li><span class="wb-dt">2<small>mo</small></span><span class="wb-it"><b>Book Tokyo Disneyland or DisneySea</b><em>Same date 2 months before, 14:00 JST</em></span></li>
-        <li><span class="wb-dt">1<small>mo</small></span><span class="wb-it"><b>Book your Shinkansen seats</b><em>Same date 1 month before, 10:00 JST</em></span></li>
-        <li><span class="wb-dt">14<small>days</small></span><span class="wb-it"><b>Book Shibuya Sky (sunset slot)</b><em>14 days before, 00:00 JST</em></span></li>
-      </ol>
-      <p class="wb-more" id="wb-more" hidden></p>
-      <a class="wb-all" id="wb-all" href="/when-to-book/japan/">See all 12 dates, with calendar reminders</a>
+      <div id="wb-pick">
+        <p class="wb-ct">Ready to plan</p>
+        <div class="wb-tiles"><button type="button" class="tile" data-cc="jp"><i class="ph" aria-hidden="true">J<img src="https://images.unsplash.com/photo-1672739618798-174b3e18c926?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Japan</b><small>75 places</small></span></button><button type="button" class="tile" data-cc="kr"><i class="ph" aria-hidden="true">S<img src="https://images.unsplash.com/photo-1682648353194-85d274114ef0?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>South Korea</b><small>47 places</small></span></button><button type="button" class="tile" data-cc="th"><i class="ph" aria-hidden="true">T<img src="https://images.unsplash.com/photo-1613672803979-a6edfc5a179b?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Thailand</b><small>68 places</small></span></button><button type="button" class="tile" data-cc="hk"><i class="ph" aria-hidden="true">H<img src="https://images.unsplash.com/photo-1698884985242-c006c6a4b391?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Hong Kong</b><small>32 places</small></span></button><button type="button" class="tile" data-cc="tw"><i class="ph" aria-hidden="true">T<img src="https://images.unsplash.com/photo-1601534621622-8587a8a0da11?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Taiwan</b><small>65 places</small></span></button><button type="button" class="tile" data-cc="mo"><i class="ph" aria-hidden="true">M<img src="https://images.unsplash.com/photo-1675102128521-b4ab17e003b0?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Macau</b><small>25 places</small></span></button><button type="button" class="tile" data-cc="sg"><i class="ph" aria-hidden="true">S<img src="https://images.unsplash.com/photo-1600664356348-10686526af4f?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Singapore</b><small>45 places</small></span></button><button type="button" class="tile" data-cc="my"><i class="ph" aria-hidden="true">M<img src="https://images.unsplash.com/photo-1720515030709-8400a676d205?w=160&amp;h=160&amp;fit=crop&amp;q=60&amp;fm=webp" alt="" width="56" height="56" loading="lazy" decoding="async" onerror="this.remove()"></i><span><b>Malaysia</b><small>74 places</small></span></button></div>
+      </div>
+      <div id="wb-out" hidden>
+        <p class="wb-ct" id="wb-ct"></p>
+        <ol class="wb-list" id="wb-list"></ol>
+        <p class="wb-more" id="wb-more"></p>
+        <a class="wb-all" id="wb-all" href="/planner/">See the full plan, day by day</a>
+        <p class="wb-visa" data-only="jp" hidden><a href="/when-to-book/japan/">Every Japan booking date</a> <a href="/japan-visa-itinerary/">Japan visa itinerary</a></p>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="hw" aria-label="How it works">
   <div class="w hw-g">
-    <div class="hw-i"><span class="hw-n">1</span><div><b>Drop in your dates</b><span>Pick which day you do what, or skip what you don't need.</span></div></div>
-    <div class="hw-i"><span class="hw-n">2</span><div><b>See every sale date</b><span>In Japan time and your own, sorted by what opens first.</span></div></div>
-    <div class="hw-i"><span class="hw-n">3</span><div><b>Get pinged, then book</b><span>Add them to your calendar and book with the deal for each one.</span></div></div>
+    <div class="hw-i"><span class="hw-n">1</span><div><b>Pick a country and dates</b><span>Eight are ready now. More are coming.</span></div></div>
+    <div class="hw-i"><span class="hw-n">2</span><div><b>See what to book first</b><span>And which places are closed while you are there.</span></div></div>
+    <div class="hw-i"><span class="hw-n">3</span><div><b>Download your plan</b><span>Free, as a PDF or an Excel file.</span></div></div>
   </div>
 </section>
 
@@ -1220,15 +1216,18 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
   </div>
 </section>
 
-<section class="hs" aria-label="Japan travel planner">
+<section class="hs" aria-label="Travel planner files" data-only="none jp kr th">
   <div class="w">
     <div class="pl">
       <div>
-        <p class="pl-eye">Doing Japan properly?</p>
-        <h2>Japan travel planner for Google Sheets and Excel</h2>
-        <p>Works out these booking dates from your trip dates, inside a ready 7-day Tokyo, Hakone, Kyoto and Osaka route, with a budget tab and a Today tab for your phone.</p>
+        <p class="pl-eye">Prefer a spreadsheet?</p>
+        <h2>Travel planners for Google Sheets and Excel</h2>
+        <p>A ready day-by-day route with booking dates, a budget tab and a Today tab for your phone.</p>
       </div>
-      <a class="pl-btn" href="https://www.etsy.com/listing/4567892622/japan-travel-planner-spreadsheet-easy" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click')">See the planner on Etsy</a>
+      <div class="pl-bs" data-only="none"><a class="pl-btn" href="https://www.etsy.com/listing/4567892622/japan-travel-planner-spreadsheet-easy" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'jp'})">Japan</a><a class="pl-btn" href="https://www.etsy.com/listing/4611034410" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'kr'})">South Korea</a><a class="pl-btn" href="https://www.etsy.com/listing/4593798054" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'th'})">Thailand</a><a class="pl-btn" href="https://www.etsy.com/listing/4610233484" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'it'})">Italy</a></div>
+      <div class="pl-bs" data-only="jp" hidden><a class="pl-btn" href="https://www.etsy.com/listing/4567892622/japan-travel-planner-spreadsheet-easy" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'jp'})">See the Japan planner on Etsy</a></div>
+      <div class="pl-bs" data-only="kr" hidden><a class="pl-btn" href="https://www.etsy.com/listing/4611034410" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'kr'})">See the South Korea planner on Etsy</a></div>
+      <div class="pl-bs" data-only="th" hidden><a class="pl-btn" href="https://www.etsy.com/listing/4593798054" target="_blank" rel="nofollow sponsored" onclick="if(typeof gtag==='function')gtag('event','home_planner_click',{country:'th'})">See the Thailand planner on Etsy</a></div>
     </div>
   </div>
 </section>
@@ -1288,7 +1287,9 @@ a.dv-btn,a.btn-mrv{text-decoration:none;color:#fff}
       </div>
        <nav aria-label="Explore" class="ft-col">
         <h3>Explore</h3>
+        <a href="/planner/">Trip planner</a>
         <a href="/when-to-book/japan/">When to book: Japan</a>
+        <a href="/japan-visa-itinerary/">Japan visa itinerary</a>
         <a href="/deals/">All deals</a>
         <a href="/hotel-deals/">Hotel deals</a>
         <a href="/destinations/bali/">Bali</a>
@@ -2503,7 +2504,7 @@ function setHash(st){
     else renderAll();
   } else {
     try{ history.pushState(null, '', location.pathname + location.search); }catch(_){ location.hash = ''; }
-    S = { dest: null, when: null, a: null, c: null };
+    window.__heroDest = null; S = { dest: null, when: null, a: null, c: null };
     renderAll();
   }
 }
@@ -2792,7 +2793,7 @@ function renderNotSure(){
 /* ─── Main render ─── */
 function renderAll(){
   const st = parseHash();
-  S = st || { dest: null, when: null, a: null, c: null };
+  S = st && st.dest ? st : { dest: DEST[window.__heroDest] ? window.__heroDest : null, when: null, a: null, c: null };
   if(EDIT === 'dest') return renderStep1();
   if(EDIT === 'when') return renderStep2();
   if(EDIT === 'who') return renderStep3();
@@ -2841,15 +2842,17 @@ function updateHero(){
 
 /* ─── Deal list: re-sort for a destination (spec §7) ─── */
 let FOCUS = null;
+const MORE = { 'taiwan': { label: 'Taiwan', cities: ['Taipei','Kaohsiung'], re: /taiwan|taipei|kaohsiung/i }, 'macau': { label: 'Macau', cities: ['Macau'], re: /macau/i }, 'malaysia': { label: 'Malaysia', cities: ['Kuala Lumpur','Penang','Langkawi'], re: /malaysia|kuala lumpur|penang|langkawi/i } };
 window.setListFocus_ = function(key, quiet){
   const el = $('dh-focus');
   if(!el) return;
-  if(!key || key === 'any' || !DEST[key]){
+  if(!key && !quiet && window.__heroDest) key = window.__heroDest;
+  const D = DEST[key] || MORE[key];
+  if(!key || key === 'any' || !D){
     if(FOCUS && !quiet){ FOCUS = null; el.hidden = true; el.innerHTML = ''; if(typeof sortDeals === 'function') sortDeals(($('srt') || {}).value || 'discount'); return; }
     FOCUS = null; el.hidden = true; el.innerHTML = ''; return;
   }
   if(quiet) return;
-  const D = DEST[key];
   const isMatch = d => (d.category === 'flight' && D.cities.indexOf(d.destination) > -1) ||
     (d.category === 'hotel' && D.cities.some(cn => String(d.title).indexOf(' - ' + cn + ',') > -1)) ||
     (d.category === 'voucher' && D.re.test(String(d.title) + ' ' + String(d.applicable_for || '')));
@@ -2860,7 +2863,7 @@ window.setListFocus_ = function(key, quiet){
   el.innerHTML = hit.length ? h(D.label) + ' deals first · <button type="button" id="dh-all">Show all</button>'
                             : 'No live ' + h(D.label) + ' deals in the list right now · showing all';
   el.hidden = false;
-  const b = $('dh-all'); if(b) b.onclick = () => window.setListFocus_(null);
+  const b = $('dh-all'); if(b) b.onclick = () => { window.__heroDest = null; window.setListFocus_(null); };
 };
 
 /* ─── Events ─── */
@@ -2950,7 +2953,7 @@ function onMarket(m){
   MK = m; lsSet('catavel_mkt', m);
   if(!$('tf')) return;
   lastKitKey = lastKitKey.split('|')[0] + '|';
-  if(S.dest && S.when && S.a && feeds().loaded) renderAll(); else updateHero();
+  if(S.dest && S.when && S.a && feeds().loaded) renderAll(); else { updateHero(); if(window.__heroDest && feeds().loaded) window.setListFocus_(null); }
 }
 
 /* ─── Boot ─── */
@@ -2985,6 +2988,7 @@ function boot(){
 }
 
 window.TF = {
+  hero: function(k){ const st = parseHash(); if(st && st.dest && st.dest !== k) try{ history.replaceState(null, '', location.pathname); }catch(_){} EDIT = null; WHO_PICK = null; renderAll(); },
   market: market,
   onData: function(){ renderAll(); },
   onMarket: onMarket,
@@ -2998,13 +3002,13 @@ if(document.readyState === 'loading') document.addEventListener('DOMContentLoade
 (function(){
   var F = window.setListFocus_; if(typeof F !== 'function') return;
   window.setListFocus_ = function(k, q){
-    window.__focusing = !!(k && k !== 'any' && !q);
+    window.__focusing = !!((k || window.__heroDest) && k !== 'any' && !q);
     try { return F.apply(this, arguments); } finally { window.__focusing = false; }
   };
 })();
 </script>
 <script>
-/* Hero: live preview of the Japan booking dates. Same logic as /when-to-book/japan/. */
+/* Booking date rules, shared with /when-to-book/japan/ and /planner/. */
 /* Catavel when-to-book logic. Pure functions, no DOM.
  * Dates are plain objects {y, m, d} (m = 1..12) on the destination calendar.
  * Rules mirror the planner engine (usp-sop 3.2):
@@ -3103,80 +3107,219 @@ var WTB = (function () {
     instant: instant, localDate: localDate, compute: compute, status: status, sortKey: sortKey
   };
 })();
-(function(){
-  var D = {"offset": 9, "peaks": [[3, 20, 4, 10], [4, 29, 5, 5], [11, 1, 11, 30], [12, 28, 1, 3]], "rows": [{"key": "hotels", "action": "Book hotels in Tokyo, Kyoto and Osaka", "kind": "lead", "rule": ["lead_peak", 60, 90], "day": 1, "verb": "Book"}, {"key": "hakone", "action": "Book your Hakone ryokan", "kind": "lead", "rule": ["lead_peak", 60, 90], "day": 4, "verb": "Book"}, {"key": "nintendo", "action": "Enter the Nintendo Museum lottery", "kind": "window", "rule": ["month_window", 3], "day": 6, "verb": "Apply"}, {"key": "disney", "action": "Book Tokyo Disneyland or DisneySea", "kind": "release", "rule": ["same_date", 2], "time": "14:00", "day": 2, "verb": "Book"}, {"key": "usj", "action": "Book USJ tickets and Express Pass", "kind": "release", "rule": ["days_before", 60], "approx": true, "day": 7, "verb": "Book"}, {"key": "ghibli", "action": "Book Ghibli Museum tickets", "kind": "release", "rule": ["month_day", 1, 10], "time": "10:00", "day": 3, "verb": "Book"}, {"key": "pokemon", "action": "Book Pokemon Cafe", "kind": "release", "rule": ["month_day", 1, 1], "time": "18:00", "approx": true, "day": 1, "verb": "Book"}, {"key": "shinkansen", "action": "Book your Shinkansen seats", "kind": "release", "rule": ["same_date", 1], "time": "10:00", "day": 5, "verb": "Book"}, {"key": "teamlab", "action": "Book teamLab", "kind": "lead", "rule": ["lead", 21], "day": 3, "verb": "Book"}, {"key": "shibuyasky", "action": "Book Shibuya Sky (sunset slot)", "kind": "release", "rule": ["days_before", 14], "time": "00:00", "day": 2, "verb": "Book"}, {"key": "vjw", "action": "Register on Visit Japan Web", "kind": "lead", "rule": ["lead", 3], "day": 1, "verb": "Register"}, {"key": "esim", "action": "Buy your Japan eSIM", "kind": "lead", "rule": ["lead", 2], "day": 1, "verb": "Buy"}]};
-  var $ = function(id){ return document.getElementById(id); };
-  var inp = $('wb-d'), list = $('wb-list'), more = $('wb-more'), all = $('wb-all'), hint = $('wb-hint'), forEl = $('wb-for');
-  if(!inp || !list) return;
-  var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function ga(n, p){ try { if(typeof gtag === 'function') gtag('event', n, p || {}); } catch(e){} }
-  var now = Date.now(), today = WTB.localDate(now, D.offset);
-  var def = WTB.iso(WTB.addDays(today, 75)), touched = false;
-  inp.value = def;
-  inp.min = WTB.iso(WTB.addDays(today, 1));
-  function url(){ var v = inp.value; return '/when-to-book/japan/' + (touched && WTB.parseISO(v) ? '#start=' + v : ''); }
-  function draw(){
-    var start = WTB.parseISO(inp.value);
-    if(!start){ return; }
-    var items = D.rows.map(function(r){
-      var res = WTB.compute(r, WTB.addDays(start, r.day - 1), D.peaks);
-      return { r: r, res: res, st: WTB.status(res, now, D.offset, r.verb), k: WTB.sortKey(res, D.offset) };
+/* Catavel homepage: nothing about one country until the visitor picks it. Same rules and data as /planner/. */
+(function () {
+  var ALL = {"jp":{"cc":"jp","name":"Japan","sym":"¥","tz":"JST","base":[0,2,3,8],"hub":{"1":0,"4":3,"5":0,"6":0,"7":0,"9":8},"peak":[[3,20,4,10],[4,29,5,5],[11,1,11,30],[12,28,1,3]],"t":{"0-1":{"n":"Romancecar train to Hakone","m":80,"y":2470,"w":"train","b":"romancecar","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinjuku-station%2Fhakone-yumoto-station%2F"},"1-2":{"n":"Shinkansen Odawara to Kyoto","m":121,"y":12100,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F21906-odawara%2F30-kyoto%2F"},"0-2":{"n":"Shinkansen Tokyo to Kyoto","m":135,"y":13970,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F28-tokyo%2F30-kyoto%2F"},"2-3":{"n":"Train Kyoto to Osaka","m":28,"y":580,"w":"train"},"2-4":{"n":"Train Kyoto to Nara","m":47,"y":720,"w":"train"},"3-4":{"n":"Train Osaka to Nara","m":50,"y":840,"w":"train"},"0-3":{"n":"Shinkansen Tokyo to Osaka","m":150,"y":14520,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F28-tokyo%2F29-osaka%2F"},"0-4":{"n":"Shinkansen and train Tokyo to Nara","m":192,"y":14520,"w":"Shinkansen and train","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F28-tokyo%2F30-kyoto%2F"},"1-3":{"n":"Shinkansen Odawara to Osaka","m":136,"y":12650,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F21906-odawara%2F29-osaka%2F"},"1-4":{"n":"Shinkansen and train Odawara to Nara","m":190,"y":12650,"w":"Shinkansen and train","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F21906-odawara%2F30-kyoto%2F"},"0-5":{"n":"Highway bus Shinjuku to Kawaguchiko","m":105,"y":2200,"w":"highway bus from Shinjuku","b":"fuji-bus","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F240429-japan-bus%2F"},"0-6":{"n":"Train Tokyo to Kamakura","m":58,"y":1040,"w":"train"},"0-7":{"n":"Tobu train Asakusa to Nikko","m":112,"y":2850,"w":"train","b":"tobu-express","o":"https://www.tobu.co.jp/en/express_info/purchase/"},"0-8":{"n":"Shinkansen Tokyo to Hiroshima","m":230,"y":19560,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F28-tokyo%2F24323-hiroshima%2F"},"3-8":{"n":"Shinkansen Osaka to Hiroshima","m":85,"y":10750,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F29-osaka%2F24323-hiroshima%2F"},"2-8":{"n":"Shinkansen Kyoto to Hiroshima","m":100,"y":11740,"w":"Shinkansen","b":"shinkansen","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fjapan-rail%2Fshinkansen%2F30-kyoto%2F24323-hiroshima%2F"},"4-8":{"n":"Train Nara to Hiroshima","m":158,"y":11630,"w":"train","b":"shinkansen","o":"https://smart-ex.jp/en/"},"8-9":{"n":"Train and ferry Hiroshima to Miyajima","m":52,"y":720,"w":"train and ferry"},"2-9":{"n":"Train and ferry Kyoto to Miyajima","m":178,"y":12370,"w":"train and ferry","b":"shinkansen","o":"https://smart-ex.jp/en/"},"3-9":{"n":"Train and ferry Osaka to Miyajima","m":155,"y":11380,"w":"train and ferry","b":"shinkansen","o":"https://smart-ex.jp/en/"},"0-9":{"n":"Train and ferry Tokyo to Miyajima","m":298,"y":19860,"w":"train and ferry","b":"shinkansen","o":"https://smart-ex.jp/en/"},"1-5":{"n":"Train and bus Hakone to Kawaguchiko","m":175,"y":3400,"w":"train and bus"},"1-6":{"n":"Train Hakone to Kamakura","m":64,"y":810,"w":"train"},"2-5":{"n":"Bus and Shinkansen Kawaguchiko to Kyoto","m":229,"y":13810,"w":"bus and Shinkansen","b":"shinkansen","o":"https://smart-ex.jp/en/"},"3-5":{"n":"Bus and Shinkansen Kawaguchiko to Osaka","m":249,"y":14800,"w":"bus and Shinkansen","b":"shinkansen","o":"https://smart-ex.jp/en/"}},"r":{"shibuya-sky":{"kind":"release","note":"Tickets open 14 days before, at 00:00 Japan time. Sunset goes first.","rule":["days_before",14],"time":"00:00"},"teamlab":{"kind":"lead","note":"No fixed sale date. Popular times sell out, so our tip is 3 weeks ahead.","rule":["lead",21]},"shinkansen":{"kind":"release","note":"Station counters open seats 1 month before, at 10:00 Japan time.","rule":["same_date",1],"time":"10:00"},"romancecar":{"kind":"release","note":"Seats open 1 month before, at 10:00 Japan time.","rule":["same_date",1],"time":"10:00"},"ghibli":{"kind":"release","note":"Tickets for the whole month open on the 10th of the month before. Not sold at the museum.","rule":["month_day",1,10],"time":"10:00"},"pokemon-cafe":{"kind":"release","note":"The whole next month opens on the 1st, at 18:00 Japan time. Online only.","rule":["month_day",1,1],"time":"18:00"},"disney":{"kind":"release","note":"Tickets open 2 months before, at 14:00 Japan time.","rule":["same_date",2],"time":"14:00"},"usj":{"kind":"release","note":"Park tickets open about 2 months ahead.","rule":["days_before",60],"approx":1},"nintendo-museum":{"kind":"window","note":"Lottery only. Apply in the month 3 months before your visit.","rule":["month_window",3]},"nijo-honmaru":{"kind":"release","note":"Only for the Honmaru Palace inside. The rest of the castle needs no booking.","rule":["days_before",30]},"gyoen-sakura":{"kind":"season","note":"In cherry blossom weeks, weekends may need a timed ticket.","w":[320,420],"when":"Check in March","at":"2027-03-01"},"fuji-bus":{"kind":"release","note":"Seats open 1 month before.","rule":["same_date",1]},"tobu-express":{"kind":"release","note":"Seats open 1 month before, at 09:00 Japan time.","rule":["same_date",1],"time":"09:00"},"misen-ropeway":{"kind":"season","note":"Some busy days need an online booking.","w":[],"when":"Check in March","at":"2027-03-01"},"hiroshima-museum":{"kind":"lead","note":"Only needed for early morning or the last hour. Our tip is a week ahead.","rule":["lead",7]},"arakura-sakura":{"kind":"season","note":"In cherry blossom weeks, crowd controls are possible.","w":[320,420],"when":"Check in March","at":"2027-03-01"}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":7,"k":{"t2":[[[4],"morning"],[[9],"afternoon"],[[17,7,11],"afternoon"],[[18],"evening"]],"nara":[[[39],"morning"],[[40],"afternoon"],[[37],"evening"]],"osa":[[[35,38],"afternoon"],[[34],"evening"]],"kyod":[[[24],"morning"],[[27],"afternoon"],[[31],"evening"]],"arr":[[[8,11,7],"evening"]],"t1":[[[1],"morning"],[[19],"afternoon"],[[2],"evening"],[[3,11,7],"evening"]],"out":[]},"q":{"7":[["arr",0],["t1",0],["t2",0],["osa",3],["kyod",3],["nara",3],["out",3]]},"c":[{"n":"Tokyo","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=5085","v":"Tokyo","air":"[Narita or Haneda]"},{"n":"Hakone","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=79849","v":"Hakone","air":"[Narita or Haneda]"},{"n":"Kyoto","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=1784","v":"Kyoto","air":"Kansai"},{"n":"Osaka","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=9590","v":"Osaka","air":"Kansai"},{"n":"Nara","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=13313","v":"Nara","air":"Kansai"},{"n":"Kawaguchiko","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=247771","v":"Kawaguchiko (Mount Fuji)","air":"[Narita or Haneda]"},{"n":"Kamakura","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=107284","v":"Kamakura","air":"[Narita or Haneda]"},{"n":"Nikko","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=108443","v":"Nikko","air":"[Narita or Haneda]"},{"n":"Hiroshima","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=10554","v":"Hiroshima","air":"[airport name]"},{"n":"Miyajima","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=10554","v":"Miyajima","air":"[airport name]"}],"p":{"1":{"n":"Meiji Jingu","c":0,"y":0,"s":0},"2":{"n":"Shibuya Crossing","c":0,"y":0,"s":2},"3":{"n":"Shibuya Sky","c":0,"y":3400,"s":2,"x":[0,0,18,18],"b":"shibuya-sky","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F70672-shibuya-sky-tokyo%2F"},"4":{"n":"Senso-ji","c":0,"y":0,"s":0},"7":{"n":"Tokyo Skytree","c":0,"y":1800,"s":1,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F41352-tokyo-skytree%2F"},"8":{"n":"Tokyo Metropolitan Government observatory","c":0,"y":0,"s":2,"x":[1,2,362,364],"e":{"evening":[0,0]}},"9":{"n":"Ueno Park","c":0,"y":0,"s":1},"11":{"n":"Tokyo Tower","c":0,"y":1500,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F4911-tokyo-tower-main-observatory-ticket-tokyo%2F"},"17":{"n":"Tokyo National Museum","c":0,"y":1000,"s":1,"x":[3,3,11,11,17,17,24,24,31,31,38,38,45,45,52,52,59,59,66,66,73,73,81,81,87,87,94,94,101,101,108,108,115,115,125,125,129,129,136,136,143,143,150,150,157,157,164,164,171,171,178,178,185,185,192,192,200,200,206,206,213,213,220,220,227,227,234,234,241,241,248,248,255,255,263,263,269,269,276,276,284,284,290,290,297,297,304,304,311,311,318,318,325,325,332,332,339,339,346,346,353,353,360,360],"e":{"morning":[0,0]}},"18":{"n":"Akihabara","c":0,"y":0,"s":1},"19":{"n":"Takeshita Street","c":0,"y":0,"s":1},"24":{"n":"Fushimi Inari","c":2,"y":0,"s":0},"27":{"n":"Kiyomizu-dera","c":2,"y":500,"s":1},"31":{"n":"Gion","c":2,"y":0,"s":2},"34":{"n":"Dotonbori","c":3,"y":0,"s":2},"35":{"n":"Osaka Castle","c":3,"y":1200,"s":1,"x":[0,0,361,364],"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F30110-osaka-castle-ticket%2F"},"37":{"n":"Umeda Sky Building","c":3,"y":2000,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F35861-umeda-sky-building-kuchu-teien-observatory-ticket%2F"},"38":{"n":"Osaka Aquarium Kaiyukan","c":3,"y":2700,"s":1,"x":[12,13],"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F598-osaka-aquarium-kaiyukan-japan%2F"},"39":{"n":"Nara Park","c":4,"y":0,"s":0},"40":{"n":"Todai-ji","c":4,"y":800,"s":1}}},"kr":{"cc":"kr","name":"South Korea","sym":"₩","tz":"KST","base":[0,1,3],"hub":{"2":1},"peak":[[3,25,4,12],[4,29,5,5],[7,15,8,15],[10,1,11,10],[12,20,1,6]],"t":{"0-1":{"n":"KTX Seoul to Busan","m":157,"y":54400,"w":"KTX","b":"ktx","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fkorea-rail%2F","pt":"klook"},"0-2":{"n":"KTX Seoul to Gyeongju","m":127,"y":44500,"w":"KTX","b":"ktx","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fkorea-rail%2F","pt":"klook"},"1-2":{"n":"KTX Gyeongju to Busan","m":34,"y":10100,"w":"KTX","b":"ktx","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Fkorea-rail%2F","pt":"klook"},"0-3":{"n":"Flight Seoul to Jeju","m":75,"y":56000,"w":"flight","b":"domestic","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"1-3":{"n":"Flight Busan to Jeju","m":60,"y":57000,"w":"flight","b":"domestic","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"}},"r":{"secret-garden":{"kind":"release","rule":["days_before",6],"time":"10:00","note":"Only for the Secret Garden. Online tickets open 6 days before, at 10:00 Korea time."},"dmz":{"kind":"lead","rule":["lead_peak",7,14],"note":"Guided tour only. Bring your passport. Our tip is 1 week ahead, 2 in busy weeks."},"sky-capsule":{"kind":"lead","rule":["lead",28],"note":"Each week opens on a Tuesday, 4 weeks ahead. You pay per capsule."},"hallasan":{"kind":"table","by":{"1":"2026-12-01","2":"2027-01-04","3":"2027-02-01","4":"2027-03-02","5":"2027-04-01","6":"2027-05-04","7":"2027-06-01","8":"2027-07-01","9":"2027-08-02","10":"2027-09-01","11":"2027-10-01","12":"2027-11-01"},"time":"09:00","note":"Free, only for the two summit trails. Opens on the first working day of the month before."},"ktx":{"kind":"text","t":[[101,204,"On sale now"],[205,209,"On sale in January"],[210,218,"On sale now"],[219,1231,"Date not out yet"]],"before":60,"note":"Seats normally open 2 months before."},"domestic":{"kind":"any","note":"Weekends cost more, so book early if you can."}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":7,"k":{"s2":[[[13,18,2,7],"morning"],[[14,7,20],"afternoon"],[[15],"evening"]],"s1":[[[1,2,7],"morning"],[[3],"afternoon"],[[16],"evening"],[[4],"evening"]],"gy":[[[32],"morning"],[[34],"afternoon"],[[35],"evening"]],"arr":[[[5],"evening"]],"b1":[[[23],"afternoon"],[[26],"evening"]],"out":[],"b2":[[[22],"morning"],[[25],"afternoon"],[[28],"evening"]]},"q":{"7":[["arr",0],["s1",0],["s2",0],["b1",1],["b2",1],["gy",1],["out",1]]},"c":[{"n":"Seoul","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=14690","v":"Seoul","air":"[airport name]"},{"n":"Busan","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=17172","v":"Busan","air":"[airport name]"},{"n":"Gyeongju","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=17179","v":"Gyeongju","air":"[airport name]"},{"n":"Jeju","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=16901","v":"Jeju","air":"[airport name]"}],"p":{"1":{"n":"Gyeongbokgung Palace","c":0,"y":3000,"s":0,"x":[4,4,11,11,18,18,25,25,32,32,40,40,46,46,53,53,60,60,67,67,74,74,81,81,88,88,95,95,102,102,109,109,116,116,123,123,130,130,137,137,144,144,151,151,158,158,165,165,172,172,179,179,186,186,193,193,200,200,207,207,214,214,221,221,228,228,235,235,242,242,249,249,259,259,263,263,270,270,277,277,284,284,291,291,298,298,305,305,312,312,319,319,326,326,333,333,340,340,347,347,354,354,361,361]},"2":{"n":"Changdeokgung Palace and Secret Garden","c":0,"y":8000,"s":0,"x":[3,3,10,10,17,17,24,24,31,31,40,40,45,45,52,52,60,60,66,66,73,73,80,80,87,87,94,94,101,101,108,108,115,115,123,123,129,129,136,136,143,143,150,150,157,157,164,164,171,171,178,178,185,185,192,192,200,200,206,206,213,213,220,220,228,228,234,234,241,241,248,248,255,255,262,262,269,269,277,277,284,284,290,290,297,297,304,304,311,311,318,318,325,325,332,332,339,339,346,346,353,353,361,361],"b":"secret-garden","o":"https://royal.khs.go.kr/ROYAL/contents/R601000000.do?schGroupCode=cdg"},"3":{"n":"Bukchon Hanok Village","c":0,"y":0,"s":0},"4":{"n":"N Seoul Tower","c":0,"y":29000,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F412-n-seoul-tower-seoul%2F"},"5":{"n":"Myeongdong","c":0,"y":0,"s":2},"7":{"n":"Seoul Sky","c":0,"y":33000,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F17678-lotte-world-sky-admission%2F"},"13":{"n":"National Museum of Korea","c":0,"y":0,"s":1,"x":[0,0,37,37,59,59,157,157,248,248,257,257,339,339]},"14":{"n":"Dongdaemun Design Plaza","c":0,"y":0,"s":2,"x":[0,0,37,37,257,257]},"15":{"n":"Gwangjang Market","c":0,"y":0,"s":2},"16":{"n":"Cheonggyecheon Stream","c":0,"y":0,"s":2},"18":{"n":"War Memorial of Korea","c":0,"y":0,"s":1,"x":[0,0,3,3,10,10,17,17,24,24,31,31,37,37,40,40,45,45,52,52,60,60,66,66,73,73,80,80,87,87,94,94,101,101,108,108,115,115,123,123,129,129,136,136,143,143,150,150,157,157,164,164,171,171,178,178,185,185,192,192,200,200,206,206,213,213,220,220,228,228,234,234,241,241,248,248,255,255,257,257,262,262,269,269,277,277,284,284,290,290,297,297,304,304,311,311,318,318,325,325,332,332,339,339,346,346,353,353,361,361]},"20":{"n":"Ginseng chicken soup in Seochon","c":0,"y":20000,"s":1,"f":1},"22":{"n":"Haedong Yonggungsa","c":1,"y":0,"s":0},"23":{"n":"Gamcheon Culture Village","c":1,"y":0,"s":1},"25":{"n":"Haeundae Sky Capsule","c":1,"y":25000,"s":1,"b":"sky-capsule","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F133293-haeundae-blueline-park-ticket-in-busan%2F"},"26":{"n":"Gwangalli Beach","c":1,"y":0,"s":2},"28":{"n":"BUSAN X the SKY","c":1,"y":29000,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F81280-busan-haeundae-lct-x-the-sky-admission-ticket%2F"},"32":{"n":"Bulguksa Temple","c":2,"y":0,"s":0},"34":{"n":"Daereungwon Tombs","c":2,"y":3000,"s":1},"35":{"n":"Donggung Palace and Wolji Pond","c":2,"y":3000,"s":2}}},"th":{"cc":"th","name":"Thailand","sym":"฿","tz":"Thai time","off":7,"hotel":[45,90],"base":[0,2,3,4,5],"hub":{"1":0},"peak":[[4,10,4,17],[12,20,1,5]],"t":{"0-1":{"n":"Van Bangkok to Ayutthaya","m":90,"y":195,"w":"van"},"0-2":{"n":"Flight Bangkok to Chiang Mai","m":75,"y":1590,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"2-3":{"n":"Bus Chiang Mai to Chiang Rai","m":225,"y":410,"w":"bus"},"0-3":{"n":"Flight Bangkok to Chiang Rai","m":85,"y":1610,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"0-4":{"n":"Flight Bangkok to Phuket","m":90,"y":1610,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"0-5":{"n":"Flight Bangkok to Krabi","m":85,"y":1490,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"2-4":{"n":"Flight Chiang Mai to Phuket","m":125,"y":3810,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"2-5":{"n":"Flight Chiang Mai to Krabi","m":125,"y":3710,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"4-5":{"n":"Ferry Phuket to Krabi","m":135,"y":540,"w":"ferry","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F9628-ao-nang-phuket-one-way-ferry-ticket-with-transfer-service-phuket%2F"}},"r":{"flights":{"kind":"lead","rule":["lead_peak",30,60],"note":"No sale date. Fares rise as seats fill. Check if you fly from BKK or DMK."},"elephant":{"kind":"lead","rule":["lead_peak",14,30],"note":"Small groups fill up in high season."},"phi-phi":{"kind":"lead","rule":["lead_peak",7,14],"note":"Boats fill up in high season. Maya Bay closes in August and September."},"similan":{"kind":"season","note":"","w":[],"when":"","at":"2027-12-31"}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":7,"k":{"z":[],"c2":[[[33],"morning"],[[39],"afternoon"],[[37,43],"evening"]],"arr":[[[5,8],"evening"]],"b1":[[[1],"morning"],[[2],"afternoon"],[[3],"afternoon"],[[7],"evening"]],"c1":[[[35],"afternoon"],[[34],"afternoon"],[[38],"evening"]],"b2":[[[4,15,11],"morning"],[[13],"afternoon"],[[6],"evening"]],"c3":[[[41],"morning"],[[44],"afternoon"]]},"q":{"7":[["arr",0],["b1",0],["b2",0],["c1",2],["c2",2],["c3",2],["z",2]]},"c":[{"n":"Bangkok","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=9395","v":"Bangkok","air":"[airport name]"},{"n":"Ayutthaya","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=17704","v":"Ayutthaya","air":"[airport name]"},{"n":"Chiang Mai","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=7401","v":"Chiang Mai","air":"[airport name]"},{"n":"Chiang Rai","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=4234","v":"Chiang Rai","air":"[airport name]"},{"n":"Phuket","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=16056","v":"Phuket","air":"[airport name]"},{"n":"Krabi","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=14865","v":"Krabi","air":"[airport name]"}],"p":{"1":{"n":"Grand Palace and Wat Phra Kaew","c":0,"y":500,"s":0,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F3021-bangkok-must-visit-landmarks-day-tour%2F"},"2":{"n":"Wat Pho","c":0,"y":300,"s":1},"3":{"n":"Wat Arun","c":0,"y":200,"s":1},"4":{"n":"Chatuchak Weekend Market","c":0,"y":0,"s":0,"x":[0,0,3,7,10,14,17,21,24,28,31,35,38,42,45,49,52,56,59,63,66,70,73,77,80,84,87,91,94,98,101,105,108,112,115,119,122,126,129,133,136,140,143,147,150,154,157,161,164,168,171,175,178,182,185,189,192,196,199,203,206,210,213,217,220,224,227,231,234,238,241,245,248,252,255,259,262,266,269,273,276,280,283,287,290,294,297,301,304,308,311,315,318,322,325,329,332,336,339,343,346,350,353,357,360,364]},"5":{"n":"Yaowarat Chinatown","c":0,"y":0,"s":2},"6":{"n":"Khao San Road","c":0,"y":0,"s":2},"7":{"n":"ICONSIAM","c":0,"y":0,"s":1},"8":{"n":"Asiatique The Riverfront","c":0,"y":0,"s":2},"11":{"n":"Jim Thompson House","c":0,"y":250,"s":1},"13":{"n":"Golden Mount (Wat Saket)","c":0,"y":100,"s":1},"15":{"n":"Lumphini Park","c":0,"y":0,"s":0},"33":{"n":"Wat Phra That Doi Suthep","c":2,"y":50,"s":0},"34":{"n":"Wat Chedi Luang","c":2,"y":50,"s":1},"35":{"n":"Wat Phra Singh","c":2,"y":50,"s":1},"37":{"n":"Sunday Walking Street","c":2,"y":0,"s":2,"x":[0,1,3,8,10,15,17,22,24,29,31,36,38,43,45,50,52,57,59,64,66,71,73,78,80,85,87,92,94,99,101,106,108,113,115,120,122,127,129,134,136,141,143,148,150,155,157,162,164,169,171,176,178,183,185,190,192,197,199,204,206,211,213,218,220,225,227,232,234,239,241,246,248,253,255,260,262,267,269,274,276,281,283,288,290,295,297,302,304,309,311,316,318,323,325,330,332,337,339,344,346,351,353,358,360,364]},"38":{"n":"Chiang Mai Night Bazaar","c":2,"y":0,"s":2},"39":{"n":"Nimmanhaemin Road","c":2,"y":0,"s":1},"41":{"n":"Elephant Jungle Sanctuary","c":2,"y":1900,"s":0,"b":"elephant","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F3631-elephant-jungle-sanctuary-chiang-mai%2F"},"43":{"n":"Chiang Mai Night Safari","c":2,"y":800,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F1112-night-safari-park-chiang-mai%2F"},"44":{"n":"Khao soi in Chiang Mai","c":2,"y":80,"s":1,"f":1}}},"hk":{"cc":"hk","name":"Hong Kong","sym":"HK$","tz":"HKT","off":8,"hotel":[45,90],"base":[0],"hub":{},"peak":[[2,5,2,10],[3,25,3,29],[10,1,10,7],[12,20,1,2]],"t":{},"r":{"disneyland":{"kind":"lead","rule":["lead_peak",7,21],"note":"Tickets are for a fixed date. Busy days cost more."},"ngong-ping":{"kind":"season","note":"","w":[],"when":"","at":"2027-12-31"}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":5,"k":{"h4":[[[18],"morning"],[[19],"morning"],[[6],"afternoon"],[[3],"evening"]],"h1":[[[17],"morning"],[[16],"afternoon"],[[1],"evening"]],"h2":[[[7,2],"morning"],[[8,15],"morning"],[[9],"afternoon"]],"arr":[[[4],"evening"],[[5],"evening"]],"out":[[[28],"morning"]]},"q":{"5":[["arr",0],["h1",0],["h2",0],["h4",0],["out",0]]},"c":[{"n":"Hong Kong","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=16808","v":"Hong Kong","air":"[airport name]"}],"p":{"1":{"n":"Peak Tram and Sky Terrace 428","c":0,"y":182,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F765-peak-tram-sky-terrace-hongkong%2F"},"2":{"n":"Lugard Road lookout","c":0,"y":0,"s":0},"3":{"n":"Star Ferry","c":0,"y":6,"s":2},"4":{"n":"Avenue of Stars","c":0,"y":0,"s":2},"5":{"n":"Temple Street Night Market","c":0,"y":0,"s":2},"6":{"n":"Ladies’ Market","c":0,"y":0,"s":1},"7":{"n":"Ngong Ping 360 cable car","c":0,"y":295,"s":0,"x":[11,14],"b":"ngong-ping","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F45-ngong-ping-360-hong-kong%2F"},"8":{"n":"Big Buddha and Po Lin Monastery","c":0,"y":0,"s":0},"9":{"n":"Tai O fishing village","c":0,"y":0,"s":1},"15":{"n":"Hong Kong Museum of Art","c":0,"y":0,"s":1,"x":[6,6,13,13,20,20,27,27,34,34,36,37,41,41,48,48,55,55,62,62,69,69,76,76,83,83,90,90,97,97,104,104,111,111,118,118,125,125,139,139,146,146,153,153,160,160,167,167,174,174,188,188,195,195,202,202,209,209,216,216,223,223,230,230,237,237,244,244,251,251,265,265,272,272,279,279,286,286,293,293,300,300,307,307,314,314,321,321,328,328,335,335,342,342,349,349,356,356,363,363]},"16":{"n":"Tai Kwun","c":0,"y":0,"s":1},"17":{"n":"Man Mo Temple","c":0,"y":0,"s":1},"18":{"n":"Wong Tai Sin Temple","c":0,"y":0,"s":0},"19":{"n":"Chi Lin Nunnery and Nan Lian Garden","c":0,"y":0,"s":0},"28":{"n":"Dim sum brunch","c":0,"y":150,"s":0,"f":1}}},"tw":{"cc":"tw","name":"Taiwan","sym":"NT$","tz":"Taiwan time","off":8,"hotel":[45,90],"base":[0,1,2,3,4],"hub":{},"peak":[[2,4,2,10],[4,3,4,6],[10,9,10,11],[12,24,1,2]],"t":{"0-1":{"n":"High Speed Rail Taipei to Taichung","m":47,"y":700,"w":"High Speed Rail","b":"hsr","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F73749-thsr-one-way-ticket-taipei%2F"},"0-3":{"n":"High Speed Rail Taipei to Tainan","m":86,"y":1350,"w":"High Speed Rail","b":"hsr","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F73749-thsr-one-way-ticket-taipei%2F"},"0-4":{"n":"High Speed Rail Taipei to Kaohsiung","m":94,"y":1490,"w":"High Speed Rail","b":"hsr","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F73749-thsr-one-way-ticket-taipei%2F"},"1-3":{"n":"High Speed Rail Taichung to Tainan","m":44,"y":650,"w":"High Speed Rail","b":"hsr","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F73749-thsr-one-way-ticket-taipei%2F"},"1-4":{"n":"High Speed Rail Taichung to Kaohsiung","m":55,"y":790,"w":"High Speed Rail","b":"hsr","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F73749-thsr-one-way-ticket-taipei%2F"},"3-4":{"n":"High Speed Rail Tainan to Kaohsiung","m":12,"y":140,"w":"High Speed Rail","b":"hsr","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F73749-thsr-one-way-ticket-taipei%2F"},"0-2":{"n":"Express train Taipei to Hualien","m":145,"y":583,"w":"express train","b":"hualien-train","o":"https://12go.asia/en/travel/taipei/hualien"}},"r":{"hsr":{"kind":"lead","rule":["lead_peak",14,28],"note":"Early-bird seats are limited and stop 5 days before the train."},"hualien-train":{"kind":"lead","rule":["lead_peak",14,28],"note":"All seats can sell out on weekends and holidays."},"taroko":{"kind":"season","note":"Some trails are still closed after the 2024 quake.","w":[101,1231],"when":"Check the road status","at":"2027-12-31"},"sun-moon-lake":{"kind":"lead","rule":["lead",1],"note":"The bus from Taichung takes 1.5 to 2 hours each way, so leave before 9:00."}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":7,"k":{"t2":[[[18],"morning"],[[16],"afternoon"]],"a1":[[[29],"afternoon"],[[32],"evening"]],"t3":[[[2,62,61],"morning"],[[14],"afternoon"],[[7],"evening"]],"back":[[[22],"afternoon"]],"arr":[[[5],"evening"]],"t1":[[[3,61],"morning"],[[6],"afternoon"],[[1,63],"evening"]],"a2":[[[25],"morning"],[[26,27],"afternoon"]]},"q":{"7":[["arr",0],["t1",0],["t2",0],["t3",0],["a1",1],["a2",1],["back",0]]},"c":[{"n":"Taipei","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=4951","v":"Taipei","air":"[airport name]"},{"n":"Taichung","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=12080","v":"Taichung","air":"[airport name]"},{"n":"Hualien","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=23127","v":"Hualien","air":"[airport name]"},{"n":"Tainan","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=18347","v":"Tainan","air":"[airport name]"},{"n":"Kaohsiung","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=756","v":"Kaohsiung","air":"[airport name]"}],"p":{"32":{"n":"Fengchia Night Market","c":1,"y":0,"s":2},"1":{"n":"Taipei 101 Observatory","c":0,"y":600,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F1659-taipei-101-taipei%2F"},"2":{"n":"National Palace Museum","c":0,"y":350,"s":0,"x":[3,3,10,10,17,17,24,24,31,31,45,45,52,52,66,66,73,73,80,80,87,87,101,101,108,108,115,115,122,122,129,129,136,136,143,143,150,150,157,157,164,164,171,171,178,178,185,185,192,192,199,199,206,206,213,213,220,220,227,227,234,234,241,241,248,248,255,255,262,262,269,269,276,276,290,290,304,304,311,311,318,318,325,325,332,332,339,339,346,346,353,353,360,360],"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F10136-national-palace-museum-ticket-package-taipei%2F"},"3":{"n":"Chiang Kai-shek Memorial Hall","c":0,"y":0,"s":0},"5":{"n":"Ximending","c":0,"y":0,"s":2},"6":{"n":"Elephant Mountain","c":0,"y":0,"s":1},"7":{"n":"Shilin Night Market","c":0,"y":0,"s":2},"14":{"n":"Beitou hot springs","c":0,"y":0,"s":1},"16":{"n":"Jiufen Old Street","c":0,"y":0,"s":1},"18":{"n":"Yehliu Geopark","c":0,"y":120,"s":0,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F9548-yehliu-geopark-admission-ticket-taipei%2F"},"61":{"n":"Baoan Temple","c":0,"y":0,"s":0},"22":{"n":"Bubble tea","c":0,"y":70,"s":1,"f":1},"25":{"n":"Sun Moon Lake","c":1,"y":300,"s":0,"b":"sun-moon-lake","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F129188-taiwan-tourist-shuttle-sun-moon-lake-line-round-trip-ticket%2F"},"26":{"n":"Sun Moon Lake Ropeway","c":1,"y":420,"s":1,"x":[5,5,33,33,61,61,96,96,124,124,152,152,187,187,215,215,243,243,278,278,306,306,334,334],"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F15713-sun-moon-lake-ropeway-combo-taichung%2F"},"27":{"n":"Gaomei Wetlands","c":1,"y":0,"s":1,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F245630-gaomei-wetlands-sunset-and-rainbow-village-half-day-tour%2F"},"29":{"n":"Miyahara","c":1,"y":150,"s":1},"62":{"n":"Taipei Confucius Temple","c":0,"y":0,"s":0,"x":[3,3,10,10,17,17,24,24,31,31,38,38,45,45,52,52,59,59,66,66,73,73,80,80,87,87,94,94,101,101,108,108,115,115,122,122,129,129,136,136,143,143,150,150,157,157,164,164,171,171,178,178,185,185,192,192,199,199,206,206,213,213,220,220,227,227,234,234,241,241,248,248,255,255,262,262,269,269,276,276,283,283,290,290,297,297,304,304,311,311,318,318,325,325,332,332,339,339,346,346,353,353,360,360]},"63":{"n":"Miramar Ferris Wheel","c":0,"y":200,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F17764-miramar-entertainment-park-ferris-wheel-taipei%2F"}}},"mo":{"cc":"mo","name":"Macau","sym":"MOP$","tz":"Macau time","off":8,"hotel":[30,90],"base":[0],"hub":{},"peak":[[2,5,2,10],[10,1,10,7],[12,20,1,2]],"t":{},"r":{"teamlab":{"kind":"lead","rule":["lead_peak",3,14],"note":"Tickets are for a fixed date."}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":3,"k":{"out":[[[13,7],"morning"]],"m1":[[[1],"morning"],[[2],"afternoon"],[[3],"afternoon"],[[25],"evening"]],"arr":[[[15],"evening"],[[17],"evening"]]},"q":{"3":[["arr",0],["m1",0],["out",0]]},"c":[{"n":"Macau","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=21397","v":"Macau","air":"[airport name]"}],"p":{"1":{"n":"Ruins of St Paul’s","c":0,"y":0,"s":0},"2":{"n":"Senado Square","c":0,"y":0,"s":1},"3":{"n":"Mount Fortress","c":0,"y":0,"s":1},"7":{"n":"Guia Fortress","c":0,"y":0,"s":1},"13":{"n":"Taipa Houses","c":0,"y":0,"s":1,"x":[3,3,10,10,17,17,24,24,31,31,38,38,45,45,52,52,59,59,66,66,73,73,80,80,87,87,94,94,101,101,108,108,115,115,122,122,129,129,136,136,143,143,150,150,157,157,164,164,171,171,178,178,185,185,192,192,199,199,206,206,213,213,220,220,227,227,234,234,241,241,248,248,255,255,262,262,269,269,276,276,283,283,290,290,297,297,304,304,311,311,318,318,325,325,332,332,339,339,346,346,353,353,360,360]},"15":{"n":"Cotai Strip resorts","c":0,"y":0,"s":2},"17":{"n":"Eiffel Tower at The Parisian","c":0,"y":98,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F4914-eiffel-tower-observation-deck-ticket-macau%2F"},"25":{"n":"Minchi","c":0,"y":90,"s":1,"f":1}}},"sg":{"cc":"sg","name":"Singapore","sym":"S$","tz":"SGT","off":8,"hotel":[30,90],"base":[0],"hub":{},"peak":[[2,5,2,8],[10,6,10,10],[12,20,1,2]],"t":{},"r":{"universal-studios":{"kind":"lead","rule":["lead_peak",3,14],"note":"Tickets are for a fixed date. Busy days cost more."},"oceanarium":{"kind":"lead","rule":["lead_peak",2,7],"note":"Busy days use timed entry."},"night-safari":{"kind":"lead","rule":["lead_peak",3,7],"note":"Tickets are for a date and an entry time."}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":4,"k":{"out":[[[23],"afternoon"]],"s1":[[[6],"morning"],[[1,7],"afternoon"],[[4,8],"evening"]],"s3":[[[16],"morning"],[[17],"afternoon"],[[18],"afternoon"],[[10],"evening"]],"arr":[[[2],"evening"],[[5],"evening"]]},"q":{"4":[["arr",0],["s1",0],["s3",0],["out",0]]},"c":[{"n":"Singapore","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=4064","v":"Singapore","air":"[airport name]"}],"p":{"1":{"n":"Flower Dome and Cloud Forest","c":0,"y":46,"s":1,"x":[11,11,18,18,32,32,53,53,60,60,81,81,102,102,116,116,130,130,143,143,179,180,193,193,207,207,228,228,235,235,256,256,270,270,277,277,298,298,305,305,319,319],"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F127-gardens-by-the-bay-singapore%2F"},"2":{"n":"Supertree Grove","c":0,"y":0,"s":2},"4":{"n":"Marina Bay Sands SkyPark","c":0,"y":39,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F10552-marina-bay-sands-skypark-observation-deck-admission-ticket-singapore%2F"},"5":{"n":"Spectra light show","c":0,"y":0,"s":2},"6":{"n":"Merlion Park","c":0,"y":0,"s":0},"7":{"n":"ArtScience Museum","c":0,"y":29,"s":1,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F2501-marina-bay-sands-artscience-museum-singapore%2F"},"8":{"n":"Singapore Flyer","c":0,"y":48,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F4534-singapore-flyer%2F"},"10":{"n":"Clarke Quay","c":0,"y":0,"s":2},"16":{"n":"Buddha Tooth Relic Temple","c":0,"y":0,"s":0},"17":{"n":"Little India","c":0,"y":0,"s":1},"18":{"n":"Kampong Gelam and Haji Lane","c":0,"y":0,"s":1},"23":{"n":"Jewel Rain Vortex","c":0,"y":0,"s":2}}},"my":{"cc":"my","name":"Malaysia","sym":"RM","tz":"Malaysia time","off":8,"hotel":[21,60],"base":[0,1,2,4,5],"hub":{"3":0},"peak":[[2,5,2,10],[3,6,3,14],[12,20,1,2]],"t":{"0-1":{"n":"ETS train Kuala Lumpur to Penang","m":262,"y":90,"w":"ETS train","b":"ets","o":"https://online.ktmb.com.my/"},"0-3":{"n":"Bus Kuala Lumpur to Melaka","m":120,"y":21,"w":"bus"},"0-4":{"n":"Bus Kuala Lumpur to Cameron Highlands","m":240,"y":48,"w":"bus","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F106448-cameron-highlands-kuala-lumpur-bus-unititi-express%2F"},"0-2":{"n":"Flight Kuala Lumpur to Langkawi","m":65,"y":155,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"0-5":{"n":"Flight Kuala Lumpur to Kota Kinabalu","m":160,"y":410,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"},"1-2":{"n":"Flight Penang to Langkawi","m":40,"y":140,"w":"flight","b":"flights","u":"https://clk.omgt6.com/?PID=12745&AID=2361654","pt":"trip"}},"r":{"petronas":{"kind":"lead","rule":["lead_peak",7,14],"note":"Tickets are for a date and a time slot."},"genting":{"kind":"lead","rule":["lead_peak",2,7],"note":"Tickets are for a fixed date."},"blue-mansion":{"kind":"lead","rule":["lead_peak",3,7],"note":"Tours take 24 people and often sell out."},"penang-hill":{"kind":"season","note":"","w":[],"when":"","at":"2027-12-31"},"skycab":{"kind":"season","note":"It stops in strong wind and opens at 12:00 on most Wednesdays.","w":[101,1231],"when":"Check the day before","at":"2027-12-31"},"baba-nyonya":{"kind":"lead","rule":["lead_peak",3,7],"note":"Tickets are sold online by date."},"mari-mari":{"kind":"lead","rule":["lead_peak",3,7],"note":"Two sessions a day, at 10:00 and 14:00."},"ets":{"kind":"lead","rule":["lead_peak",14,30],"note":"Seats can sell out on busy days."},"flights":{"kind":"lead","rule":["lead_peak",30,60],"note":"No sale date. Fares rise as seats fill."}},"fly":"https://clk.omgt6.com/?PID=12745&AID=2361654","esim":"https://tp.media/click?shmarker=709139&promo_id=8310&source_type=link&type=click","de":7,"k":{"z":[],"p3":[[[29,33],"morning"],[[31],"afternoon"]],"p2":[[[24],"morning"],[[26],"afternoon"],[[32],"evening"]],"p1":[[[28],"evening"],[[36],"evening"]],"k2":[[[8],"morning"],[[9],"afternoon"],[[10],"afternoon"],[[3],"evening"]],"arr":[[[12],"evening"],[[11],"evening"]],"k1":[[[4],"morning"],[[1,15],"afternoon"],[[2],"evening"]]},"q":{"7":[["arr",0],["k1",0],["k2",0],["p1",1],["p2",1],["p3",1],["z",1]]},"c":[{"n":"Kuala Lumpur","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=14524","v":"Kuala Lumpur","air":"[airport name]"},{"n":"Penang","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=16087","v":"Penang","air":"[airport name]"},{"n":"Langkawi","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=16928","v":"Langkawi","air":"[airport name]"},{"n":"Melaka","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=15121","v":"Melaka","air":"[airport name]"},{"n":"Cameron Highlands","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=1399","v":"Cameron Highlands","air":"[airport name]"},{"n":"Kota Kinabalu","h":"https://www.agoda.com/partners/partnersearch.aspx?cid=1961800&city=5070","v":"Kota Kinabalu","air":"[airport name]"}],"p":{"32":{"n":"The TOP Penang","c":1,"y":78,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F6245-the-top-at-komtar-penang%2F"},"33":{"n":"Entopia","c":1,"y":75,"s":0,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F6792-entopia-butterfly-park-penang%2F"},"1":{"n":"Petronas Twin Towers","c":0,"y":147,"s":1,"x":[3,3,17,17,31,31,45,45,59,59,73,73,87,87,94,94,108,108,122,122,150,150,171,171,185,185,199,199,213,213,227,227,241,241,248,248,262,262,276,276,290,290,304,304,318,318,332,332,339,339,353,353],"b":"petronas","u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F2750-petronas-twin-towers-kuala-lumpur%2F"},"3":{"n":"KL Tower","c":0,"y":30,"s":2,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F2287-kl-tower-kuala-lumpur%2F"},"36":{"n":"Char kway teow","c":1,"y":12,"s":2,"f":1},"4":{"n":"Batu Caves","c":0,"y":0,"s":0,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F21781-batu-caves-day-tour-kuala-lumpur%2F"},"2":{"n":"KLCC Park","c":0,"y":0,"s":2},"8":{"n":"Merdeka Square","c":0,"y":0,"s":0},"9":{"n":"Central Market","c":0,"y":0,"s":1},"10":{"n":"Petaling Street","c":0,"y":0,"s":1},"11":{"n":"Jalan Alor","c":0,"y":0,"s":2},"12":{"n":"Bukit Bintang","c":0,"y":0,"s":2},"15":{"n":"Aquaria KLCC","c":0,"y":75,"s":1,"u":"https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F3792-aquaria-klcc-kuala-lumpur%2F"},"24":{"n":"George Town street art","c":1,"y":0,"s":0},"26":{"n":"Pinang Peranakan Mansion","c":1,"y":30,"s":0},"28":{"n":"Clan Jetties","c":1,"y":0,"s":2},"29":{"n":"Penang Hill","c":1,"y":40,"s":0,"x":[3,9],"b":"penang-hill","o":"https://www.penanghill.gov.my/index.php/en/tickets"},"31":{"n":"Kek Lok Si Temple","c":1,"y":0,"s":1}}}};
+/* Catavel trip planner logic. Pure functions, no DOM. Data comes from the Catavel trip database. */
+function CORE(D, WTB) {
+  var W = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var Y0 = { y: 2027, m: 1, d: 1 }, SLOT = ['morning', 'afternoon', 'evening'], BASE = {}, HUB = D.hub, OFF = D.off || 9, HL = D.hotel || [60, 90]; D.base.forEach(function (i) { BASE[i] = 1; });
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function dow(o) { return W[new Date(Date.UTC(o.y, o.m - 1, o.d)).getUTCDay()]; }
+  function fd(o) { return dow(o) + ' ' + o.d + ' ' + M[o.m - 1]; }
+  function idx(o) { return WTB.diffDays(Y0, o); }
+  function inR(r, n) { for (var i = 0; r && i < r.length; i += 2) if (n >= r[i] && n <= r[i + 1]) return true; return false; }
+  function why(id, slot, n) { var p = D.p[id]; return inR(p.x, n) ? 'closed' : (p.e && inR(p.e[slot], n) ? 'early' : ''); }
+  function dayOf(S, i) { var s = WTB.parseISO(S.date); return s ? WTB.addDays(s, i) : null; }
+
+  // ---- "Fill it for me": ready-made days, closed places replaced by the next open one
+  function fill(n, date) {
+    var Q = D.q[n], start = WTB.parseISO(date), prim = {}, used = {}, swaps = [], d = [], nt = {};
+    Q.forEach(function (q) { D.k[q[0]].forEach(function (t) { prim[t[0][0]] = 1; }); });
+    Q.forEach(function (q, i) {
+      var o = start ? WTB.addDays(start, i) : null, k = o ? idx(o) : -1;
+      if (i < n - 1) nt[i] = q[1];
+      d.push(D.k[q[0]].map(function (t) {
+        var c = t[0], w = o ? why(c[0], t[1], k) : '';
+        if (w) for (var j = 1; j < c.length; j++) if (!prim[c[j]] && !used[c[j]] && !why(c[j], t[1], k)) { used[c[j]] = 1; swaps.push({ day: i, from: D.p[c[0]].n, why: w, on: fd(o), to: D.p[c[j]].n }); return c[j]; }
+        used[c[0]] = 1; return c[0];
+      }));
     });
-    var up = items.filter(function(x){ return x.st.code === 'soon' || x.st.code === 'today'; }).sort(function(a, b){ return a.k - b.k; });
-    var open = items.filter(function(x){ return x.st.code === 'now' || x.st.code === 'late'; });
-    var show = open.slice(0, 2).concat(up).slice(0, 4);
-    list.innerHTML = show.map(function(x){
-      var d = x.res.date, isNow = x.st.code === 'now' || x.st.code === 'late';
-      return '<li><span class="wb-dt">' + d.d + '<small>' + MON[d.m - 1] + '</small></span><span class="wb-it"><b>' + esc(x.r.action) + '</b><em' + (isNow ? ' class="now"' : '') + '>' + esc(x.st.text) + '</em></span></li>';
+    return { d: d, n: nt, swaps: swaps };
+  }
+
+  // ---- where you sleep: your own choice first, then the big city you visit that day
+  function nights(S) {
+    var o = [], prev = -1, i, first = -1;
+    for (i = 0; i < S.d.length - 1; i++) {
+      var c = prev;
+      S.d[i].forEach(function (x) { if (typeof x === 'number') { var y = D.p[x].c; if (BASE[y]) c = y; else if (c < 0) c = HUB[y]; } });
+      if (S.n[i] !== undefined) c = S.n[i];
+      o.push(c); prev = c; if (first < 0 && c >= 0) first = c;
+    }
+    return o.map(function (c) { return c < 0 ? first : c; });
+  }
+  function leg(a, b, rt) { var t = D.t[Math.min(a, b) + '-' + Math.max(a, b)]; return { leg: 1, a: a, b: b, rt: rt, t: t || null, w: t ? (a ? t.w.replace(' from Shinjuku', '') : t.w) : '' }; }
+
+  // ---- one day as a list of moves and stops, in order
+  function walk(S, N, i) {
+    var last = i === S.d.length - 1, A = i ? N[i - 1] : N[0], B = last ? -1 : N[i], cur = A === undefined ? -1 : A, out = [], trip = -1;
+    function back() { if (trip >= 0) { trip = -1; } }
+    S.d[i].forEach(function (x) {
+      if (typeof x !== 'number') { out.push({ id: x, c: trip >= 0 ? trip : cur }); return; }
+      var c = D.p[x].c;
+      if (c !== (trip >= 0 ? trip : cur)) {
+        if (c === cur) back();
+        else if (cur < 0) cur = c;
+        else if (last || (c === B && B !== cur)) { back(); out.push(leg(cur, c)); cur = c; }
+        else { back(); trip = c; out.push(leg(cur, c, true)); }
+      }
+      out.push({ id: x, c: c });
+    });
+    if (B >= 0 && cur >= 0 && cur !== B) out.push(leg(cur, B));
+    return { list: out, end: last ? cur : B, last: last };
+  }
+  function name(x) { return typeof x === 'number' ? D.p[x].n : x; }
+  function join(a) { if (a.some(function (x) { return x.indexOf(' and ') > 0; })) return a.join(', '); return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+
+  // ---- the four columns of the visa form
+  function visa(S) {
+    var N = nights(S), rows = [], prev = null;
+    S.d.forEach(function (day, i) {
+      var w = walk(S, N, i), o = dayOf(S, i), t = [], buf = [], bc = -2, home = null;
+      function flush() { if (buf.length) t.push((home !== null ? '' : bc < 0 || !D.c[bc] || /hotel\.$|^Return to|^Travel from/.test(t[t.length - 1] || '') ? 'Visit ' : D.c[bc].n + ': ') + join(buf) + '.'); buf = []; }
+      if (!i) t.push('Arrive at ' + (N[0] >= 0 ? D.c[N[0]].air : '[airport name]') + ' Airport on flight [flight number]. Check in to the hotel.');
+      w.list.forEach(function (x) {
+        if (x.leg) {
+          flush(); if (home !== null) t.push('Return to ' + D.c[home].n + '.'); home = null;
+          var by = x.w ? ' by ' + x.w : '';
+          if (x.rt) { t.push('Day trip to ' + D.c[x.b].v + by + ':'); home = x.a; bc = x.b; }
+          else { t.push('Travel from ' + D.c[x.a].n + ' to ' + D.c[x.b].n + by + '.' + (w.last ? '' : ' Check in to the hotel.')); bc = x.b; }
+        } else {
+          if (x.c !== bc) { flush(); if (home !== null) { t.push('Return to ' + D.c[home].n + '.'); home = null; } bc = x.c; }
+          buf.push(name(x.id));
+        }
+      });
+      flush(); if (home !== null) t.push('Return to ' + D.c[home].n + '.');
+      if (!day.length && i && !w.last) t.push('[your plan for the day]');
+      if (w.last) t.push('Check out of the hotel. Return home from ' + (w.end >= 0 ? D.c[w.end].air : '[airport name]') + ' Airport on flight [flight number].');
+      var c = w.last ? -1 : N[i], first = !w.last && (i === 0 || c !== prev); prev = c;
+      rows.push({ o: o, date: o ? o.y + '/' + two(o.m) + '/' + two(o.d) + ' (' + dow(o) + ')' : 'Day ' + (i + 1), a: t.join(' '), first: first, last: w.last, city: c,
+        c: w.last ? '-' : first ? '[hotel phone number]' : 'Same as above',
+        s: w.last ? '-' : first ? '[hotel name and address' + (c >= 0 ? ' in ' + D.c[c].n : '') + ']' : 'Same as above' });
+    });
+    return rows;
+  }
+
+  // ---- what is closed on the chosen dates
+  function closed(S) {
+    var L = [], n = 0;
+    S.d.forEach(function (day, i) { var o = dayOf(S, i); day.forEach(function (x) {
+      if (typeof x !== 'number') return; n++; if (!o) return;
+      var w = why(x, SLOT[D.p[x].s], idx(o)); if (w === 'closed' || (w && !S.auto)) L.push({ day: i, id: x, why: w, on: fd(o) }); }); });
+    return { list: L, n: n };
+  }
+  function cost(S) {
+    var N = nights(S), y = 0;
+    S.d.forEach(function (day, i) { walk(S, N, i).list.forEach(function (x) { if (x.leg) y += x.t ? x.t.y * (x.rt ? 2 : 1) : 0; else if (typeof x.id === 'number') y += D.p[x.id].y; }); });
+    return y;
+  }
+
+  // ---- everything to book, first date first
+  function booking(S, now) {
+    var N = nights(S), L = [], seen = {}, start = WTB.parseISO(S.date);
+    function add(key, day, rule, o) {
+      if (seen[key]) return; var r = rule || {}, vis = start ? WTB.addDays(start, day) : null; o.day = day;
+      if (r.kind === 'season') { if (!vis || !r.w.length || vis.m * 100 + vis.d < r.w[0] || vis.m * 100 + vis.d > r.w[1]) return; }
+      seen[key] = 1; o.note = o.note || r.note || '';
+      if (r.kind === 'season') { o.when = r.when; o.k = WTB.sortKey({ date: WTB.parseISO(r.at) }, OFF); }
+      else if (r.kind === 'text' && vis) { var md = vis.m * 100 + vis.d; o.when = WTB.diffDays(WTB.localDate(now, OFF), vis) < 0 ? 'Date passed' : r.t.filter(function (x) { return md >= x[0] && md <= x[1]; })[0][2]; o.k = WTB.sortKey({ date: WTB.addDays(vis, -r.before) }, OFF); }
+      else if (r.kind === 'any') { o.any = 1; o.k = vis ? WTB.sortKey({ date: WTB.addDays(vis, -2) }, OFF) : L.length; o.when = vis && WTB.diffDays(WTB.localDate(now, OFF), vis) < 0 ? 'Date passed' : ''; }
+      else if (r.kind === 'table' && vis) { var op = WTB.parseISO(r.by[vis.m]), sk = WTB.sortKey({ date: op, time: r.time }, OFF); o.k = sk; o.iso = r.by[vis.m]; o.when = WTB.diffDays(WTB.localDate(now, OFF), vis) < 0 ? 'Date passed' : now >= sk ? 'Open now' : 'From ' + fd(op) + ', ' + r.time + ' ' + D.tz; }
+      else if (vis) {
+        var res = WTB.compute(r, vis, D.peak), st = WTB.status(res, now, OFF, 'Book'); o.k = WTB.sortKey(res, OFF); o.iso = WTB.iso(res.date);
+        if (st.code === 'passed') o.when = 'Date passed';
+        else if (res.kind === 'window') o.when = st.code === 'late' ? 'Lottery closed' : fd(res.date) + ' to ' + fd(res.end);
+        else if (st.code === 'now' && res.kind === 'release') o.when = 'On sale now';
+        else if (res.kind === 'lead') o.when = st.code === 'late' ? 'As soon as you can' : 'By ' + fd(res.date);
+        else o.when = (r.approx ? 'Around ' : 'From ') + fd(res.date) + (r.time ? ', ' + r.time + ' ' + D.tz : '');
+      } else { o.when = ''; o.k = L.length; }
+      L.push(o);
+    }
+    var stay = null, SH = { kind: 'lead', rule: ['lead_peak', HL[0], HL[1]] };
+    N.forEach(function (c, i) { if (c < 0) return; if (stay && stay.c === c) { stay.n++; return; } stay = { c: c, n: 1, i: i }; var s = stay;
+      add('h' + i, i, SH, s.o = { t: 'hotel', c: c, url: D.c[c].h, cta: 'Hotels on Agoda', p: 'agoda', item: 'hotel-' + D.c[c].n.toLowerCase(), s: s }); });
+    S.d.forEach(function (day, i) { walk(S, N, i).list.forEach(function (x) {
+      if (x.leg) { if (x.t && x.t.b) add('t' + x.a + '-' + x.b, i, D.r[x.t.b], { t: 'train', name: x.t.n.indexOf(' to ') > 0 && !x.rt ? cap(x.w.replace(' from Shinjuku', '')) + ', ' + D.c[x.a].n + ' to ' + D.c[x.b].n : cap(x.w.replace(' from Shinjuku', '')) + ', ' + D.c[x.a].n + ' to ' + D.c[x.b].n + ' and back', url: x.t.u || x.t.o, cta: x.t.pt === 'trip' ? 'Flights on Trip.com' : x.t.u ? 'Seats on Klook' : 'Official site', p: x.t.u ? x.t.pt || 'klook' : '', item: 'train-' + x.a + '-' + x.b }); return; }
+      var p = D.p[x.id]; if (typeof x.id !== 'number' || (!p.b && !p.u)) return;
+      if (p.b) add('p' + x.id, i, D.r[p.b], { t: 'place', name: p.n, url: p.u || p.o, cta: p.u ? 'Tickets on Klook' : 'Official site', p: p.u ? 'klook' : '', item: 'place-' + x.id });
+      else add('p' + x.id, i, { kind: 'lead', rule: ['lead', 1], note: '' }, { t: 'place', any: 1, name: p.n, note: 'No fixed sale date for this one.', url: p.u, cta: 'Tickets on Klook', p: 'klook', item: 'place-' + x.id });
+    }); });
+    L.forEach(function (o) { if (o.t === 'hotel') { o.name = 'Hotel in ' + D.c[o.c].n + ', ' + o.s.n + (o.s.n === 1 ? ' night' : ' nights'); o.note = 'Our tip: ' + HL[0] + ' days before, ' + HL[1] + ' in busy weeks.'; } if (o.any && o.when !== 'Date passed') o.when = 'Any time before you go'; });
+    if (L.length) add('esim', 0, { kind: 'lead', rule: ['lead', 2] }, { t: 'esim', name: D.name + ' eSIM', note: 'Install it before you fly.', url: D.esim, cta: 'eSIM on Airalo', p: 'airalo', item: 'esim' });
+    L.sort(function (a, b) { return a.k - b.k; });
+    if (L.length) L.unshift({ t: 'fly', name: 'Flights to ' + D.name, when: start ? 'Land ' + fd(start) : '', note: 'Need a visa? Wait until it is approved, or pick a ticket you can cancel.', url: D.fly, cta: 'Flights on Trip.com', p: 'trip', item: 'flight' });
+    return L;
+  }
+  function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+
+  // ---- text the visitor typed: blanks they filled in stay filled when the plan changes
+  var BL = /\[[^\]\n]*\]/g;
+  function applyFills(base, f) { var seen = {}; return f ? base.replace(BL, function (b) { seen[b] = (seen[b] || 0) + 1; return f[b + seen[b]] || b; }) : base; }
+  function readFills(base, text) {
+    var lab = base.match(BL); if (!lab) return null;
+    var re = new RegExp('^' + base.split(BL).map(function (s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('([^\\n]*?)') + '$'), m = re.exec(text); if (!m) return null;
+    var f = {}, seen = {}; lab.forEach(function (b, i) { seen[b] = (seen[b] || 0) + 1; var v = m[i + 1].trim(); if (v && v !== b) f[b + seen[b]] = v; }); return f;
+  }
+  // where a new place goes: same city together, then morning before evening
+  function insertAt(day, id) {
+    var p = D.p[id], at = day.length, i, same = -1;
+    if (!p) return at;
+    for (i = 0; i < day.length; i++) { var q = D.p[day[i]]; if (q && q.c === p.c) { if (q.s > p.s) return i; same = i; } }
+    if (same >= 0) return same + 1;
+    for (i = 0; i < day.length; i++) { var r = D.p[day[i]]; if (r && r.s > p.s && (!i || !D.p[day[i - 1]] || D.p[day[i - 1]].c !== r.c)) return i; }
+    return at;
+  }
+  function time(m) { var h = Math.floor(m / 60), k = m % 60; return (h ? h + ' h' : '') + (k ? (h ? ' ' : '') + k + ' min' : ''); }
+  function yen(n) { return D.sym + String(n).replace(/\B(?=(\d{3})+$)/g, ','); }
+  function norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ''); }
+  function search(q) { var k = norm(q); return Object.keys(D.p).map(Number).filter(function (id) { var p = D.p[id]; return !k || norm(p.n).indexOf(k) >= 0 || (p.a || '').split(',').some(function (a) { return norm(a).indexOf(k) >= 0; }) || norm(p.k).indexOf(k) >= 0; }); }
+  return { M: M, fd: fd, idx: idx, why: why, dayOf: dayOf, fill: fill, nights: nights, walk: walk, visa: visa, closed: closed, cost: cost, booking: booking, applyFills: applyFills, readFills: readFills, insertAt: insertAt, time: time, yen: yen, search: search, cap: cap, SLOT: SLOT };
+}
+
+  var $ = function (id) { return document.getElementById(id); }, cc = '', touched = false, C = null, D = null;
+  var sel = $('wb-c'), inp = $('wb-d'), LIVE = { jp: 'japan', kr: 'korea', th: 'thailand', hk: 'hong-kong', tw: 'taiwan', mo: 'macau', sg: 'singapore', my: 'malaysia' };
+  function ga(n, p) { try { if (typeof gtag === 'function') gtag('event', n, p || {}); } catch (e) {} }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function today() { var t = new Date(); return { y: t.getFullYear(), m: t.getMonth() + 1, d: t.getDate() }; }
+  function bad() {
+    var o = WTB.parseISO(inp.value), n = D ? D.de : 1; if (!o) return 'Pick a full date.';
+    if (WTB.diffDays(today(), o) < 0) return 'That day has already passed.';
+    return o.y !== 2027 || WTB.addDays(o, n - 1).y !== 2027 ? 'We have opening days for 2027 only, so pick a trip that starts and ends in 2027.' : '';
+  }
+  function say(m) { $('wb-msg').innerHTML = m; $('wb-msg').hidden = !m; }
+  function url() { return '/planner/' + (cc ? '#c=' + cc + (touched && !bad() ? '&start=' + inp.value + '&days=' + D.de : '') : ''); }
+  function draw() {
+    $('wb-pick').hidden = !!cc; $('wb-out').hidden = !cc;
+    [].forEach.call(document.querySelectorAll('[data-only]'), function (e) { e.hidden = e.getAttribute('data-only').split(' ').indexOf(cc || 'none') < 0; });
+    if (!cc || bad()) return;
+    var f = C.fill(D.de, inp.value), o = WTB.parseISO(inp.value), L = C.booking({ date: inp.value, d: f.d, n: f.n, auto: true }, Date.now()).filter(function (x) { return x.iso && x.when !== 'Date passed'; }), k = f.swaps.length;
+    $('wb-ct').innerHTML = esc(D.name) + ' <span>' + D.de + ' days from ' + C.fd(o) + ' ' + o.y + (touched ? '' : ', example') + '</span>';
+    $('wb-list').innerHTML = L.slice(0, 4).map(function (x) {
+      var d = WTB.parseISO(x.iso), late = /^(As soon|On sale|Open now|Lottery closed)/.test(x.when);
+      return '<li><span class="wb-dt">' + (late ? 'Now' : d.d + '<small>' + C.M[d.m - 1] + '</small>') + '</span><span class="wb-it"><b>' + esc(x.name) + '</b><em' + (late ? ' class="now"' : '') + '>' + esc(x.when) + '</em></span></li>';
     }).join('');
-    var rest = items.length - show.length;
-    more.hidden = rest <= 0;
-    more.textContent = rest > 0 ? '+ ' + rest + ' more bookings on your list' : '';
-    forEl.textContent = 'for a trip starting ' + start.d + ' ' + MON[start.m - 1] + ' ' + start.y;
-    all.href = url();
+    $('wb-more').textContent = k ? (k === 1 ? '1 place is closed' : k + ' places are closed') + ' on these dates, so the plan has others that are open.' : 'Every place in this plan is open on these dates.';
+    $('wb-all').href = url();
   }
-  inp.addEventListener('input', function(){ touched = true; if(hint) hint.hidden = true; draw(); });
-  inp.addEventListener('change', function(){ touched = true; if(hint) hint.hidden = true; draw(); ga('home_wtb_date'); });
-  $('wb-f').addEventListener('submit', function(e){ e.preventDefault(); ga('home_wtb_go', { placement: 'hero', changed: touched ? 'yes' : 'no' }); location.href = url(); });
-  all.addEventListener('click', function(){ ga('home_wtb_go', { placement: 'preview', changed: touched ? 'yes' : 'no' }); });
-  var soon = $('wb-soon'), NAMES = { korea: 'South Korea', europe: 'Europe', thailand: 'Thailand' };
-  var elseBox = $('wb-else'), elseBtn = document.querySelector('.wb-dest [data-else]');
-  function fillElse(tries){
-    var deals = (typeof DEALS !== 'undefined') ? DEALS : [];
-    if(!deals.length && tries < 20){ elseBox.innerHTML = '<p>Loading destinations...</p>'; setTimeout(function(){ fillElse(tries + 1); }, 250); return; }
-    var mk = (typeof activeMkt_ === 'function') ? activeMkt_() : 'all', c = {};
-    deals.forEach(function(d){
-      var k = d.destination; if(!k || k === 'All Destinations' || /japan|tokyo|osaka|kyoto|hokkaido|sapporo|okinawa|fukuoka/i.test(k)) return;
-      if(typeof mktMatch_ === 'function' && !mktMatch_(d, mk)) return;
-      c[k] = (c[k] || 0) + 1;
-    });
-    var keys = Object.keys(c).sort(function(a, b){ return c[b] - c[a] || (a < b ? -1 : 1); }).slice(0, 10);
-    if(!keys.length){ elseBox.innerHTML = '<p>No destination deals right now. <a href="/deals/">See all deals</a></p>'; return; }
-    elseBox.innerHTML = '<p>No booking calendar there yet, but these places have live deals today:</p><div>' +
-      keys.map(function(k){ return '<a href="/deals/?dest=' + encodeURIComponent(k) + '" data-dd="' + esc(k) + '">' + esc(k) + '</a>'; }).join('') +
-      '<a href="/deals/">All deals</a></div>';
+  function pick(v, how) {
+    if (!ALL[v]) {
+      if (v) { ga('home_dest_interest', { destination: v }); say(esc(v) + ' is coming soon. <a href="https://t.me/CatavelSGTravelDeals" target="_blank" rel="noopener noreferrer">Get updates on Telegram</a>'); }
+      sel.value = cc; return;
+    }
+    cc = v; D = ALL[v]; C = CORE(D, WTB); sel.value = v; say(bad()); draw(); ga('home_country', { country: v, how: how });
+    window.__heroDest = LIVE[v]; if (window.TF && TF.hero) TF.hero(LIVE[v]);
   }
-  if(elseBtn) elseBtn.addEventListener('click', function(){
-    var open = elseBox.hidden;
-    elseBox.hidden = !open; elseBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    soon.hidden = true;
-    if(open){ fillElse(0); ga('home_dest_else'); }
-  });
-  if(elseBox) elseBox.addEventListener('click', function(e){
-    var a = e.target.closest('a'); if(!a) return;
-    ga('home_dest_deals', { destination: a.getAttribute('data-dd') || 'all' });
-  });
-  document.querySelectorAll('.wb-dest [data-soon]').forEach(function(b){
-    b.addEventListener('click', function(){
-      if(elseBox){ elseBox.hidden = true; elseBtn.setAttribute('aria-expanded', 'false'); }
-      var k = b.getAttribute('data-soon');
-      soon.innerHTML = NAMES[k] + ' is on our list. Japan is ready now. <a href="https://t.me/CatavelSGTravelDeals" target="_blank" rel="noopener noreferrer">Get updates on Telegram</a>';
-      soon.hidden = false;
-      ga('home_dest_interest', { destination: k });
-    });
-  });
-  draw();
+  var t0 = today(), ex = WTB.addDays(t0, 75), lo = { y: 2027, m: 1, d: 1 }; if (ex.y > 2027 || ex.m === 12 && ex.d > 18) ex = { y: 2027, m: 12, d: 18 };
+  inp.value = WTB.iso(ex); inp.min = WTB.iso(WTB.diffDays(lo, t0) > 0 ? t0 : lo);
+  sel.value = ''; draw();
+  sel.addEventListener('change', function () { pick(sel.value, 'list'); });
+  $('wb-pick').addEventListener('click', function (e) { var b = e.target.closest('[data-cc]'); if (!b) return; pick(b.getAttribute('data-cc'), 'tile'); if ($('wb-f').getBoundingClientRect().top < 0) $('wb-f').scrollIntoView(); sel.focus({ preventScroll: true }); });
+  inp.addEventListener('change', function () { touched = true; $('wb-hint').hidden = true; say(bad()); draw(); ga('home_wtb_date'); });
+  function go(e, where) { if (!cc) { e.preventDefault(); say('Pick a country first.'); sel.focus(); return; } if (bad()) { e.preventDefault(); say(bad()); inp.focus(); return; } ga('home_plan_go', { placement: where, country: cc, changed: touched ? 'yes' : 'no' }); if (where === 'hero') { e.preventDefault(); location.href = url(); } }
+  $('wb-f').addEventListener('submit', function (e) { go(e, 'hero'); });
+  $('wb-all').addEventListener('click', function (e) { go(e, 'preview'); });
+  window.HOME = { pick: pick, url: url };
 })();
 </script>
 
