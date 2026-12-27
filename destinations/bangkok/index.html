@@ -67,9 +67,8 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); colo
 .activity-meta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; font-size: 12px; color: var(--muted); }
 .activity-meta span { display: inline-flex; align-items: center; gap: 4px; }
 .activity-desc { font-size: 14px; color: var(--text2); line-height: 1.7; margin-bottom: 14px; }
-.activity-cta { display: inline-block; background: var(--orange); color: white; padding: 9px 20px; border-radius: 9px; font-size: 13px; font-weight: 700; text-decoration: none; transition: background 0.15s, transform 0.1s; box-shadow: 0 2px 8px rgba(232,98,42,0.25); }
-.activity-cta:hover { background: #c7531f; color: white; transform: translateY(-1px); text-decoration: none; box-shadow: 0 4px 12px rgba(232,98,42,0.3); }
-.activity-price { font-size: 13px; color: var(--green); font-weight: 700; margin-left: 12px; }
+.content a.activity-cta { display: inline-block; background: var(--orange); color: white; padding: 9px 20px; border-radius: 9px; font-size: 13px; font-weight: 700; text-decoration: none; transition: background 0.15s, transform 0.1s; box-shadow: 0 2px 8px rgba(232,98,42,0.25); }
+.content a.activity-cta:hover { background: #c7531f; color: white; transform: translateY(-1px); text-decoration: none; box-shadow: 0 4px 12px rgba(232,98,42,0.3); }
 .promo-box { background: var(--orange-light); border: 1px solid rgba(232,98,42,0.15); border-radius: 14px; padding: 22px 26px; margin: 28px 0; }
 .promo-box h3 { color: var(--orange); font-size: 16px; font-weight: 800; margin: 0 0 8px; }
 .promo-box p { font-size: 14px; color: var(--text2); margin-bottom: 0; }
@@ -79,8 +78,8 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); colo
 .tips-box ul { margin: 0 0 0 18px; }
 .tips-box li { font-size: 13px; color: var(--text2); margin-bottom: 4px; }
 .dest-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 20px 0 28px; }
-.dest-link { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 18px 14px; text-align: center; text-decoration: none; box-shadow: var(--shadow); transition: box-shadow 0.2s, transform 0.15s; }
-.dest-link:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform: translateY(-2px); text-decoration: none; }
+.content a.dest-link { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 18px 14px; text-align: center; text-decoration: none; box-shadow: var(--shadow); transition: box-shadow 0.2s, transform 0.15s; }
+.content a.dest-link:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); transform: translateY(-2px); text-decoration: none; }
 .dest-link .dest-emoji { font-size: 28px; margin-bottom: 6px; }
 .dest-link .dest-name { font-size: 13px; font-weight: 700; color: var(--text); }
 .faq-item { border-bottom: 1px solid var(--border); }
@@ -140,143 +139,123 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); colo
   </div>
 
   <h2>Top 10 Bangkok Activities on Klook</h2>
-  <p>The highest-rated and most-booked Bangkok experiences on Klook, based on thousands of verified reviews. Use a <a href="https://catavel.com/klook-promo-codes/">Klook promo code</a> at checkout to save.</p>
+  <p>Ten popular Bangkok experiences you can book on Klook. Tap through to see today's price and reviews, and use a <a href="https://catavel.com/klook-promo-codes/">Klook promo code</a> at checkout to save.</p>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">1</span><span class="activity-title">Grand Palace & Temple Tour (Wat Pho + Wat Arun)</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.7 (3,000+ reviews)</span>
-      <span>⏱ 5-6 hours</span>
-      <span>🚐 Hotel pickup available</span>
+      <span>⏱ Half day or full day</span>
+      <span>🚐 Hotel pickup optional</span>
     </div>
-    <p class="activity-desc">Visit Bangkok's three most iconic temples in one guided tour: the Grand Palace with the Emerald Buddha, Wat Pho with the giant Reclining Buddha, and Wat Arun (Temple of Dawn) across the river. An English-speaking guide handles logistics and explains the history - far better than navigating solo in the heat. Includes boat transfer across the Chao Phraya River.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F2035-bangkok-temple-tour-grand-palace%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 22</span>
+    <p class="activity-desc">Visit Bangkok's three most iconic temples in one guided tour: the Grand Palace with the Emerald Buddha, Wat Pho with the giant Reclining Buddha, and Wat Arun (Temple of Dawn) across the river. An English-speaking guide handles logistics and explains the history - far better than navigating solo in the heat. Some options leave out one of the temples or the entrance tickets, so check what's included before you pay.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F3021-bangkok-must-visit-landmarks-day-tour%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">2</span><span class="activity-title">Mahanakhon SkyWalk - Glass Tray Experience</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.6 (5,000+ reviews)</span>
       <span>⏱ 1-2 hours</span>
       <span>🏙️ 314m observation deck</span>
     </div>
-    <p class="activity-desc">Stand on Thailand's highest glass floor at the King Power Mahanakhon skyscraper - 314 metres above Bangkok. The glass tray extends from the 78th-floor rooftop, giving you a vertigo-inducing view straight down to the city below. Includes indoor and outdoor observation decks plus a rooftop bar. Klook tickets are often cheaper than the box office and include skip-the-line entry.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F11895-king-power-mahanakhon-skywalk-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 20</span>
+    <p class="activity-desc">Stand on Thailand's highest glass floor at the King Power Mahanakhon skyscraper - 314 metres above Bangkok. The glass tray extends from the 78th-floor rooftop, giving you a vertigo-inducing view straight down to the city below. There is also an indoor deck on the 74th floor. Go in the late afternoon to catch the sunset and the city lights in one visit.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F16870-king-power-mahanakhon-skywalk-ticket-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">3</span><span class="activity-title">Damnoen Saduak Floating Market + Train Market</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.5 (4,000+ reviews)</span>
-      <span>⏱ 7-8 hours</span>
-      <span>🚐 Hotel pickup included</span>
+      <span>⏱ 8 hours</span>
+      <span>🚐 Meet at Siam Paragon</span>
     </div>
-    <p class="activity-desc">A full-day trip combining two of Bangkok's most famous markets. Start at Damnoen Saduak Floating Market for a long-tail boat ride through canals lined with food vendors, then visit the Maeklong Railway Market where stalls fold away as trains pass through. The tour departs early morning and includes a guide, transport, and boat ride. A Bangkok must-do.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F1404-floating-market-train-market-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 18</span>
+    <p class="activity-desc">A full-day trip combining two of Bangkok's most famous markets. Start at Damnoen Saduak Floating Market for a boat ride through canals lined with food vendors, then visit the Maeklong Railway Market where stalls fold away as trains pass through. Tours leave from Siam Paragon at 7, 9 or 10 AM with a guide and air-conditioned transport, or you can choose hotel pickup. A Bangkok must-do.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F3020-floating-markets-day-tour-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">4</span><span class="activity-title">Safari World Bangkok</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.6 (8,000+ reviews)</span>
       <span>⏱ Full day</span>
       <span>👨‍👩‍👧‍👦 Family favourite</span>
     </div>
-    <p class="activity-desc">Bangkok's biggest wildlife park, split into Safari Park (drive-through with giraffes, lions, and zebras) and Marine Park (dolphin shows, orangutan boxing, feeding zones). A full day out that's especially popular with families. Klook tickets include both parks and are consistently cheaper than walk-in pricing. Book the combo with lunch for the best value.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F1380-safari-world-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 22</span>
+    <p class="activity-desc">Bangkok's biggest wildlife park, split into Safari Park (drive-through with giraffes, zebras, tigers, and lions) and Marine Park (stunt shows and animal exhibits through the day). A full day out that's especially popular with families. Last entry is at 4 PM, but go in the morning if you want to see both halves.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F365-safari-world-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
-    <div class="activity-header"><span class="activity-num">5</span><span class="activity-title">Chao Phraya Dinner Cruise</span></div>
+    <div class="activity-header"><span class="activity-num">5</span><span class="activity-title">Chao Phraya Princess Dinner Cruise</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.5 (2,500+ reviews)</span>
-      <span>⏱ 2-3 hours</span>
+      <span>⏱ 2 hours</span>
       <span>🌃 Evening cruise</span>
     </div>
-    <p class="activity-desc">Cruise down Bangkok's main river at night with illuminated temples, the Grand Palace, and Rama VIII Bridge as your backdrop. Most cruises include a buffet dinner, live music, and traditional Thai dance performances. Several operators available on Klook - the Meridian Cruise and Wonderful Pearl are top-rated. A popular choice for couples and special occasions.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F2036-chao-phraya-dinner-cruise-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 18</span>
+    <p class="activity-desc">Cruise down Bangkok's main river at night with Wat Arun, the Grand Palace, and other riverside landmarks lit up as your backdrop. Dinner is a buffet of Thai and international dishes, and a live band plays while you eat. A popular choice for couples and special occasions.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F375-chao-phraya-princess-cruise-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">6</span><span class="activity-title">Ayutthaya Ancient Temples Day Trip</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.7 (2,000+ reviews)</span>
-      <span>⏱ 8-10 hours</span>
-      <span>🚐 Hotel pickup + guide</span>
+      <span>⏱ Full day</span>
+      <span>🧭 Guided day tour</span>
     </div>
-    <p class="activity-desc">Day trip to Thailand's ancient capital, a UNESCO World Heritage Site about 80km north of Bangkok. Visit the iconic tree-root Buddha head at Wat Mahathat, the massive reclining Buddha at Wat Lokayasutharam, and the ruins of Wat Chaiwatthanaram. Private and group tours available, both including hotel pickup, an English-speaking guide, and lunch.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F1458-ayutthaya-day-trip-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 15</span>
+    <p class="activity-desc">Day trip to Thailand's ancient capital, a UNESCO World Heritage Site about 80km north of Bangkok. Visit the iconic tree-root Buddha head at Wat Mahathat, the massive reclining Buddha at Wat Lokayasutharam, the ruins of Wat Chaiwatthanaram, and Bang Pa-In Palace. Temple tickets aren't included (about 40 to 100 baht each, paid on site), and the 11 AM departure skips some of the stops.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F33742-ayuthaya-must-visit-temples-tour-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">7</span><span class="activity-title">Thai Cooking Class with Market Tour</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.8 (1,800+ reviews)</span>
       <span>⏱ 4-5 hours</span>
       <span>🍜 Hands-on cooking</span>
     </div>
-    <p class="activity-desc">Start with a guided walk through a local fresh market, then cook 3-4 classic Thai dishes - pad thai, green curry, tom yum, and mango sticky rice are common picks. Classes are hands-on in small groups, and you eat everything you make. Morning and afternoon sessions available. One of the highest-rated experiences across all Bangkok activities on Klook.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F5922-thai-cooking-class-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 25</span>
+    <p class="activity-desc">Start with a guided walk through a local fresh market to pick your ingredients, then cook a full 5-course Thai meal from scratch at the Silom Thai Cooking School. Classes are hands-on, led by local chefs in a traditional open kitchen, and you eat everything you make.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F3965-silom-thai-cooking-school-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">8</span><span class="activity-title">Ancient City (Muang Boran) + Erawan Museum</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.6 (3,500+ reviews)</span>
-      <span>⏱ 4-6 hours</span>
-      <span>🚲 Bike or golf cart</span>
+      <span>⏱ Full day</span>
+      <span>🚐 Private tour + hotel pickup</span>
     </div>
-    <p class="activity-desc">The world's largest outdoor museum, shaped like the map of Thailand. It features over 100 scaled-down replicas of Thailand's most famous temples, palaces, and monuments spread across 240 acres. Rent a bicycle or golf cart to explore at your own pace. Combine with the nearby Erawan Museum (three-headed elephant building) for a full half-day. Very photogenic and far less crowded than the real temples in central Bangkok.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F7801-ancient-city-erawan-museum-bangkok%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 11</span>
+    <p class="activity-desc">The world's largest outdoor museum, shaped like the map of Thailand. It features over 100 scaled-down replicas of Thailand's most famous temples, palaces, and monuments. This private day trip gives you about 4 hours there, plus the Erawan Museum with its three-headed elephant building, a buffet lunch, and hotel pickup. Very photogenic and far less crowded than the real temples in central Bangkok.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F226568-ancient-city-erawan-museum-full-day-private-tour%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
     <div class="activity-header"><span class="activity-num">9</span><span class="activity-title">Bangkok Street Food Tour by Tuk-Tuk</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.8 (1,200+ reviews)</span>
-      <span>⏱ 4 hours</span>
+      <span>⏱ About 4 hours</span>
       <span>🛺 Evening tour</span>
     </div>
-    <p class="activity-desc">Explore Bangkok's street food scene by tuk-tuk with a local guide. The evening tour visits Chinatown (Yaowarat Road), hidden alley eateries, and local night markets. You'll sample 10+ dishes including grilled seafood, pad thai, boat noodles, and Thai desserts. The tuk-tuk adds an authentic Bangkok experience - weaving through traffic is half the fun.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F6133-bangkok-street-food-tuk-tuk-tour%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 30</span>
+    <p class="activity-desc">Explore Bangkok's street food scene by tuk-tuk with a local guide. The evening route covers Song Wat Road and Chinatown, with stops for tom yum wonton, pork satay, and a noodle dinner at an eatery that's been going for over 40 years. It ends by the river, opposite Wat Arun lit up at night. The tuk-tuk adds an authentic Bangkok experience - weaving through traffic is half the fun.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F99111-bangkok-thailand-tuk-tuk-street-eats-food-tour%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="activity-card">
-    <div class="activity-header"><span class="activity-num">10</span><span class="activity-title">Thai Massage & Spa Package</span></div>
+    <div class="activity-header"><span class="activity-num">10</span><span class="activity-title">Thai Massage at Let's Relax Spa</span></div>
     <div class="activity-meta">
-      <span>⭐ 4.6 (3,000+ reviews)</span>
-      <span>⏱ 1-3 hours</span>
-      <span>💆 Multiple locations</span>
+      <span>⏱ 1-2 hours</span>
+      <span>💆 CentralWorld branch</span>
     </div>
-    <p class="activity-desc">Treat yourself to a traditional Thai massage, oil massage, or full spa package at top-rated spas in Sukhumvit, Silom, and Siam. Bangkok is one of the cheapest places in the world for quality spa treatments. Booking through Klook often gives better rates than walk-in and lets you choose from dozens of verified options across the city.</p>
-    <a href="https://tp.media/r?marker=709139&trs=505880&p=4110&u=https%3A%2F%2Fwww.klook.com%2Fen-SG%2Factivity%2F7190-bangkok-spa-massage%2F" class="activity-cta" target="_blank" rel="noopener">Check Price on Klook →</a>
-    <span class="activity-price">From USD 10</span>
+    <p class="activity-desc">Treat yourself to a traditional Thai massage, an aroma oil massage, or a body scrub at Let's Relax Spa in CentralWorld, in the middle of Bangkok's shopping district. Snacks and a herbal drink come with each treatment. You need to reserve your time slot with the branch at least 1 day ahead.</p>
+    <a href="https://affiliate.klook.com/redirect?aid=115333&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F65634-lets-relax-spa-treatment-central-world-bangkok%2F" class="activity-cta" target="_blank" rel="nofollow sponsored">Check Price on Klook →</a>
   </div>
 
   <div class="promo-box">
     <h3>💰 Save on Bangkok Activities</h3>
-    <p>Before you book, check our <a href="https://catavel.com/klook-promo-codes/">Klook promo codes page</a> for the latest discount codes. First-time Klook users often get an extra SGD 5-15 off. For flights and hotels, check <a href="https://catavel.com/trip-com-promo-codes/">Trip.com</a> for bundled packages that save 15-25%, and <a href="https://catavel.com/agoda-promo-codes/">Agoda</a> for Bangkok hotel deals.</p>
+    <p>Before you book, check our <a href="https://catavel.com/klook-promo-codes/">Klook promo codes page</a> for the latest discount codes. New Klook users can often use a first-booking code. For flights and hotels, check <a href="https://catavel.com/trip-com-promo-codes/">Trip.com</a> for flight + hotel bundles, and <a href="https://catavel.com/agoda-promo-codes/">Agoda</a> for Bangkok hotel deals.</p>
   </div>
 
   <h2>Where to Stay in Bangkok</h2>
   <p>Bangkok accommodation is exceptional value - quality hotels start from USD 25/night. Sukhumvit (near BTS Nana to Phrom Phong) is best for nightlife and shopping, Silom for business travelers, Khao San Road for backpackers, and Riverside for luxury hotels with Chao Phraya views. For the best hotel deals, check <a href="https://catavel.com/agoda-promo-codes/">Agoda</a> or <a href="https://catavel.com/trip-com-promo-codes/">Trip.com</a> for flight + hotel bundles.</p>
 
   <h2>Getting to Bangkok from Singapore & Malaysia</h2>
-  <p>Bangkok's Suvarnabhumi Airport (BKK) is one of the best-connected hubs in Asia. Direct flights from Singapore take around 2.5 hours, and from KL about 2.25 hours. Budget carriers like Scoot, AirAsia, and VietJet frequently offer return fares under SGD 150. Check our <a href="https://catavel.com/">flight deals page</a> for the latest discounted fares - our pipeline scans prices every 6 hours.</p>
+  <p>Bangkok's Suvarnabhumi Airport (BKK) is one of the best-connected hubs in Asia. Direct flights from Singapore take around 2.5 hours, and from KL about 2.25 hours. Budget carriers like Scoot, AirAsia, and VietJet frequently offer return fares under SGD 150. Check our <a href="https://catavel.com/">flight deals page</a> for the latest discounted fares, refreshed every 6 hours.</p>
 
   <div class="tips-box">
     <h3>💡 Bangkok Travel Tips for SEA Travelers</h3>
     <ul>
-      <li><strong>eSIM:</strong> Get a travel eSIM before you fly - Thailand has fast 4G/5G coverage everywhere. See our <a href="https://catavel.com/blog/esim-guide/">eSIM comparison guide</a>.</li>
+      <li><strong>eSIM:</strong> Get a travel eSIM before you fly - Thailand has fast 4G/5G coverage everywhere. See our <a href="https://catavel.com/blog/best-esim-for-travel/">eSIM comparison guide</a>.</li>
       <li><strong>BTS/MRT:</strong> Bangkok's skytrain and metro cover all major tourist areas. Buy a Rabbit card for tap-and-go convenience - much faster than taxis in rush hour.</li>
       <li><strong>Cash:</strong> Street food vendors and small shops are cash-only. ATMs are everywhere but charge 220 THB per withdrawal. Bring a Wise card for the best rate.</li>
       <li><strong>Grab:</strong> Works perfectly in Bangkok. Use GrabCar (not regular taxis) to avoid meter scams, especially from tourist areas.</li>
@@ -301,17 +280,17 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); colo
 
   <div class="faq-item">
     <div class="faq-q">How much should I budget for a Bangkok trip?</div>
-    <div class="faq-a">Bangkok is very affordable. Budget SGD 100-200 for return flights, USD 25-60/night for a good hotel, and most activities cost under USD 30. Street food meals cost USD 1-3. A comfortable 3-night trip for two people typically costs SGD 800-1,500 total including everything.</div>
+    <div class="faq-a">Bangkok is very affordable. Budget SGD 100-200 for return flights, USD 25-60/night for a good hotel, and many activities cost under USD 30. Street food meals cost USD 1-3. A comfortable 3-night trip for two people typically costs SGD 800-1,500 total including everything.</div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q">Is it cheaper to book Bangkok activities on Klook?</div>
-    <div class="faq-a">For attractions like Mahanakhon SkyWalk, Safari World, and popular tours - yes, Klook prices are usually 10-20% cheaper than walk-in rates. You also get instant confirmation, free cancellation on most activities, and verified reviews. Using a Klook promo code gives additional savings on top.</div>
+    <div class="faq-a">Often, but not always, so compare with the attraction's own site before you pay. You also get instant confirmation, reviews in English, and free cancellation on many tours up to 24 hours before. Using a Klook promo code gives additional savings on top.</div>
   </div>
 
   <div class="faq-item">
     <div class="faq-q">Do I need a visa for Bangkok?</div>
-    <div class="faq-a">Singapore passport holders get visa-free entry to Thailand for up to 60 days. Malaysian passport holders also get visa-free entry for up to 30 days. No advance visa required for short trips - just show your passport at immigration.</div>
+    <div class="faq-a">No, not for short trips. Singapore and Malaysian passport holders get visa-free entry to Thailand for up to 30 days (it was 60 days until September 2026). You do need to fill in the free Thailand Digital Arrival Card (TDAC) online within 3 days before you arrive.</div>
   </div>
 
   <div class="faq-item">
@@ -319,7 +298,7 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); colo
     <div class="faq-a">The cool and dry season from November to February offers the most pleasant weather with temperatures around 25-32°C. March to May is hot season (35°C+). June to October is rainy season - still fine for visiting, but expect afternoon thunderstorms. Songkran (Thai New Year, mid-April) is exciting but hotels book up fast.</div>
   </div>
 
-  <p class="last-updated">Last updated: March 2026</p>
+  <p class="last-updated">Last updated: December 2026</p>
 </main>
 
 <footer class="footer">

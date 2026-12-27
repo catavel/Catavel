@@ -3088,7 +3088,7 @@ var WTB = (function () {
       var left = diffDays(today, res.end);
       if (left > 0) return { code: 'now', text: 'Lottery open, closes in ' + plural(left, 'day') };
       if (left === 0) return { code: 'now', text: 'Lottery closes today' };
-      return { code: 'late', text: 'Lottery closed, watch for resale' };
+      return { code: 'late', text: 'Lottery closed, check for leftover tickets' };
     }
     if (dd > 0) return { code: 'soon', text: (verb || 'Book') + ' within ' + plural(dd, 'day') };
     if (dd === 0) return { code: 'now', text: (verb || 'Book') + ' today' };
