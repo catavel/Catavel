@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T17:45:42.570Z",
+  "lastUpdated": "2026-12-27T19:22:38.930Z",
   "count": 27,
   "posts": [
     {
@@ -13,7 +13,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": true,
-      "url": "/blog/klook-promo-code/"
+      "url": "/blog/klook-promo-code/",
+      "image": "https://images.unsplash.com/photo-1676648433601-a8f699da0b55?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "klook-vs-trip-com-which-is-better",
@@ -26,7 +27,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": true,
-      "url": "/blog/klook-vs-trip-com-which-is-better/"
+      "url": "/blog/klook-vs-trip-com-which-is-better/",
+      "image": "https://images.unsplash.com/photo-1598984153806-9fb1b18a7f88?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "best-esim-for-travel",
@@ -39,7 +41,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": true,
-      "url": "/blog/best-esim-for-travel/"
+      "url": "/blog/best-esim-for-travel/",
+      "image": "https://images.unsplash.com/photo-1613683235585-b3904d476a70?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "korea-visa-itinerary-sample",
@@ -52,7 +55,8 @@
       "updated": "2026-12-28",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/korea-visa-itinerary-sample/"
+      "url": "/blog/korea-visa-itinerary-sample/",
+      "image": "https://images.unsplash.com/photo-1541694764078-df09dec4f9c8?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "japan-visa-schedule-of-stay-sample",
@@ -65,7 +69,8 @@
       "updated": "2026-12-28",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/japan-visa-schedule-of-stay-sample/"
+      "url": "/blog/japan-visa-schedule-of-stay-sample/",
+      "image": "https://images.unsplash.com/photo-1637679105331-a0cea188b83e?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "ktx-sky-capsule-ticket-sale-dates",
@@ -78,7 +83,8 @@
       "updated": "2026-12-28",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/ktx-sky-capsule-ticket-sale-dates/"
+      "url": "/blog/ktx-sky-capsule-ticket-sale-dates/",
+      "image": "https://images.unsplash.com/photo-1767802213504-c4bebc98732b?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "universal-studios-japan-tickets",
@@ -91,7 +97,8 @@
       "updated": "2026-12-28",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/universal-studios-japan-tickets/"
+      "url": "/blog/universal-studios-japan-tickets/",
+      "image": "https://images.unsplash.com/photo-1718965908210-a795ff8c9358?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "seoul-closing-days",
@@ -104,7 +111,8 @@
       "updated": "2026-12-28",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/seoul-closing-days/"
+      "url": "/blog/seoul-closing-days/",
+      "image": "https://images.unsplash.com/photo-1682648353194-85d274114ef0?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "phu-quoc-tickets",
@@ -117,7 +125,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/phu-quoc-tickets/"
+      "url": "/blog/phu-quoc-tickets/",
+      "image": "https://images.unsplash.com/photo-1758657281824-239a1bfb3c92?w=240&h=180&fit=crop&q=60&fm=webp&crop=bottom"
     },
     {
       "slug": "gardens-by-the-bay-closing-dates",
@@ -130,7 +139,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/gardens-by-the-bay-closing-dates/"
+      "url": "/blog/gardens-by-the-bay-closing-dates/",
+      "image": "https://images.unsplash.com/photo-1671645978255-3a111105fd6e?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "kuala-lumpur-attraction-tickets",
@@ -143,7 +153,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/kuala-lumpur-attraction-tickets/"
+      "url": "/blog/kuala-lumpur-attraction-tickets/",
+      "image": "https://images.unsplash.com/photo-1720515030709-8400a676d205?w=240&h=180&fit=crop&q=60&fm=webp&crop=top"
     },
     {
       "slug": "tokyo-closing-days",
@@ -156,7 +167,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/tokyo-closing-days/"
+      "url": "/blog/tokyo-closing-days/",
+      "image": "https://images.unsplash.com/photo-1673330245973-6f267657731f?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "hong-kong-closing-days",
@@ -169,7 +181,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/hong-kong-closing-days/"
+      "url": "/blog/hong-kong-closing-days/",
+      "image": "https://images.unsplash.com/photo-1716741168529-e5c77d073953?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "taiwan-closing-days",
@@ -182,7 +195,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/taiwan-closing-days/"
+      "url": "/blog/taiwan-closing-days/",
+      "image": "https://images.unsplash.com/photo-1687423394885-01504949c37c?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "bangkok-attraction-tickets",
@@ -195,7 +209,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/bangkok-attraction-tickets/"
+      "url": "/blog/bangkok-attraction-tickets/",
+      "image": "https://images.unsplash.com/photo-1613672803979-a6edfc5a179b?w=240&h=180&fit=crop&q=60&fm=webp&crop=top"
     },
     {
       "slug": "hong-kong-disneyland-ticket-price",
@@ -208,7 +223,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/hong-kong-disneyland-ticket-price/"
+      "url": "/blog/hong-kong-disneyland-ticket-price/",
+      "image": "https://images.unsplash.com/photo-1701410478990-c44c24d9f6a1?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "klook-vs-pelago",
@@ -221,7 +237,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-vs-pelago/"
+      "url": "/blog/klook-vs-pelago/",
+      "image": "https://images.unsplash.com/photo-1768117169455-0abc8425d4f7?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "klook-vs-smartex-shinkansen",
@@ -234,7 +251,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-vs-smartex-shinkansen/"
+      "url": "/blog/klook-vs-smartex-shinkansen/",
+      "image": "https://images.unsplash.com/photo-1777026050794-a5e4ef7cd254?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "klook-vs-agoda",
@@ -247,7 +265,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-vs-agoda/"
+      "url": "/blog/klook-vs-agoda/",
+      "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=240&h=180&fit=crop&q=60&fm=webp&crop=top"
     },
     {
       "slug": "klook-promo-code-singapore",
@@ -260,7 +279,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-promo-code-singapore/"
+      "url": "/blog/klook-promo-code-singapore/",
+      "image": "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "klook-promo-code-malaysia",
@@ -273,7 +293,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-promo-code-malaysia/"
+      "url": "/blog/klook-promo-code-malaysia/",
+      "image": "https://images.unsplash.com/photo-1712601979098-15dccb4d0996?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "klook-promo-code-hong-kong",
@@ -286,7 +307,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-promo-code-hong-kong/"
+      "url": "/blog/klook-promo-code-hong-kong/",
+      "image": "https://images.unsplash.com/photo-1698884985242-c006c6a4b391?w=240&h=180&fit=crop&q=60&fm=webp&crop=focalpoint&fp-y=0.56"
     },
     {
       "slug": "klook-universal-studios-promo",
@@ -299,7 +321,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/klook-universal-studios-promo/"
+      "url": "/blog/klook-universal-studios-promo/",
+      "image": "https://images.unsplash.com/photo-1578400742228-b18c424361e7?w=240&h=180&fit=crop&q=60&fm=webp&crop=focalpoint&fp-y=0.56"
     },
     {
       "slug": "hong-kong-travel-tips",
@@ -312,7 +335,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/hong-kong-travel-tips/"
+      "url": "/blog/hong-kong-travel-tips/",
+      "image": "https://images.unsplash.com/photo-1729355275094-3d0ec2cd7b6c?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "japan-itinerary-7-days",
@@ -325,7 +349,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/japan-itinerary-7-days/"
+      "url": "/blog/japan-itinerary-7-days/",
+      "image": "https://images.unsplash.com/photo-1672739618798-174b3e18c926?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "south-korea-itinerary-7-days",
@@ -338,7 +363,8 @@
       "updated": "2026-12-28",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/south-korea-itinerary-7-days/"
+      "url": "/blog/south-korea-itinerary-7-days/",
+      "image": "https://images.unsplash.com/photo-1703825864792-5880081beaaf?w=240&h=180&fit=crop&q=60&fm=webp"
     },
     {
       "slug": "agoda-promo-code",
@@ -351,7 +377,8 @@
       "updated": "2026-12-27",
       "source": "programmatic",
       "featured": false,
-      "url": "/blog/agoda-promo-code/"
+      "url": "/blog/agoda-promo-code/",
+      "image": "https://images.unsplash.com/photo-1664542777435-be75eb20ecd5?w=240&h=180&fit=crop&q=60&fm=webp"
     }
   ]
 }
