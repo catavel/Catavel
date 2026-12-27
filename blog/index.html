@@ -12,17 +12,18 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="agd-partner-manual-verification" />
-<title>Catavel Blog - Travel Tips, Promo Codes &amp; Guides for SEAblings</title>
-<meta name="description" content="Travel tips, promo code updates, eSIM guides and destination insights for Singapore, Malaysia, Hong Kong and Philippines travelers.">
+<title>Travel Guides: Ticket Prices, Closing Days and Promo Codes</title>
+<meta name="description" content="Ticket prices, closing days, booking dates and promo codes, country by country: Japan, South Korea, Hong Kong, Singapore and more.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="canonical" href="https://catavel.com/blog/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catavel.com/blog/">
-<meta property="og:title" content="Catavel Blog - Travel Tips &amp; Guides for SEAblings">
-<meta property="og:description" content="Travel tips, promo codes, eSIM guides and more for SEA travelers.">
+<meta property="og:title" content="Travel Guides: Ticket Prices, Closing Days and Promo Codes">
+<meta property="og:description" content="Ticket prices, closing days, booking dates and promo codes, country by country: Japan, South Korea, Hong Kong, Singapore and more.">
 <meta property="og:site_name" content="Catavel">
 <meta property="og:image" content="https://catavel.com/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -40,7 +41,7 @@ html{box-sizing:border-box}
 *,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
 body{font-family:var(--f);font-size:14px;line-height:1.5;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.w{max-width:860px;margin:0 auto;padding:0 16px}
+.w{max-width:1040px;margin:0 auto;padding:0 16px}
 
 /* HEADER */
 .hd{position:sticky;top:0;z-index:200;background:var(--white);border-bottom:1px solid var(--bdr)}
@@ -63,38 +64,56 @@ a{color:inherit;text-decoration:none}
 .hero-stat-n{font-family:var(--fh);font-size:17px;font-weight:700;color:var(--text);letter-spacing:-.3px}
 .hero-stat-l{font-size:11px;color:var(--muted);margin-top:1px}
 
-/* FILTERS */
-.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px;padding-top:20px}
-.fil-btn{padding:5px 14px;border-radius:20px;font-size:12px;font-weight:600;background:var(--white);border:1px solid var(--bdr);color:var(--text2);cursor:pointer;transition:all .15s}
-.fil-btn:hover{border-color:var(--teal-bd);color:var(--teal)}
-.fil-btn.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.hero h1{font-size:clamp(26px,4vw,36px);font-weight:800;letter-spacing:-.8px;line-height:1.15;margin-bottom:8px}
+.hero p{font-size:14.5px;max-width:640px}
 
-/* POST CARDS */
-.posts{display:flex;flex-direction:column;gap:10px;padding-bottom:48px}
-.post{background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--r);overflow:hidden;transition:border-color .15s,box-shadow .15s}
-.post:hover{border-color:var(--teal-bd);box-shadow:0 3px 14px rgba(0,137,123,.08)}
-.post-link{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;text-decoration:none;color:inherit}
-.post-img{flex:none;width:120px;height:90px;object-fit:cover;border-radius:var(--r);background:var(--bdr)}
-.post-b{flex:1;min-width:0}
-@media(max-width:560px){.post-link{gap:12px;padding:14px}.post-img{width:84px;height:84px}}
-.post-top{display:flex;align-items:center;gap:8px;margin-bottom:8px}
-.post-cat{font-size:10px;font-weight:700;padding:2px 8px;border-radius:3px;background:var(--teal-lt);color:var(--teal-d);white-space:nowrap}
-.post-featured{font-size:10px;font-weight:700;padding:2px 8px;border-radius:3px;background:var(--orange-lt);color:var(--orange-d);white-space:nowrap}
-.post-date{font-size:11px;color:var(--muted);margin-left:auto}
-.post-title{font-family:var(--fh);font-size:16px;font-weight:600;color:var(--text);line-height:1.35;margin-bottom:6px;letter-spacing:-.2px}
-.post:hover .post-title{color:var(--teal)}
-.post-excerpt{font-size:13px;color:var(--text2);line-height:1.6}
-.post-read{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--teal);margin-top:8px}
-.post-read-arrow{transition:transform .15s}
-.post:hover .post-read-arrow{transform:translateX(3px)}
+/* COUNTRY TILES */
+.hb-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding-top:20px}
+.hb-t{display:flex;align-items:center;gap:11px;min-width:0;padding:8px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);color:var(--text);transition:border-color .12s}
+.hb-t:hover{border-color:var(--teal)}
+.hb-t i{flex:none;width:52px;height:52px;border-radius:4px;overflow:hidden;background:var(--teal-lt)}
+.hb-t img{display:block;width:52px;height:52px;object-fit:cover}
+.hb-t b{display:block;font-size:14px;font-weight:700;line-height:1.3}
+.hb-t small{font-size:12px;color:var(--text2)}
+.hb-up{font-size:12.5px;color:var(--text2);margin-top:12px}
 
-/* EMPTY */
-.empty{padding:48px 16px;text-align:center}
-.empty p{font-size:14px;color:var(--muted)}
-
-/* SKELETON */
-.skel{background:linear-gradient(90deg,#f0f0ee 25%,#e8e8e5 50%,#f0f0ee 75%);background-size:200% 100%;animation:shimmer 1.4s infinite;border-radius:var(--r)}
-@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+/* SECTIONS: a place with one guide takes half the width */
+.hb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px;padding:32px 0 48px}
+.hb-s{grid-column:1/-1;scroll-margin-top:64px;min-width:0}
+.hb-1{grid-column:auto}
+.hb-s h2{font-size:20px;font-weight:700;letter-spacing:-.3px;line-height:1.3}
+.hb-s > p{font-size:13.5px;color:var(--text2);margin-top:2px}
+.hb-g{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.hb-1 .hb-g{grid-template-columns:1fr}
+.hb-g li:last-child:nth-child(odd){grid-column:1/-1}
+.hb-g li{display:flex;min-width:0}
+.hb-c{flex:1;min-width:0;display:flex;gap:14px;align-items:flex-start;padding:12px;background:var(--white);border:1px solid var(--bdr);border-radius:var(--r);color:var(--text);transition:border-color .12s}
+.hb-c:hover{border-color:var(--teal)}
+.hb-c img{flex:none;width:132px;height:99px;object-fit:cover;border-radius:4px;background:var(--teal-lt)}
+.hb-c div{min-width:0}
+.hb-c h3{font-size:15px;font-weight:700;line-height:1.35}
+.hb-c:hover h3{color:var(--teal-d)}
+.hb-c p{font-size:13px;color:var(--text2);line-height:1.5;margin-top:4px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hb-s > .hb-l{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}
+.hb-l a{display:inline-flex;align-items:center;min-height:32px;font-size:13px;font-weight:600;color:var(--teal-d);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--teal-bd)}
+.hb-l a:hover{text-decoration-color:currentColor}
+.hb-plan{align-self:start;background:var(--teal-lt);border:1px solid var(--teal-bd);border-radius:var(--r);padding:18px 20px}
+.hb-plan a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;margin-top:12px;background:#B9471A;color:#fff;font-size:14px;font-weight:700;border-radius:var(--r)}
+.hd-r a{font-size:13px;color:var(--text2);padding:10px 8px}
+.hd-r a:hover{color:var(--teal)}
+@media(max-width:860px){.hb-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){
+  .hb-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .hb-t{gap:9px;padding:6px}
+  .hb-t i,.hb-t img{width:44px;height:44px}
+  .hb,.hb-g{grid-template-columns:minmax(0,1fr)}
+  .hb{gap:30px}
+  .hb-c{gap:12px;padding:10px}
+  .hb-c img{width:88px;height:88px}
+  .hb-c h3{font-size:14.5px}
+  .hb-c p{-webkit-line-clamp:2}
+  .hb-l a{min-height:34px}
+}
 
 /* RELATED */
 .related{background:var(--white);border-top:1px solid var(--bdr);padding:22px 0 36px}
@@ -123,7 +142,9 @@ a{color:inherit;text-decoration:none}
   <div class="w hd-i">
     <a href="/" class="logo" aria-label="Catavel home">Catavel<em aria-hidden="true"></em></a>
     <div class="hd-r">
-      <a href="/" class="hd-back">&#8592; Home</a>
+      <a href="/planner/">Trip planner</a>
+      <a href="/when-to-book/">When to book</a>
+      <a href="/deals/">Deals</a>
     </div>
   </div>
 </header>
@@ -133,85 +154,159 @@ a{color:inherit;text-decoration:none}
     <nav class="bc" aria-label="Breadcrumb">
       <a href="/">Home</a><span class="bc-sep">&#8250;</span><span>Blog</span>
     </nav>
-    <h1><strong>Catavel Blog</strong></h1>
-    <p>Travel tips, promo code updates, eSIM guides and destination insights for Singapore, Malaysia, HK &amp; Philippines travelers.</p>
-    <div class="hero-stats">
-      <div><div class="hero-stat-n" id="postCount">-</div><div class="hero-stat-l">Articles</div></div>
-      <div><div class="hero-stat-n" id="catCount">-</div><div class="hero-stat-l">Categories</div></div>
-    </div>
+    <h1>Travel guides by country</h1>
+    <p>Ticket prices, closing days, booking dates and promo codes. Most guides list the official pages we checked, with the date.</p>
   </div>
 </section>
 
-<div class="w">
-  <!-- Category filters -->
-  <div class="filters" id="filters">
-    <button class="fil-btn active" data-cat="all" onclick="filterCat('all')">All</button>
-  </div>
-
-  <!-- Skeletons -->
-  <div id="skeletons" style="display:none">
-    <div class="skel" style="height:110px;margin-bottom:10px"></div>
-    <div class="skel" style="height:110px;margin-bottom:10px"></div>
-    <div class="skel" style="height:110px"></div>
-  </div>
-
-  <!-- Posts rendered by JS -->
-  <div style="margin-bottom:32px;">
-  <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-size:28px;font-weight:800;color:#111;margin-bottom:16px;letter-spacing:-0.5px;">Catavel Travel Blog</h2>
-  <div style="background:#fff;border:1px solid #E5E5E2;border-radius:16px;padding:24px 28px;margin-bottom:16px;">
-    <p style="font-size:15px;color:#444;line-height:1.85;margin-bottom:12px;">
-      Welcome to the Catavel travel blog - your go-to resource for travel deals, promo codes, destination guides, and money-saving tips across Southeast and East Asia. We publish fresh content every week covering the markets that matter most: Singapore, Malaysia, Hong Kong, and the Philippines.
-    </p>
-    <p style="font-size:15px;color:#444;line-height:1.85;margin-bottom:12px;">
-      Browse our <a href="/klook-promo-codes/" style="color:#00897B;font-weight:600;">Klook promo codes</a> and <a href="/trip-com-promo-codes/" style="color:#00897B;font-weight:600;">Trip.com vouchers</a> updated monthly, or dive into destination guides for <a href="/destinations/bali/" style="color:#00897B;font-weight:600;">Bali</a>, <a href="/destinations/bangkok/" style="color:#00897B;font-weight:600;">Bangkok</a>, and <a href="/destinations/hong-kong/" style="color:#00897B;font-weight:600;">Hong Kong</a>. We also cover practical travel essentials - from the best eSIM cards for international travel to budget planning guides for first-time visitors.
-    </p>
-    <p style="font-size:15px;color:#444;line-height:1.85;">
-      All affiliate links in our articles are independently researched. When you book through Catavel, you support free content that helps travellers across the region find better deals.
-    </p>
-  </div>
+<main class="w">
+<!--POSTS-->
+<nav class="hb-nav" aria-label="Guides by place">
+<a class="hb-t" href="#japan"><i><img src="https://images.unsplash.com/photo-1718965908210-a795ff8c9358?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Japan</b><small>4 guides</small></span></a>
+<a class="hb-t" href="#south-korea"><i><img src="https://images.unsplash.com/photo-1767802213504-c4bebc98732b?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>South Korea</b><small>4 guides</small></span></a>
+<a class="hb-t" href="#hong-kong"><i><img src="https://images.unsplash.com/photo-1701410478990-c44c24d9f6a1?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Hong Kong</b><small>3 guides</small></span></a>
+<a class="hb-t" href="#singapore"><i><img src="https://images.unsplash.com/photo-1671645978255-3a111105fd6e?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Singapore</b><small>1 guide</small></span></a>
+<a class="hb-t" href="#malaysia"><i><img src="https://images.unsplash.com/photo-1720515030709-8400a676d205?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Malaysia</b><small>1 guide</small></span></a>
+<a class="hb-t" href="#thailand"><i><img src="https://images.unsplash.com/photo-1613672803979-a6edfc5a179b?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Thailand</b><small>1 guide</small></span></a>
+<a class="hb-t" href="#taiwan"><i><img src="https://images.unsplash.com/photo-1687423394885-01504949c37c?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Taiwan</b><small>1 guide</small></span></a>
+<a class="hb-t" href="#vietnam"><i><img src="https://images.unsplash.com/photo-1758657281824-239a1bfb3c92?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=bottom" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Vietnam</b><small>1 guide</small></span></a>
+<a class="hb-t" href="#promo-codes"><i><img src="https://images.unsplash.com/photo-1676648433601-a8f699da0b55?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Promo codes</b><small>6 guides</small></span></a>
+<a class="hb-t" href="#compare"><i><img src="https://images.unsplash.com/photo-1598984153806-9fb1b18a7f88?w=104&amp;h=104&amp;fit=crop&amp;q=60&amp;fm=webp" width="52" height="52" alt="" fetchpriority="low" decoding="async" onerror="this.remove()"></i><span><b>Compare sites</b><small>5 guides</small></span></a>
+</nav>
+<p class="hb-up">27 guides in total. Last update: 28 Dec 2026.</p>
+<div class="hb">
+<section class="hb-s" id="japan" aria-labelledby="h-japan">
+<h2 id="h-japan">Japan travel guides</h2>
+<p>USJ ticket prices by date, what is closed in Tokyo on Mondays, a 7-day itinerary and a filled visa schedule of stay.</p>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/universal-studios-japan-tickets/"><img src="https://images.unsplash.com/photo-1718965908210-a795ff8c9358?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>USJ Ticket Prices 2027: Cheapest Dates and 2 for 1 Pass</h3><p>Every USJ ticket price from January to 27 February 2027 in yen, ringgit and pesos, plus the 2 for 1 pass.</p></div></a></li>
+<li><a class="hb-c" href="/blog/japan-visa-schedule-of-stay-sample/"><img src="https://images.unsplash.com/photo-1637679105331-a0cea188b83e?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Japan Visa Schedule of Stay: Filled Sample (Filipinos)</h3><p>A filled sample, column by column, with the rules from the embassy in Manila.</p></div></a></li>
+<li><a class="hb-c" href="/blog/tokyo-closing-days/"><img src="https://images.unsplash.com/photo-1673330245973-6f267657731f?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>What Is Closed in Tokyo on Mondays and Other Days, 2027</h3><p>Tokyo closing days by weekday, the 2027 dates that move, and teamLab and Shibuya Sky closing days.</p></div></a></li>
+<li><a class="hb-c" href="/blog/japan-itinerary-7-days/"><img src="https://images.unsplash.com/photo-1672739618798-174b3e18c926?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Japan Itinerary 7 Days: Tokyo, Osaka and Kyoto Day by Day</h3><p>Tokyo, Osaka and Kyoto in seven days, with train costs and a budget.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/when-to-book/japan/">Japan booking calendar</a>
+<a href="/planner/#c=jp">Japan trip planner</a>
+<a href="/japan-visa-itinerary/">Japan visa itinerary form</a>
+<a href="/destinations/tokyo/">Tokyo guide</a>
+<a href="/blog/klook-vs-smartex-shinkansen/">Klook vs smartEX for the Shinkansen</a></p>
+</section>
+<section class="hb-s" id="south-korea" aria-labelledby="h-south-korea">
+<h2 id="h-south-korea">South Korea travel guides</h2>
+<p>When KTX and Sky Capsule tickets go on sale, palace closing days in Seoul, a 7-day itinerary and a visa sample.</p>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/ktx-sky-capsule-ticket-sale-dates/"><img src="https://images.unsplash.com/photo-1767802213504-c4bebc98732b?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>When Do KTX and Busan Sky Capsule Tickets Go on Sale?</h3><p>The exact sale day for each travel week in 2027, and why KTX is late this time.</p></div></a></li>
+<li><a class="hb-c" href="/blog/korea-visa-itinerary-sample/"><img src="https://images.unsplash.com/photo-1541694764078-df09dec4f9c8?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Korea Visa Itinerary Sample for Filipinos (2027)</h3><p>The embassy list does not ask for an itinerary. Here is what the form does ask, with a sample.</p></div></a></li>
+<li><a class="hb-c" href="/blog/seoul-closing-days/"><img src="https://images.unsplash.com/photo-1682648353194-85d274114ef0?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Seoul Palace Closing Days 2027: What Is Closed When</h3><p>Which Seoul palaces and museums close on Monday or Tuesday, and every 2027 date when that changes.</p></div></a></li>
+<li><a class="hb-c" href="/blog/south-korea-itinerary-7-days/"><img src="https://images.unsplash.com/photo-1703825864792-5880081beaaf?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>South Korea Itinerary 7 Days: Seoul and Busan Day by Day</h3><p>Four days in Seoul and two in Busan, day by day, with a budget.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/when-to-book/#c=kr">When to book for South Korea</a>
+<a href="/planner/#c=kr">South Korea trip planner</a></p>
+</section>
+<section class="hb-s" id="hong-kong" aria-labelledby="h-hong-kong">
+<h2 id="h-hong-kong">Hong Kong travel guides</h2>
+<p>Disneyland ticket prices in pesos, Ngong Ping 360 closing dates and tips for a first visit.</p>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/hong-kong-disneyland-ticket-price/"><img src="https://images.unsplash.com/photo-1701410478990-c44c24d9f6a1?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Hong Kong Disneyland Ticket Price 2027 in Pesos, by Date</h3><p>Every Hong Kong Disneyland price from January to March 2027, in pesos, ringgit and SGD.</p></div></a></li>
+<li><a class="hb-c" href="/blog/hong-kong-closing-days/"><img src="https://images.unsplash.com/photo-1716741168529-e5c77d073953?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Hong Kong 2027: Closing Days, Cable Car Dates and Prices</h3><p>Cable car maintenance dates, museum closing days, what replaced the harbour light show, and ticket prices.</p></div></a></li>
+<li><a class="hb-c" href="/blog/hong-kong-travel-tips/"><img src="https://images.unsplash.com/photo-1729355275094-3d0ec2cd7b6c?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Hong Kong Travel Tips for First-Timers: Costs and Transport</h3><p>How to get around, where to stay, what to eat and what to book first.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/planner/#c=hk">Hong Kong trip planner</a>
+<a href="/when-to-book/#c=hk">When to book for Hong Kong</a>
+<a href="/destinations/hong-kong/">Hong Kong guide</a>
+<a href="/blog/klook-promo-code-hong-kong/">Klook codes for Hong Kong</a></p>
+</section>
+<section class="hb-s hb-1" id="singapore" aria-labelledby="h-singapore">
+<h2 id="h-singapore">Singapore travel guides</h2>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/gardens-by-the-bay-closing-dates/"><img src="https://images.unsplash.com/photo-1671645978255-3a111105fd6e?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Gardens by the Bay Closing Dates 2027 for Both Domes</h3><p>Every 2027 closing date for the Flower Dome, Cloud Forest and OCBC Skyway, with hours and prices.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/planner/#c=sg">Singapore trip planner</a>
+<a href="/blog/klook-vs-pelago/">Klook vs Pelago</a>
+<a href="/destinations/singapore/">Singapore guide</a>
+<a href="/blog/klook-promo-code-singapore/">Klook codes for Singapore</a></p>
+</section>
+<section class="hb-s hb-1" id="malaysia" aria-labelledby="h-malaysia">
+<h2 id="h-malaysia">Malaysia travel guides</h2>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/kuala-lumpur-attraction-tickets/"><img src="https://images.unsplash.com/photo-1720515030709-8400a676d205?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Kuala Lumpur Ticket Prices 2027 and Closing Days</h3><p>What Petronas, KL Tower, Aquaria, Genting and Sunway Lagoon cost, and the days they are closed.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/planner/#c=my">Malaysia trip planner</a>
+<a href="/when-to-book/#c=my">When to book for Malaysia</a>
+<a href="/blog/klook-promo-code-malaysia/">Klook codes for Malaysia</a></p>
+</section>
+<section class="hb-s hb-1" id="thailand" aria-labelledby="h-thailand">
+<h2 id="h-thailand">Thailand travel guides</h2>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/bangkok-attraction-tickets/"><img src="https://images.unsplash.com/photo-1613672803979-a6edfc5a179b?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Bangkok Ticket Prices 2027: Grand Palace, Wat Pho and More</h3><p>What the Grand Palace, Wat Pho, Wat Arun and 8 more places cost, and when they are open.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/planner/#c=th">Thailand trip planner</a>
+<a href="/when-to-book/#c=th">When to book for Thailand</a>
+<a href="/destinations/bangkok/">Bangkok guide</a></p>
+</section>
+<section class="hb-s hb-1" id="taiwan" aria-labelledby="h-taiwan">
+<h2 id="h-taiwan">Taiwan travel guides</h2>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/taiwan-closing-days/"><img src="https://images.unsplash.com/photo-1687423394885-01504949c37c?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>What Is Closed in Taiwan on Mondays: Taipei to Kaohsiung</h3><p>Closing days by city in Taiwan, with the 2027 Mondays when the National Palace Museum opens.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/planner/#c=tw">Taiwan trip planner</a>
+<a href="/when-to-book/#c=tw">When to book for Taiwan</a></p>
+</section>
+<section class="hb-s hb-1" id="vietnam" aria-labelledby="h-vietnam">
+<h2 id="h-vietnam">Vietnam travel guides</h2>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/phu-quoc-tickets/"><img src="https://images.unsplash.com/photo-1758657281824-239a1bfb3c92?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=bottom" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Phu Quoc Tickets: VinWonders, Safari and Hon Thom Prices</h3><p>What VinWonders, Vinpearl Safari and the Hon Thom cable car cost, when they open, and how to fit them in 2 days.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/blog/best-esim-for-travel/">Best eSIM for your trip</a>
+<a href="/hotel-deals/">Hotel deals today</a></p>
+</section>
+<section class="hb-s hb-1 hb-plan"><h2>Free trip planner</h2><p>Pick a country and your dates. The planner skips days when places are closed and shows what to book first.</p><a href="/planner/">Plan my trip</a></section>
+<section class="hb-s" id="promo-codes" aria-labelledby="h-promo-codes">
+<h2 id="h-promo-codes">Klook and Agoda promo codes</h2>
+<p>Live promo codes for Singapore, Malaysia, Hong Kong and more, checked every day.</p>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/klook-promo-code/"><img src="https://images.unsplash.com/photo-1676648433601-a8f699da0b55?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook Promo Code 2026</h3><p>The live list of Klook codes by country, checked every day.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-promo-code-singapore/"><img src="https://images.unsplash.com/photo-1600664356348-10686526af4f?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook Promo Code Singapore 2026</h3><p>Live Klook codes for accounts in Singapore, checked every day.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-promo-code-malaysia/"><img src="https://images.unsplash.com/photo-1712601979098-15dccb4d0996?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook Promo Code Malaysia 2026</h3><p>Live Klook codes for accounts in Malaysia, checked every day.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-promo-code-hong-kong/"><img src="https://images.unsplash.com/photo-1698884985242-c006c6a4b391?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=focalpoint&amp;fp-y=0.56" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook Promo Code Hong Kong 2026</h3><p>Live Klook codes for accounts in Hong Kong, checked every day.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-universal-studios-promo/"><img src="https://images.unsplash.com/photo-1578400742228-b18c424361e7?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=focalpoint&amp;fp-y=0.56" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook Universal Studios Promo Code 2026</h3><p>Klook codes that work today for Universal Studios and other theme parks.</p></div></a></li>
+<li><a class="hb-c" href="/blog/agoda-promo-code/"><img src="https://images.unsplash.com/photo-1664542777435-be75eb20ecd5?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Agoda Promo Code 2026 - Hotel Discount Codes</h3><p>Live Agoda hotel codes, checked every day, and how to combine them with other discounts.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/klook-promo-codes/">All Klook codes</a>
+<a href="/trip-com-promo-codes/">All Trip.com codes</a>
+<a href="/agoda-promo-codes/">All Agoda codes</a>
+<a href="/hotel-deals/">Hotel deals today</a></p>
+</section>
+<section class="hb-s" id="compare" aria-labelledby="h-compare">
+<h2 id="h-compare">Which booking site is cheaper?</h2>
+<p>The same tickets, Shinkansen seats and hotels on Klook, Trip.com, KKday, Pelago, smartEX and Agoda. Plus the best eSIM for travel.</p>
+<ul class="hb-g">
+<li><a class="hb-c" href="/blog/klook-vs-trip-com-which-is-better/"><img src="https://images.unsplash.com/photo-1598984153806-9fb1b18a7f88?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook vs Trip.com vs KKday: Same Tickets, Real Prices</h3><p>Six tickets, three sites, one day: real prices in SGD and the refund rules for each.</p></div></a></li>
+<li><a class="hb-c" href="/blog/best-esim-for-travel/"><img src="https://images.unsplash.com/photo-1613683235585-b3904d476a70?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Best eSIM for Travel: Airalo vs Yesim vs Saily Compared</h3><p>Airalo, Yesim and Saily side by side: prices, coverage and how to set one up.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-vs-pelago/"><img src="https://images.unsplash.com/photo-1768117169455-0abc8425d4f7?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook vs Pelago: 7 Tickets, Real Prices and Miles</h3><p>Seven tickets, two sites, one day. What the KrisFlyer miles are really worth.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-vs-smartex-shinkansen/"><img src="https://images.unsplash.com/photo-1777026050794-a5e4ef7cd254?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook vs smartEX: Is Klook Cheaper for the Shinkansen?</h3><p>Same train, same day, two prices. Plus change rules, refunds and cards.</p></div></a></li>
+<li><a class="hb-c" href="/blog/klook-vs-agoda/"><img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=264&amp;h=198&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="132" height="99" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div><h3>Klook vs Agoda: 8 Hotels, Same Nights, Real Prices</h3><p>Eight hotels, same nights, two sites. Klook won four and Agoda won four.</p></div></a></li>
+</ul>
+<p class="hb-l"><a href="/when-to-book/">When to book</a>
+<a href="/travel-essentials/">Travel essentials</a></p>
+</section>
 </div>
-  <div class="posts" id="posts"><!--POSTS-->
-<article class="post"><a class="post-link" href="/blog/klook-promo-code/"><img class="post-img" src="https://images.unsplash.com/photo-1676648433601-a8f699da0b55?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook Promo Code 2026</h2><p class="post-excerpt">Master list of working Klook promo codes for 2026, organized by market: Singapore, Malaysia, Hong Kong, and multi-market codes.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-vs-trip-com-which-is-better/"><img class="post-img" src="https://images.unsplash.com/photo-1598984153806-9fb1b18a7f88?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook vs Trip.com vs KKday: Same Tickets, Real Prices</h2><p class="post-excerpt">Six tickets, three sites, one day: real prices in SGD and the refund rules for each.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/best-esim-for-travel/"><img class="post-img" src="https://images.unsplash.com/photo-1613683235585-b3904d476a70?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Best eSIM for Travel in 2026 - Airalo vs Yesim vs Saily</h2><p class="post-excerpt">Stay connected anywhere without roaming fees. We compare pricing, coverage, and features of the top 3 eSIM providers for international travelers in 2026.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/korea-visa-itinerary-sample/"><img class="post-img" src="https://images.unsplash.com/photo-1541694764078-df09dec4f9c8?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Korea Visa Itinerary Sample for Filipinos (2027)</h2><p class="post-excerpt">The embassy list does not ask for an itinerary. Here is what the form does ask, with a sample.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/japan-visa-schedule-of-stay-sample/"><img class="post-img" src="https://images.unsplash.com/photo-1637679105331-a0cea188b83e?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Japan Visa Schedule of Stay: Filled Sample (Filipinos)</h2><p class="post-excerpt">A filled sample, column by column, with the rules from the embassy in Manila.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/ktx-sky-capsule-ticket-sale-dates/"><img class="post-img" src="https://images.unsplash.com/photo-1767802213504-c4bebc98732b?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">When Do KTX and Busan Sky Capsule Tickets Go on Sale?</h2><p class="post-excerpt">The exact sale day for each travel week in 2027, and why KTX is late this time.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/universal-studios-japan-tickets/"><img class="post-img" src="https://images.unsplash.com/photo-1718965908210-a795ff8c9358?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">USJ Ticket Prices 2027: Cheapest Dates and 2 for 1 Pass</h2><p class="post-excerpt">Every USJ ticket price from January to 27 February 2027 in yen, ringgit and pesos, plus the 2 for 1 pass.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/seoul-closing-days/"><img class="post-img" src="https://images.unsplash.com/photo-1682648353194-85d274114ef0?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Seoul Palace Closing Days 2027: What Is Closed When</h2><p class="post-excerpt">Which Seoul palaces and museums close on Monday or Tuesday, and every 2027 date when that changes.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/phu-quoc-tickets/"><img class="post-img" src="https://images.unsplash.com/photo-1758657281824-239a1bfb3c92?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=bottom" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Phu Quoc Tickets: VinWonders, Safari and Hon Thom Prices</h2><p class="post-excerpt">What VinWonders, Vinpearl Safari and the Hon Thom cable car cost, when they open, and how to fit them in 2 days.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/gardens-by-the-bay-closing-dates/"><img class="post-img" src="https://images.unsplash.com/photo-1671645978255-3a111105fd6e?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Gardens by the Bay Closing Dates 2027 for Both Domes</h2><p class="post-excerpt">Every 2027 closing date for the Flower Dome, Cloud Forest and OCBC Skyway, with hours and prices.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/kuala-lumpur-attraction-tickets/"><img class="post-img" src="https://images.unsplash.com/photo-1720515030709-8400a676d205?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Kuala Lumpur Ticket Prices 2027 and Closing Days</h2><p class="post-excerpt">What Petronas, KL Tower, Aquaria, Genting and Sunway Lagoon cost, and the days they are closed.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/tokyo-closing-days/"><img class="post-img" src="https://images.unsplash.com/photo-1673330245973-6f267657731f?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">What Is Closed in Tokyo on Mondays and Other Days, 2027</h2><p class="post-excerpt">Tokyo closing days by weekday, the 2027 dates that move, and teamLab and Shibuya Sky closing days.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/hong-kong-closing-days/"><img class="post-img" src="https://images.unsplash.com/photo-1716741168529-e5c77d073953?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Hong Kong 2027: Closing Days, Cable Car Dates and Prices</h2><p class="post-excerpt">Cable car maintenance dates, museum closing days, what replaced the harbour light show, and ticket prices.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/taiwan-closing-days/"><img class="post-img" src="https://images.unsplash.com/photo-1687423394885-01504949c37c?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">What Is Closed in Taiwan on Mondays: Taipei to Kaohsiung</h2><p class="post-excerpt">Closing days by city in Taiwan, with the 2027 Mondays when the National Palace Museum opens.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/bangkok-attraction-tickets/"><img class="post-img" src="https://images.unsplash.com/photo-1613672803979-a6edfc5a179b?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Bangkok Ticket Prices 2027: Grand Palace, Wat Pho and More</h2><p class="post-excerpt">What the Grand Palace, Wat Pho, Wat Arun and 8 more places cost, and when they are open.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/hong-kong-disneyland-ticket-price/"><img class="post-img" src="https://images.unsplash.com/photo-1701410478990-c44c24d9f6a1?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Hong Kong Disneyland Ticket Price 2027 in Pesos, by Date</h2><p class="post-excerpt">Every Hong Kong Disneyland price from January to March 2027, in pesos, ringgit and SGD.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-vs-pelago/"><img class="post-img" src="https://images.unsplash.com/photo-1768117169455-0abc8425d4f7?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook vs Pelago: 7 Tickets, Real Prices and Miles</h2><p class="post-excerpt">Seven tickets, two sites, one day. What the KrisFlyer miles are really worth.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-vs-smartex-shinkansen/"><img class="post-img" src="https://images.unsplash.com/photo-1777026050794-a5e4ef7cd254?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook vs smartEX: Is Klook Cheaper for the Shinkansen?</h2><p class="post-excerpt">Same train, same day, two prices. Plus change rules, refunds and cards.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-vs-agoda/"><img class="post-img" src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=top" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook vs Agoda: 8 Hotels, Same Nights, Real Prices</h2><p class="post-excerpt">Eight hotels, same nights, two sites. Klook won four and Agoda won four.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-promo-code-singapore/"><img class="post-img" src="https://images.unsplash.com/photo-1600664356348-10686526af4f?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook Promo Code Singapore 2026</h2><p class="post-excerpt">Updated May 2026 - working Klook promo codes for Singapore travelers, including DBS Cruises, Visa weekend, and theme park discounts.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-promo-code-malaysia/"><img class="post-img" src="https://images.unsplash.com/photo-1712601979098-15dccb4d0996?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook Promo Code Malaysia 2026</h2><p class="post-excerpt">Updated May 2026 - working Klook promo codes for Malaysian travelers, mixing Visa cardholder promotions with evergreen multi-market codes.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-promo-code-hong-kong/"><img class="post-img" src="https://images.unsplash.com/photo-1698884985242-c006c6a4b391?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=focalpoint&amp;fp-y=0.56" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook Promo Code Hong Kong 2026</h2><p class="post-excerpt">Updated May 2026 - working Klook promo codes for Hong Kong travelers, including HSBC, Fubon Visa, PayMe, and Octopus card promotions.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/klook-universal-studios-promo/"><img class="post-img" src="https://images.unsplash.com/photo-1578400742228-b18c424361e7?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp&amp;crop=focalpoint&amp;fp-y=0.56" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Klook Universal Studios Promo Code 2026</h2><p class="post-excerpt">Working Klook promo codes for Universal Studios theme parks across Singapore, Japan, Hollywood, and Beijing in 2026.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/hong-kong-travel-tips/"><img class="post-img" src="https://images.unsplash.com/photo-1729355275094-3d0ec2cd7b6c?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Hong Kong Travel Tips 2026 - First Timer Guide</h2><p class="post-excerpt">Your no-nonsense guide to visiting Hong Kong in 2026. Visas, transport, where to stay, what to book ahead, money-saving tips, and the food you cannot miss.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/japan-itinerary-7-days/"><img class="post-img" src="https://images.unsplash.com/photo-1672739618798-174b3e18c926?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Japan Itinerary 7 Days - 2026 Travel Guide for SEA</h2><p class="post-excerpt">Your complete japan itinerary 7 days for 2026 - the Golden Route covering Tokyo, Osaka, and Kyoto, with budget breakdowns, JR Pass analysis, and booking tips for SEA travelers.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/south-korea-itinerary-7-days/"><img class="post-img" src="https://images.unsplash.com/photo-1703825864792-5880081beaaf?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">South Korea Itinerary 7 Days - Complete 2026 Guide</h2><p class="post-excerpt">Your complete south korea itinerary 7 days for 2026 - day-by-day planning for Seoul, Busan, and optional Jeju Island, with budget breakdowns and booking tips for SEA travelers.</p></div></a></article>
-<article class="post"><a class="post-link" href="/blog/agoda-promo-code/"><img class="post-img" src="https://images.unsplash.com/photo-1664542777435-be75eb20ecd5?w=240&amp;h=180&amp;fit=crop&amp;q=60&amp;fm=webp" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()"><div class="post-b"><h2 class="post-title">Agoda Promo Code 2026 - Hotel Discount Codes</h2><p class="post-excerpt">Updated March 2026: The latest working Agoda promo codes for hotels in Singapore, Malaysia, Thailand, and across Southeast Asia. Verified and updated monthly.</p></div></a></article>
-<!--/POSTS--></div>
-</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://catavel.com/blog/","url":"https://catavel.com/blog/","name":"Travel guides by country","inLanguage":"en","dateModified":"2026-12-28","isPartOf":{"@type":"WebSite","name":"Catavel","url":"https://catavel.com/"},"mainEntity":{"@type":"ItemList","numberOfItems":27,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://catavel.com/blog/universal-studios-japan-tickets/","name":"USJ Ticket Prices 2027: Cheapest Dates and 2 for 1 Pass"},{"@type":"ListItem","position":2,"url":"https://catavel.com/blog/japan-visa-schedule-of-stay-sample/","name":"Japan Visa Schedule of Stay: Filled Sample (Filipinos)"},{"@type":"ListItem","position":3,"url":"https://catavel.com/blog/tokyo-closing-days/","name":"What Is Closed in Tokyo on Mondays and Other Days, 2027"},{"@type":"ListItem","position":4,"url":"https://catavel.com/blog/japan-itinerary-7-days/","name":"Japan Itinerary 7 Days: Tokyo, Osaka and Kyoto Day by Day"},{"@type":"ListItem","position":5,"url":"https://catavel.com/blog/ktx-sky-capsule-ticket-sale-dates/","name":"When Do KTX and Busan Sky Capsule Tickets Go on Sale?"},{"@type":"ListItem","position":6,"url":"https://catavel.com/blog/korea-visa-itinerary-sample/","name":"Korea Visa Itinerary Sample for Filipinos (2027)"},{"@type":"ListItem","position":7,"url":"https://catavel.com/blog/seoul-closing-days/","name":"Seoul Palace Closing Days 2027: What Is Closed When"},{"@type":"ListItem","position":8,"url":"https://catavel.com/blog/south-korea-itinerary-7-days/","name":"South Korea Itinerary 7 Days: Seoul and Busan Day by Day"},{"@type":"ListItem","position":9,"url":"https://catavel.com/blog/hong-kong-disneyland-ticket-price/","name":"Hong Kong Disneyland Ticket Price 2027 in Pesos, by Date"},{"@type":"ListItem","position":10,"url":"https://catavel.com/blog/hong-kong-closing-days/","name":"Hong Kong 2027: Closing Days, Cable Car Dates and Prices"},{"@type":"ListItem","position":11,"url":"https://catavel.com/blog/hong-kong-travel-tips/","name":"Hong Kong Travel Tips for First-Timers: Costs and Transport"},{"@type":"ListItem","position":12,"url":"https://catavel.com/blog/gardens-by-the-bay-closing-dates/","name":"Gardens by the Bay Closing Dates 2027 for Both Domes"},{"@type":"ListItem","position":13,"url":"https://catavel.com/blog/kuala-lumpur-attraction-tickets/","name":"Kuala Lumpur Ticket Prices 2027 and Closing Days"},{"@type":"ListItem","position":14,"url":"https://catavel.com/blog/bangkok-attraction-tickets/","name":"Bangkok Ticket Prices 2027: Grand Palace, Wat Pho and More"},{"@type":"ListItem","position":15,"url":"https://catavel.com/blog/taiwan-closing-days/","name":"What Is Closed in Taiwan on Mondays: Taipei to Kaohsiung"},{"@type":"ListItem","position":16,"url":"https://catavel.com/blog/phu-quoc-tickets/","name":"Phu Quoc Tickets: VinWonders, Safari and Hon Thom Prices"},{"@type":"ListItem","position":17,"url":"https://catavel.com/blog/klook-promo-code/","name":"Klook Promo Code 2026"},{"@type":"ListItem","position":18,"url":"https://catavel.com/blog/klook-promo-code-singapore/","name":"Klook Promo Code Singapore 2026"},{"@type":"ListItem","position":19,"url":"https://catavel.com/blog/klook-promo-code-malaysia/","name":"Klook Promo Code Malaysia 2026"},{"@type":"ListItem","position":20,"url":"https://catavel.com/blog/klook-promo-code-hong-kong/","name":"Klook Promo Code Hong Kong 2026"},{"@type":"ListItem","position":21,"url":"https://catavel.com/blog/klook-universal-studios-promo/","name":"Klook Universal Studios Promo Code 2026"},{"@type":"ListItem","position":22,"url":"https://catavel.com/blog/agoda-promo-code/","name":"Agoda Promo Code 2026 - Hotel Discount Codes"},{"@type":"ListItem","position":23,"url":"https://catavel.com/blog/klook-vs-trip-com-which-is-better/","name":"Klook vs Trip.com vs KKday: Same Tickets, Real Prices"},{"@type":"ListItem","position":24,"url":"https://catavel.com/blog/best-esim-for-travel/","name":"Best eSIM for Travel: Airalo vs Yesim vs Saily Compared"},{"@type":"ListItem","position":25,"url":"https://catavel.com/blog/klook-vs-pelago/","name":"Klook vs Pelago: 7 Tickets, Real Prices and Miles"},{"@type":"ListItem","position":26,"url":"https://catavel.com/blog/klook-vs-smartex-shinkansen/","name":"Klook vs smartEX: Is Klook Cheaper for the Shinkansen?"},{"@type":"ListItem","position":27,"url":"https://catavel.com/blog/klook-vs-agoda/","name":"Klook vs Agoda: 8 Hotels, Same Nights, Real Prices"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://catavel.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://catavel.com/blog/"}]}]}</script>
+<!--/POSTS-->
+</main>
 
 <section class="related">
   <div class="w">
-    <h2>Quick Links</h2>
+    <h2>Codes and tools</h2>
     <div class="related-g">
       <a href="/klook-promo-codes/" class="related-a"><img src="https://www.google.com/s2/favicons?domain=klook.com&sz=32" alt="" loading="lazy">Klook Codes</a>
       <a href="/trip-com-promo-codes/" class="related-a"><img src="https://www.google.com/s2/favicons?domain=trip.com&sz=32" alt="" loading="lazy">Trip.com Codes</a>
       <a href="/agoda-promo-codes/" class="related-a"><img src="https://www.google.com/s2/favicons?domain=agoda.com&sz=32" alt="" loading="lazy">Agoda Codes</a>
       <a href="/planner/" class="related-a">Free trip planner</a>
       <a href="/when-to-book/" class="related-a">When to book</a>
-      <a href="/travel-essentials/" class="related-a">&#128188; Travel Essentials</a>
-      <a href="/" class="related-a">&#9992;&#65039; Flight Deals</a>
+      <a href="/travel-essentials/" class="related-a">Travel essentials</a>
+      <a href="/deals/" class="related-a">Flight and hotel deals</a>
+      <a href="/hotel-deals/" class="related-a">Hotel deals</a>
+      <a href="/destinations/" class="related-a">City guides</a>
     </div>
   </div>
 </section>
@@ -221,7 +316,7 @@ a{color:inherit;text-decoration:none}
     <div class="ft-top">
       <div class="ft-brand">
         <a href="/" class="logo" style="color:#fff">Catavel<em style="background:#E8622A"></em></a>
-        <p>Travel codes and trip planning for Southeast Asia. Codes checked every day.</p>
+        <p>Travel codes and trip planning, country by country. Codes checked every day.</p>
       </div>
       <nav class="ft-links" aria-label="Footer links">
         <a href="/planner/">Trip planner</a>
@@ -240,110 +335,5 @@ a{color:inherit;text-decoration:none}
     </div>
   </div>
 </footer>
-
-<script>
-'use strict';
-const INDEX_JSON = '/blog-index.json';
-
-const CAT_LABELS = {
-  'promo-codes': '🏷️ Promo Codes',
-  'esim': '📱 eSIM & Data',
-  'guides': '📖 Guides',
-  'deals': '✈️ Deals',
-  'destinations': '🌏 Destinations',
-  'tips': '💡 Tips'
-};
-
-let ALL_POSTS = [];
-let activeCat = 'all';
-
-async function init() {
-  try {
-    const res = await fetch(INDEX_JSON, { cache: 'no-cache' });
-    if (!res.ok) throw 0;
-    const data = await res.json();
-    ALL_POSTS = data.posts || [];
-  } catch(_) {
-    ALL_POSTS = [];
-  }
-  document.getElementById('skeletons').style.display = 'none';
-  if (!ALL_POSTS.length) return; // keep the static list
-  buildFilters();
-  render();
-  updateStats();
-}
-
-function buildFilters() {
-  const cats = [...new Set(ALL_POSTS.map(p => p.category).filter(Boolean))];
-  const container = document.getElementById('filters');
-  cats.forEach(cat => {
-    const btn = document.createElement('button');
-    btn.className = 'fil-btn';
-    btn.dataset.cat = cat;
-    btn.textContent = CAT_LABELS[cat] || cat;
-    btn.onclick = () => filterCat(cat);
-    container.appendChild(btn);
-  });
-}
-
-function filterCat(cat) {
-  activeCat = cat;
-  document.querySelectorAll('.fil-btn').forEach(b => {
-    b.classList.toggle('active', b.dataset.cat === cat);
-  });
-  render();
-}
-
-function render() {
-  const container = document.getElementById('posts');
-  const filtered = activeCat === 'all'
-    ? ALL_POSTS
-    : ALL_POSTS.filter(p => p.category === activeCat);
-
-  if (!filtered.length) {
-    container.innerHTML = '<div class="empty"><p>No articles yet. Check back soon!</p></div>';
-    return;
-  }
-
-  container.innerHTML = filtered.map(p => {
-    const catLabel = CAT_LABELS[p.category] || p.category;
-    const dateStr = p.published ? fmtDate(p.published) : '';
-    const featBadge = p.featured ? '<span class="post-featured">★ Featured</span>' : '';
-    return `<article class="post">
-      <a class="post-link" href="${esc(p.url)}">
-        ${p.image ? `<img class="post-img" src="${esc(p.image)}" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}
-        <div class="post-b">
-        <div class="post-top">
-          <span class="post-cat">${esc(catLabel)}</span>
-          ${featBadge}
-          <span class="post-date">${esc(dateStr)}</span>
-        </div>
-        <h2 class="post-title">${esc(p.title)}</h2>
-        <p class="post-excerpt">${esc(p.excerpt)}</p>
-        <span class="post-read">Read article <span class="post-read-arrow">&#8594;</span></span>
-        </div>
-      </a>
-    </article>`;
-  }).join('');
-}
-
-function updateStats() {
-  document.getElementById('postCount').textContent = ALL_POSTS.length || '0';
-  const cats = new Set(ALL_POSTS.map(p => p.category).filter(Boolean));
-  document.getElementById('catCount').textContent = cats.size || '0';
-}
-
-function fmtDate(s) {
-  const d = new Date(s);
-  return isNaN(d) ? s : d.toLocaleDateString('en', { day: 'numeric', month: 'short', year: 'numeric' });
-}
-function esc(s) {
-  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
-
-document.readyState === 'loading'
-  ? document.addEventListener('DOMContentLoaded', init)
-  : init();
-</script>
 </body>
 </html>
