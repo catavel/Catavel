@@ -2093,7 +2093,8 @@ async function init(){
           if(DEALS[i].id && String(DEALS[i].id).startsWith('hotel-')) DEALS.splice(i,1);
         }
         FEEDS.hotels=hotels.slice();
-        hotels.forEach(h=>DEALS.push(normaliseHotelDeal(h)));
+        /* The full list lives on /hotel-deals/. Keep 24 here so flights and codes stay visible. */
+        hotels.slice().sort((a,b)=>(b.discount_percent||0)-(a.discount_percent||0)).slice(0,24).forEach(h=>DEALS.push(normaliseHotelDeal(h)));
       }
     }
   }catch(_){/* hotel-deals.json not available yet, skip silently */}
