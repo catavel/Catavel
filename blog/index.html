@@ -73,7 +73,10 @@ a{color:inherit;text-decoration:none}
 .posts{display:flex;flex-direction:column;gap:10px;padding-bottom:48px}
 .post{background:var(--white);border:1.5px solid var(--bdr);border-radius:var(--r);overflow:hidden;transition:border-color .15s,box-shadow .15s}
 .post:hover{border-color:var(--teal-bd);box-shadow:0 3px 14px rgba(0,137,123,.08)}
-.post-link{display:block;padding:18px 20px;text-decoration:none;color:inherit}
+.post-link{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;text-decoration:none;color:inherit}
+.post-img{flex:none;width:120px;height:90px;object-fit:cover;border-radius:var(--r);background:var(--bdr)}
+.post-b{flex:1;min-width:0}
+@media(max-width:560px){.post-link{gap:12px;padding:14px}.post-img{width:84px;height:84px}}
 .post-top{display:flex;align-items:center;gap:8px;margin-bottom:8px}
 .post-cat{font-size:10px;font-weight:700;padding:2px 8px;border-radius:3px;background:var(--teal-lt);color:var(--teal-d);white-space:nowrap}
 .post-featured{font-size:10px;font-weight:700;padding:2px 8px;border-radius:3px;background:var(--orange-lt);color:var(--orange-d);white-space:nowrap}
@@ -308,6 +311,8 @@ function render() {
     const featBadge = p.featured ? '<span class="post-featured">★ Featured</span>' : '';
     return `<article class="post">
       <a class="post-link" href="${esc(p.url)}">
+        ${p.image ? `<img class="post-img" src="${esc(p.image)}" width="120" height="90" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}
+        <div class="post-b">
         <div class="post-top">
           <span class="post-cat">${esc(catLabel)}</span>
           ${featBadge}
@@ -316,6 +321,7 @@ function render() {
         <h2 class="post-title">${esc(p.title)}</h2>
         <p class="post-excerpt">${esc(p.excerpt)}</p>
         <span class="post-read">Read article <span class="post-read-arrow">&#8594;</span></span>
+        </div>
       </a>
     </article>`;
   }).join('');
