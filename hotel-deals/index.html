@@ -138,6 +138,10 @@ ul,ol{list-style:none}
 .da{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-right:1px solid var(--bdr);padding:10px 0;flex-shrink:0;background:#F0FDF4}
 .da-ico{font-size:13px;line-height:1}
 .da-pct{font-size:9px;font-weight:700;padding:1px 3px;border-radius:2px;line-height:1.3;white-space:nowrap;background:#15803D;color:#fff}
+.dc.has-pic{grid-template-columns:128px 1fr auto}
+.has-pic .da{position:relative;padding:0;border-right:0;min-height:96px}
+.da-pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.has-pic .da-pct{position:absolute;left:6px;top:6px;font-size:11px;padding:2px 6px}
 .da.hot{background:#FFF7ED}
 .da.hot .da-pct{background:var(--orange)}
 /* body */
@@ -170,6 +174,7 @@ ul,ol{list-style:none}
 .mc-book:hover,.mc-book:active{background:var(--teal-d)}
 .mc-book svg{width:13px;height:13px}
 /* empty */
+.more{display:block;width:100%;min-height:48px;margin-top:8px;background:var(--white);border:1.5px solid var(--teal);border-radius:var(--r);color:var(--teal-d);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .empty{padding:40px 20px;text-align:center;color:var(--muted);font-size:13px}
 
 /* MOBILE FILTER SHEET */
@@ -233,6 +238,7 @@ ul,ol{list-style:none}
 /* RESPONSIVE 600px */
 @media(max-width:600px){
   .dp{display:none!important}
+  .dc.has-pic{grid-template-columns:104px 1fr}
   .mc{display:flex}
   .dtitle{-webkit-line-clamp:unset;overflow:visible}
   .d-stars{display:none}
@@ -331,8 +337,8 @@ ul,ol{list-style:none}
 <section class="intro-s" aria-label="About hotel deals Asia">
   <div class="w">
     <h2>Hotel Deals Across Asia, Priced in SGD</h2>
-    <p>These are discounted hotel rates in the cities Singapore travellers visit most: Bangkok, Phuket, Bali, Kuala Lumpur, Ho Chi Minh City, Tokyo, Osaka, Seoul, Hong Kong and Taipei. Every morning we pull current rates from <a href="https://www.agoda.com/?cid=1961800" target="_blank" rel="nofollow noopener sponsored">Agoda</a> and keep only hotels with a review score of 7 or higher and at least 20% off the original price Agoda shows.</p>
-    <p>Each price is for one night for 2 adults, about a month from today, so you can compare cities and hotels at a glance. Rates change often. Tap Book to check your own dates on Agoda, where you will see the final price with taxes and fees before you pay.</p>
+    <p>These are discounted hotel rates in the cities our readers visit most, from Bangkok, Phuket and Bali to Tokyo, Osaka, Seoul, Hong Kong, Taipei and Kuala Lumpur. Every morning we pull current rates from <a href="https://www.agoda.com/?cid=1961800" target="_blank" rel="nofollow noopener sponsored">Agoda</a> and keep only hotels with a review score of 7 or higher and at least 20% off the original price Agoda shows.</p>
+    <p>Each price is for one night for 2 adults, on the date shown, so you can compare cities and hotels at a glance. Rates change often. Tap Book to check your own dates on Agoda, where you will see the final price with taxes and fees before you pay.</p>
     <p>Want to save more? Check our <a href="/agoda-promo-codes/">Agoda promo codes</a> and bank card deals before you book. Some links on this page are affiliate links, so we may earn a small commission at no extra cost to you.</p>
   </div>
 </section>
@@ -344,7 +350,7 @@ ul,ol{list-style:none}
     <!-- SIDEBAR -->
     <aside class="sb" aria-label="Filters">
       <div>
-        <label class="sb-lbl" for="f-country">Country</label>
+        <label class="sb-lbl" for="f-country">Country or city</label>
         <select class="sb-sel" id="f-country" onchange="applyFilters()">
           <option value="all">All Countries</option>
         </select>
@@ -398,12 +404,12 @@ ul,ol{list-style:none}
 
     <div class="faq-item">
       <h3>Where do these hotel deals come from?</h3>
-      <p>From <a href="https://www.agoda.com/?cid=1961800" target="_blank" rel="nofollow noopener sponsored">Agoda</a>. Every morning (Singapore time) we pull rates for 10 cities and keep hotels rated 7 or higher with at least 20% off. The discount is based on the original price Agoda shows for the same stay.</p>
+      <p>From <a href="https://www.agoda.com/?cid=1961800" target="_blank" rel="nofollow noopener sponsored">Agoda</a>. Every morning (Singapore time) we pull rates for every city we cover and keep hotels rated 7 or higher with at least 20% off. The discount is based on the original price Agoda shows for the same stay.</p>
     </div>
 
     <div class="faq-item">
       <h3>Why is the price different when I open Agoda?</h3>
-      <p>Hotel prices change during the day, and Agoda may add taxes and fees or apply coupons at checkout. Our prices are for one night for 2 adults about 30 days ahead. If your dates or guests are different, the price will be different too. Always check the final price on Agoda before you pay.</p>
+      <p>Hotel prices change during the day, and Agoda may add taxes and fees or apply coupons at checkout. Our prices are for one night for 2 adults on the date shown. If your dates or guests are different, the price will be different too. Always check the final price on Agoda before you pay.</p>
     </div>
 
     <div class="faq-item">
@@ -475,7 +481,7 @@ ul,ol{list-style:none}
     </div>
     <div class="mf-bd">
       <div>
-        <label class="mf-lbl" for="mf-country">Country</label>
+        <label class="mf-lbl" for="mf-country">Country or city</label>
         <select class="mf-sel" id="mf-country">
           <option value="all">All Countries</option>
         </select>
@@ -543,8 +549,13 @@ async function init(){
 
 function buildCountryFilter(){
   const countries = [...new Set(DEALS.map(d => d.country))].sort();
-  const opts = countries.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
-  const base = '<option value="all">All Countries</option>' + opts;
+  const opts = countries.map(c => {
+    const cities = [...new Set(DEALS.filter(d => d.country === c).map(d => d.city))].sort();
+    if(cities.length === 1 && cities[0] === c) return `<option value="${esc(c)}">${esc(c)}</option>`;
+    return `<optgroup label="${esc(c)}"><option value="${esc(c)}">All of ${esc(c)}</option>` +
+      cities.map(t => `<option value="city:${esc(t)}">${esc(t)}</option>`).join('') + '</optgroup>';
+  }).join('');
+  const base = '<option value="all">All countries and cities</option>' + opts;
   document.getElementById('f-country').innerHTML  = base;
   document.getElementById('mf-country').innerHTML = base;
 }
@@ -564,6 +575,11 @@ function updateStats(){
   }
 }
 
+let lastArr = null, shown = 30;
+function showMore(){
+  const n = shown; shown += 30; render(cur);
+  document.querySelectorAll('#dl .di')[n]?.querySelector('a')?.focus({preventScroll:true});
+}
 function render(arr){
   const list = document.getElementById('dl');
   const ct   = document.getElementById('dh-ct');
@@ -574,7 +590,9 @@ function render(arr){
     ct.textContent = '0 deals';
     return;
   }
-  list.innerHTML = arr.map(d => card(d)).join('');
+  if(arr !== lastArr){ lastArr = arr; shown = 30; }
+  list.innerHTML = arr.slice(0, shown).map(d => card(d)).join('') + (arr.length > shown
+    ? '<li><button type="button" class="more" onclick="showMore()">Show ' + Math.min(30, arr.length - shown) + ' more hotels</button></li>' : '');
   ct.textContent = arr.length + ' deal' + (arr.length!==1?'s':'');
 }
 
@@ -592,11 +610,13 @@ function card(d){
   const stay  = d.stay_start ? '1 night &middot; ' + fmtStay(d.stay_start) : '';
   const url   = escAttr(d.url||'#');
   const hot   = isHot ? '<span class="tag-hot">Hot Deal</span>' : '';
+  const pic   = /^https:\/\/[a-z0-9-]+\.(agoda\.net|bstatic\.com)\//i.test(d.image||'') ? escAttr(d.image.replace('s=800x600','s=312x')) : '';
+  const track = esc('trackClick(' + JSON.stringify(d.name||'') + ',' + JSON.stringify(d.country||'') + ',' + (d.discount_percent||0) + ',' + deal + ')');
   return `<li class="di">
-<article class="dc" itemscope itemtype="https://schema.org/Offer">
+<article class="dc${pic?' has-pic':''}" itemscope itemtype="https://schema.org/Offer">
   <meta itemprop="price" content="${deal}"><meta itemprop="priceCurrency" content="${curr}">
   <div class="da${isHot?' hot':''}" aria-hidden="true">
-    <span class="da-ico">🏨</span>
+    ${pic ? `<img class="da-pic" src="${pic}" alt="" loading="lazy" decoding="async" onerror="this.closest('.dc').classList.remove('has-pic');this.remove()">` : '<span class="da-ico">🏨</span>'}
     <span class="da-pct">-${d.discount_percent}%</span>
   </div>
   <div class="db">
@@ -616,7 +636,7 @@ function card(d){
     </div>
     <a href="${url}" class="btn-bk" target="_blank" rel="nofollow noopener sponsored"
        aria-label="Book ${nm} on ${src}" itemprop="url"
-       onclick="trackClick(${JSON.stringify(d.name||'')},${JSON.stringify(d.country||'')},${d.discount_percent||0},${deal})">
+       onclick="${track}">
       Book<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </a>
   </div>
@@ -628,7 +648,7 @@ function card(d){
     </div>
     <a href="${url}" class="mc-book" target="_blank" rel="nofollow noopener sponsored"
        aria-label="Book ${nm} - ${curr} ${deal}"
-       onclick="trackClick(${JSON.stringify(d.name||'')},${JSON.stringify(d.country||'')},${d.discount_percent||0},${deal})">
+       onclick="${track}">
       Book Now<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </a>
   </div>
@@ -639,13 +659,14 @@ function fmtStay(s){
   const d = new Date(String(s) + 'T00:00:00');
   return isNaN(d) ? '' : d.toLocaleDateString('en-SG', { day:'numeric', month:'short' });
 }
+function inPlace(d,v){ return v.indexOf('city:')===0 ? d.city===v.slice(5) : d.country===v; }
 function applyFilters(){
   const country = document.getElementById('f-country').value;
   const stars   = document.getElementById('f-stars').value;
   const maxPr   = parseInt(document.getElementById('f-pr').value||500);
   const sort    = document.getElementById('srt').value;
   let r = [...DEALS];
-  if(country!=='all') r = r.filter(d => d.country===country);
+  if(country!=='all') r = r.filter(d => inPlace(d,country));
   if(stars!=='all')   r = r.filter(d => String(d.stars)===stars);
   r = r.filter(d => parseFloat(d.deal_price)<=maxPr);
   sortArr(r, sort);
@@ -654,7 +675,7 @@ function applyFilters(){
   showToast(r.length+' deal'+(r.length!==1?'s':'')+' found');
 }
 
-function sortDeals(by){ sortArr(cur,by); render(cur); }
+function sortDeals(by){ cur = [...cur]; sortArr(cur,by); render(cur); }
 
 function sortArr(arr,by){
   if(by==='discount')   arr.sort((a,b)=>(b.discount_percent||0)-(a.discount_percent||0));
@@ -676,7 +697,7 @@ function applyMF(){
   document.getElementById('f-stars').value   = stars;
   document.getElementById('srt').value        = mfSort;
   let r = [...DEALS];
-  if(country!=='all') r = r.filter(d=>d.country===country);
+  if(country!=='all') r = r.filter(d=>inPlace(d,country));
   if(stars!=='all')   r = r.filter(d=>String(d.stars)===stars);
   sortArr(r, mfSort);
   cur = r;
