@@ -1398,7 +1398,7 @@ function injectSchema(deals){
     itemListElement:deals.map((d,i)=>({'@type':'ListItem',position:i+1,item:{
       '@type':'Offer',name:d.title,
       price:d.discounted_price||0,priceCurrency:d.currency,
-      availability:'https://schema.org/InStock',validThrough:d.valid_until,
+      availability:'https://schema.org/InStock',validThrough:d.category==='flight'?undefined:d.valid_until,
       url:'https://catavel.com/',
       seller:{'@type':'Organization',name:d.ota}
     }}))
@@ -1434,22 +1434,27 @@ function mktPills(market){
 */
 function cardNormal(d){
   /* Flight "original" prices are a fixed reference per route, not a real
-     previous price: no strike-through, saving or discount badge for flights. */
+     previous price: no strike-through, saving or discount badge for flights.
+     The feed's valid_until is only our own 7-day clean-up date, not an airline
+     deadline: flights show the day the price was checked instead. */
   const isFl=d.category==='flight';
   const sv=(d.original_price||0)-(d.discounted_price||0);
   const origH=(!isFl&&sv>0)?`<span class="dp-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>`:'';
   const saveH=(!isFl&&sv>0)?`<span class="dp-save">Save ${esc(d.currency)} ${sv.toLocaleString()}</span>`:(isFl?'<span class="dp-save" style="color:var(--muted)">One-way, per person</span>':'');
   const morigH=(!isFl&&sv>0)?`<span class="mc-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>`:'';
   const msaveH=(!isFl&&sv>0)?`<span class="mc-save">Save ${esc(d.currency)} ${sv.toLocaleString()}</span>`:(isFl?'<span class="mc-save" style="color:var(--muted)">One-way</span>':'');
-  const urg=isUrgent(d.valid_until);
+  const urg=!isFl&&isUrgent(d.valid_until);
   const urgCls=urg?' urg':'';
   const hot=(d.is_hot&&!isFl)?'<span class="tag-hot">Hot</span>':'';
-  const exp=d.is_expiring?'<span class="tag-exp">Expiring</span>':'';
+  const exp=(d.is_expiring&&!isFl)?'<span class="tag-exp">Expiring</span>':'';
+  const dateH=isFl
+    ?(isNaN(Date.parse(d.created_at||''))?'':`<span class="d-exp">Checked <time datetime="${escAttr(d.created_at)}">${fmtDate(d.created_at)}</time></span>`)
+    :`<span class="d-exp${urgCls}">${esc(d.date_label||'Ends')} <time datetime="${escAttr(d.valid_until)}">${fmtDate(d.valid_until)}</time></span>`;
   return`<li class="di">
 <article class="dc" data-cat="${escAttr(d.category)}" itemscope itemtype="https://schema.org/Offer">
   <meta itemprop="price" content="${escAttr(d.discounted_price)}">
   <meta itemprop="priceCurrency" content="${escAttr(d.currency)}">
-  <meta itemprop="validThrough" content="${escAttr(d.valid_until)}">
+  ${isFl?'':`<meta itemprop="validThrough" content="${escAttr(d.valid_until)}">`}
   <!-- accent strip -->
   <div class="da" aria-hidden="true">
     <span class="da-ico">${ICON[d.category]||'🌐'}</span>
@@ -1467,7 +1472,7 @@ function cardNormal(d){
       </span>
       <span class="d-ota">via <b itemprop="seller" itemscope itemtype="https://schema.org/Organization"><span itemprop="name">${esc(d.ota)}</span></b></span>
       <span class="d-mkt">${mktPills(d.market)}</span>
-      <span class="d-exp${urgCls}">${esc(d.date_label||'Ends')} <time datetime="${escAttr(d.valid_until)}">${fmtDate(d.valid_until)}</time></span>
+      ${dateH}
     </div>
   </div>
   <!-- desktop: price + CTA (hidden on mobile via CSS) -->
@@ -1777,6 +1782,10 @@ function sortDeals(by){
   if(by==='exp_asc'||by==='exp_desc'){
     const FAR='2099-12-31';
     s.sort((a,b)=>{
+      /* Flights have no end date: always after the deals that have one. */
+      const fa=a.category==='flight', fb=b.category==='flight';
+      if(fa!==fb) return fa?1:-1;
+      if(fa) return (a.discounted_price||0)-(b.discounted_price||0);
       const da=a.valid_until||FAR, db=b.valid_until||FAR;
       return by==='exp_asc'?(da<db?-1:da>db?1:0):(da>db?-1:da<db?1:0);
     });
