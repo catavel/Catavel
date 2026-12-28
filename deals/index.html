@@ -238,6 +238,7 @@ ul,ol{list-style:none}
 .d-dest svg{width:9px;height:9px;flex-shrink:0}
 .d-ota{font-size:11px;color:var(--muted)}
 .d-ota b{color:var(--text2);font-weight:500}
+.d-dep{font-size:11px;color:var(--text2);font-weight:600;white-space:nowrap}
 .d-mkt{font-size:11px;color:var(--muted);display:inline-flex;gap:3px;align-items:center;flex-wrap:wrap}
 .d-mkt-pill{font-size:9.5px;font-weight:500;padding:0px 4px;border-radius:3px;white-space:nowrap;line-height:16px}
 .d-mkt-pill.mkt-all{background:#E6F4F2;color:#00695C}
@@ -700,6 +701,7 @@ ul,ol{list-style:none}
   /* Meta row: hide market flag, keep destination + OTA + expiry */
   .d-mkt{display:none}
   .d-exp{margin-left:0}
+  .dc[data-cat=flight] .d-dest{display:none}
   /* Deals header */
   .dh{margin-bottom:4px}
   .dh-sort{display:none} /* sort in filter sheet */
@@ -1369,6 +1371,13 @@ function fmtDate(s){
   if(isNaN(d)) return 'Ongoing';
   return d.getDate()+' '+d.toLocaleString('en',{month:'short'});
 }
+/* "2027-07-16" as "16 Jul 2027", without the year when it is this year. No time zone shift. */
+function fmtDay_(s){
+  const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||''));
+  if(!m) return '';
+  const y=+m[1], t=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1];
+  return +m[3]+' '+t+(y===new Date().getFullYear()?'':' '+y);
+}
 /* True if deal expires within 7 days */
 function isUrgent(s){if(!s) return false;const d=new Date(s);return !isNaN(d)&&(d-Date.now())<7*864e5;}
 
@@ -1420,8 +1429,8 @@ function mktPills(market){
 function cardNormal(d){
   /* Flight "original" prices are a fixed reference per route, not a real
      previous price: no strike-through, saving or discount badge for flights.
-     The feed's valid_until is only our own 7-day clean-up date, not an airline
-     deadline: flights show the day the price was checked instead. */
+     The feed's valid_until is only our own clean-up date, not an airline deadline:
+     flights show the departure date and the day the price was seen instead. */
   const isFl=d.category==='flight';
   const sv=(d.original_price||0)-(d.discounted_price||0);
   const origH=(!isFl&&sv>0)?`<span class="dp-orig">${esc(d.currency)} ${(d.original_price||0).toLocaleString()}</span>`:'';
@@ -1432,8 +1441,9 @@ function cardNormal(d){
   const urgCls=urg?' urg':'';
   const hot=(d.is_hot&&!isFl)?'<span class="tag-hot">Hot</span>':'';
   const exp=(d.is_expiring&&!isFl)?'<span class="tag-exp">Expiring</span>':'';
+  const seen=d.price_seen||String(d.created_at||'').slice(0,10);
   const dateH=isFl
-    ?(isNaN(Date.parse(d.created_at||''))?'':`<span class="d-exp">Checked <time datetime="${escAttr(d.created_at)}">${fmtDate(d.created_at)}</time></span>`)
+    ?(fmtDay_(seen)?`<span class="d-exp">Checked <time datetime="${escAttr(seen)}">${fmtDay_(seen)}</time></span>`:'')
     :`<span class="d-exp${urgCls}">${esc(d.date_label||'Ends')} <time datetime="${escAttr(d.valid_until)}">${fmtDate(d.valid_until)}</time></span>`;
   return`<li class="di">
 <article class="dc" data-cat="${escAttr(d.category)}" itemscope itemtype="https://schema.org/Offer">
@@ -1455,6 +1465,7 @@ function cardNormal(d){
         <svg viewBox="0 0 24 24" fill="currentColor" width="9" height="9" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
         ${esc(d.destination)}
       </span>
+      ${isFl&&fmtDay_(d.depart_date)?`<span class="d-dep">Departs <time datetime="${escAttr(d.depart_date)}">${fmtDay_(d.depart_date)}</time></span>`:''}
       <span class="d-ota">via <b itemprop="seller" itemscope itemtype="https://schema.org/Organization"><span itemprop="name">${esc(d.ota)}</span></b></span>
       <span class="d-mkt">${mktPills(d.market)}</span>
       ${dateH}
@@ -1690,8 +1701,10 @@ function catMatch_(d, cat){
   return false;
 }
 
-/* Approximate SGD value of one unit, for the price slider only. */
-const FX_SGD={SGD:1,MYR:0.303,HKD:0.172,PHP:0.0233,THB:0.0392,TWD:0.0417,USD:1.33,EUR:1.45,GBP:1.70,JPY:0.0087,KRW:0.00097,CNY:0.185,IDR:0.000083,VND:0.000052,AUD:0.87,INR:0.0157};
+/* SGD value of one unit, for the price slider only. Daily rates arrive with deals.json
+   (fx = units per 1 SGD, from the rates tab of our database); this table is the fallback. */
+const FX_SGD={SGD:1,MYR:0.313,HKD:0.166,PHP:0.0202,THB:0.0383,TWD:0.0393,USD:1.30,EUR:1.39,GBP:1.66,JPY:0.00802,KRW:0.000973,CNY:0.193,IDR:0.0000705,VND:0.0000502,AUD:0.844,INR:0.0140,MOP:0.161};
+function applyFx_(fx){Object.keys(fx||{}).forEach(k=>{const v=Number(fx[k]);if(v>0&&isFinite(v)) FX_SGD[k]=1/v;});}
 function toSGD_(v,cur){const r=FX_SGD[String(cur||'SGD').toUpperCase()];return r?v*r:v;}
 
 function runFilter(dest,mkt,maxSGD,otas){
@@ -2048,6 +2061,7 @@ async function init(){
   try{
     if(dealsRes.status==='fulfilled' && dealsRes.value.ok){
       const raw=await dealsRes.value.json();
+      if(raw&&raw.fx) applyFx_(raw.fx);
       const arr = Array.isArray(raw) ? raw
                 : (raw.deals && Array.isArray(raw.deals)) ? raw.deals
                 : null;
