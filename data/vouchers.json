@@ -2669,23 +2669,6 @@
     "is_expiring": true
   },
   {
-    "id": "vc_post264001130",
-    "ota": "Klook",
-    "promo_code": "POST264001130",
-    "description": "刷中華郵政VISA金融卡 全站商品滿$2500折$400",
-    "type": "flat",
-    "discount": "TWD 400",
-    "min_spend": "",
-    "max_discount": "",
-    "applicable_for": "All activities",
-    "valid_until": "2026-12-29",
-    "market": "TWD",
-    "affiliate_link": "https://www.klook.com/deals?aid=115333",
-    "tcs": "活動優惠時間：2026/4/1-2027/3/31，每週一 00:00-23:59。\n活動優惠辦法：每週一消費Klook全站商品，綁定中華郵政VISA金融卡結帳，並輸入指定活動優惠碼成功完成付款，方可適用「Klook 全站商品滿2,500折400」優惠。\n優惠碼每週於每個帳號限使用1次，消費滿新台幣2,500元，最高折抵金額為新台幣400元。\n優惠碼於每週一凌晨0時開放領取，優惠碼效期共30天(含領取日)，例如：2026/4/6領取優惠碼，有效期限至2026/5/5。\n上述優惠碼每週限量200組，換完為止，以實際結帳時間及先後順序為準，若結帳時出現優惠碼不適用之警示，表示優惠碼已抵達使用上限，實際折扣以最終結帳頁面為準。\n特定美食餐券及體驗活動等特殊商品不適用，包含：家樂福、7-11、全家、星巴克、肯德基、麥當勞等連鎖餐飲即享券(禮物卡)。",
-    "status": "active",
-    "is_expiring": true
-  },
-  {
     "id": "vc_klk15yesbmmb",
     "ota": "Klook",
     "promo_code": "KLK15YESBMMB",
@@ -4162,7 +4145,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Hong Kong users who book tickets for Kyushu All Products (including attractions, theme parks, day tours, activities, hotels, car rentals, private transfers, only applicable to instant confirmation and non-refundable car service bookings and hotel bookings) (excluding designated products determined by Klook), with minimum spending of HK$499, can enjoy 10% off, maximum discount is HK$50. Pick-up Date and Time: now-31Jan2027(23:59), Drop-off Date and Time:now-31Jan2027(23:59). Each user can only use the promo code once and it cannot be combined with other offers. Discount is available on a first-come-first-served basis and while stocks last. Discount code will become invalid once it reaches the usage limit. Terms and conditions apply.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_anzall9dec",
@@ -4179,7 +4162,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "Applicable to users in Hong Kong booking all travel products in Australia & New Zealand (excluding designated products or activities announced by Klook from time to time; hotel bookings are limited to instant confirmation and non-refundable bookings only; car rental bookings are limited to instant confirmation and non-refundable bookings with pick-up and drop-off from now until Jan 31, 2027), enjoy a 9% discount upon spending HK$1,099 or more, with a maximum discount cap of HK$120. Each user can use the promo code once, and it cannot be used in conjunction with other offers. Quantities are limited and available on a first-come, first-served basis. If the quota has been fully used, the promo code you claimed will immediately become invalid. Offers are subject to terms and conditions.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_post264001207",
@@ -4485,7 +4468,7 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "[Limited Offer] Only applicable from 1 December 2026 - 5 January 2027 [Private transfer New user] 15% off max capped 300.- no min spend when booking private transfer. Offer valid for one-time use per user. Can apply to applicable activities only.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   },
   {
     "id": "vc_loveatfirstdrive",
@@ -4502,6 +4485,6 @@
     "affiliate_link": "https://www.klook.com/deals?aid=115333",
     "tcs": "[Limited Offer] Only applicable from 1 December 2026 - 5 January 2027. [First time car rental] Get 15% off max capped 300.- no min spend when booking car rental. Offer valid for one-time use per user. Can apply to applicable activities only.",
     "status": "active",
-    "is_expiring": false
+    "is_expiring": true
   }
 ]
