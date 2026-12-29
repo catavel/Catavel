@@ -38,7 +38,7 @@
 <style>
 html { color-scheme: only light !important; }
 :root {
-  --teal: #00897B; --teal-d: #00695C; --teal-lt: #E6F4F2; --teal-bd: #B2DFDB;
+  --teal: #00796B; --teal-d: #00695C; --teal-lt: #E6F4F2; --teal-bd: #B2DFDB;
   --cta: #B9471A; --cta-d: #9A3A14;
   --white: #fff; --bg: #F6F6F4; --text: #111; --text2: #444; --muted: #6B6B6B;
   --bdr: #E5E5E2; --bdr2: #D0D0CB; --r: 6px; --blank: #FFEE9C;
@@ -288,9 +288,11 @@ h3 span { font-weight: 500; color: var(--text2); margin-left: 4px; }
 .visa mark { background: var(--blank); color: inherit; padding: 0 4px; border-radius: 3px; }
 .visa .sheet mark { padding: 1px 2px; }
 @media print { .visa .sheet mark { background: none; padding: 0; } .dl, .visa { margin: 0; padding: 0; border: 0; } .vg { display: block !important; } }
+.boot body { visibility: hidden; }
 </style>
 </head>
 <body data-page="visa">
+<script>if(!/#(plan|s1)/.test(location.hash))document.documentElement.classList.add('boot')</script>
 <header class="hd"><div class="w">
   <a href="/" class="logo">Catavel</a>
   <nav class="nav" aria-label="Main">
@@ -418,6 +420,7 @@ h3 span { font-weight: 500; color: var(--text2); margin-left: 4px; }
   </div>
   
 </main>
+<script>/* open at the form in one step, before the first paint */(function(h){if(h.classList.contains('boot')){document.getElementById('visa').scrollIntoView();h.classList.remove('boot')}})(document.documentElement)</script>
 <div id="pp"></div>
 
 <!--KP-->

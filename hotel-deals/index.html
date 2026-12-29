@@ -6,6 +6,12 @@
 <title>Hotel Deals in Asia, Priced in SGD | Catavel</title>
 <meta name="description" content="Daily hotel deals in Bangkok, Bali, Tokyo, Seoul, Hong Kong and more, priced in SGD. Rates from Agoda, refreshed every morning. No sign-up.">
 <meta name="robots" content="index, follow">
+<meta property="og:image" content="https://catavel.com/hotel-deals/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hotel deals in Asia on Catavel">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://catavel.com/hotel-deals/", "url": "https://catavel.com/hotel-deals/", "name": "Hotel Deals in Asia, Priced in SGD | Catavel", "description": "Daily hotel deals in Bangkok, Bali, Tokyo, Seoul, Hong Kong and more, priced in SGD. Rates from Agoda, refreshed every morning. No sign-up.", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Catavel", "url": "https://catavel.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://catavel.com/"}, {"@type": "ListItem", "position": 2, "name": "Hotel deals", "item": "https://catavel.com/hotel-deals/"}]}]}</script>
 <link rel="canonical" href="https://catavel.com/hotel-deals/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://catavel.com/hotel-deals/">
@@ -32,9 +38,9 @@
 <style>
 /* TOKENS - exact from homepage */
 :root{
-  --teal:#00897B; --teal-d:#00695C; --teal-lt:#E6F4F2; --teal-bd:#B2DFDB;
-  --orange:#E8622A; --orange-d:#D4561E;
-  --white:#fff; --bg:#F6F6F4; --text:#111; --text2:#444; --muted:#999;
+  --teal:#00796B; --teal-d:#00695C; --teal-lt:#E6F4F2; --teal-bd:#B2DFDB;
+  --orange:#B9471A; --orange-d:#9A3A14;
+  --white:#fff; --bg:#F6F6F4; --text:#111; --text2:#444; --muted:#6B6B6B;
   --bdr:#E5E5E2; --bdr2:#D0D0CB;
   --r:6px;
   --f:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;
@@ -55,7 +61,7 @@ ul,ol{list-style:none}
 .hd{position:sticky;top:0;z-index:200;background:var(--white);border-bottom:1px solid var(--bdr)}
 .hd-i{display:flex;align-items:center;gap:14px;height:48px}
 .logo{font-family:var(--fh);font-size:18px;letter-spacing:-.3px;display:flex;align-items:center;gap:5px;flex-shrink:0}
-.logo em{font-style:normal;display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--orange);margin-bottom:2px}
+.logo em{font-style:normal;display:inline-block;width:6px;height:6px;border-radius:50%;background:#E8622A;margin-bottom:2px}
 .nav{display:flex;gap:1px}
 .nav a{font-size:13px;font-weight:500;color:var(--muted);padding:5px 10px;border-radius:4px;transition:color .12s,background .12s}
 .nav a:hover,.nav a[aria-current]{color:var(--teal)}
@@ -74,7 +80,7 @@ ul,ol{list-style:none}
 .nav-vd-sep{height:1px;background:var(--bdr);margin:3px 0}
 /* telegram dropdown */
 .tg-drop{position:relative}
-.tg-drop-btn{display:inline-flex;align-items:center;gap:5px;padding:0 13px;height:34px;border-radius:var(--r);font-size:12.5px;font-weight:600;color:#fff;background:#0088CC;border:none;cursor:pointer;white-space:nowrap;transition:opacity .12s}
+.tg-drop-btn{display:inline-flex;align-items:center;gap:5px;padding:0 13px;height:34px;border-radius:var(--r);font-size:12.5px;font-weight:600;color:#fff;background:#0077B3;border:none;cursor:pointer;white-space:nowrap;transition:opacity .12s}
 .tg-drop-btn:hover{opacity:.88}
 .tg-caret{font-size:9px;opacity:.75;margin-left:1px;transition:transform .2s}
 .tg-drop.open .tg-caret{transform:rotate(180deg)}
@@ -95,7 +101,7 @@ ul,ol{list-style:none}
 #mobNav a{display:block;padding:12px 20px;font-size:15px;font-weight:500;color:#1a1a2e;border-bottom:1px solid #f1f5f9}
 #mobNav a:last-child{border-bottom:none}
 #mobNav a:active{background:#f1f5f9}
-#mobNav .mn-section{padding:8px 20px 4px;font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px}
+#mobNav .mn-section{padding:8px 20px 4px;font-size:10px;font-weight:700;color:#5B6B82;text-transform:uppercase;letter-spacing:.5px}
 @media(max-width:700px){.mob-menu-btn{display:block}.nav,.hd-r{display:none}}
 
 /* HERO */
@@ -204,23 +210,23 @@ ul,ol{list-style:none}
 .mob-bar a:active,.mob-bar button:active{opacity:.75}
 .mob-ico{font-size:18px;line-height:1}
 .mb-filter{background:var(--teal)!important;color:#fff!important;border-color:var(--teal)!important}
-.mb-sg{background:#0088CC!important;color:#fff!important;border-color:#0088CC!important}
-.mb-my{background:#fff!important;color:#0088CC!important;border-color:#0088CC!important}
+.mb-sg{background:#0077B3!important;color:#fff!important;border-color:#0077B3!important}
+.mb-my{background:#fff!important;color:#0077B3!important;border-color:#0077B3!important}
 .mb-hk{background:#DE2910!important;color:#fff!important;border-color:#DE2910!important}
 .mb-ph{background:#0038A8!important;color:#fff!important;border-color:#0038A8!important}
 
 /* FOOTER */
 .ft{background:#0F172A;color:rgba(255,255,255,.55);padding:40px 0 28px}
 .ft-g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;margin-bottom:32px}
-.ft-brand p{font-size:11.5px;color:rgba(255,255,255,.35);line-height:1.6;margin-top:7px}
+.ft-brand p{font-size:11.5px;color:rgba(255,255,255,.66);line-height:1.6;margin-top:7px}
 .ft-brand .logo{color:#fff}
-.ft-col h3{font-size:10px;font-weight:600;color:rgba(255,255,255,.28);text-transform:uppercase;letter-spacing:.7px;margin-bottom:9px}
-.ft-col a{display:block;font-size:12.5px;color:rgba(255,255,255,.45);padding:3px 0;line-height:1.8;transition:color .12s}
+.ft-col h3{font-size:10px;font-weight:600;color:rgba(255,255,255,.62);text-transform:uppercase;letter-spacing:.7px;margin-bottom:9px}
+.ft-col a{display:block;font-size:12.5px;color:rgba(255,255,255,.7);padding:3px 0;line-height:1.8;transition:color .12s}
 .ft-col a:hover{color:rgba(255,255,255,.85)}
 .ft-btm{display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap}
-.ft-disc{font-size:11px;color:rgba(255,255,255,.22);line-height:1.6;flex:1}
-.ft-disc strong{color:rgba(255,255,255,.3)}
-.ft-copy{font-size:11px;color:rgba(255,255,255,.18);white-space:nowrap}
+.ft-disc{font-size:11px;color:rgba(255,255,255,.62);line-height:1.6;flex:1}
+.ft-disc strong{color:rgba(255,255,255,.75)}
+.ft-copy{font-size:11px;color:rgba(255,255,255,.6);white-space:nowrap}
 
 /* TOAST */
 .toast{position:fixed;bottom:18px;right:16px;z-index:9500;background:var(--text);color:#fff;padding:10px 16px;border-radius:var(--r);font-size:13px;display:flex;align-items:center;gap:7px;transform:translateY(70px);opacity:0;transition:transform .22s cubic-bezier(.34,1.4,.64,1),opacity .22s;pointer-events:none;max-width:calc(100vw - 32px)}
@@ -265,6 +271,9 @@ ul,ol{list-style:none}
 .faq-item h3{font-family:var(--fh);font-size:15px;font-weight:600;color:var(--text);margin-bottom:8px}
 .faq-item p{font-size:14px;line-height:1.7;color:var(--text2)}
 .faq-item p strong{color:var(--text)}
+#dl:empty{min-height:100vh}
+#dl:empty::before{content:"Loading today's deals...";display:block;padding:28px 0;text-align:center;font-size:13px;color:var(--muted)}
+@media(max-width:600px){.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}.stats>div{min-height:42px}}
 </style>
 </head>
 <body>
@@ -285,7 +294,7 @@ ul,ol{list-style:none}
           <a href="/trip-com-promo-codes/" role="menuitem">Trip.com</a>
           <a href="/agoda-promo-codes/" role="menuitem">Agoda</a>
           <div class="nav-vd-sep"></div>
-          <a href="https://tp.media/r?marker=709139&trs=505880&p=4114&u=https%3A%2F%2Fwww.aviasales.com%2Fspecial-offers" target="_blank" rel="noopener sponsored" role="menuitem">Aviasales Deals ↗</a>
+          <a href="https://tp.media/r?marker=709139&trs=505880&p=4114&u=https%3A%2F%2Fwww.aviasales.com%2Fspecial-offers" target="_blank" rel="nofollow noopener sponsored" role="menuitem">Aviasales Deals ↗</a>
         </div>
       </div>
       <a href="/hotel-deals/" aria-current="page">Hotel Deals</a>
@@ -447,7 +456,7 @@ ul,ol{list-style:none}
     <div class="ft-g">
       <div class="ft-brand">
         <a href="/" class="logo" aria-label="Catavel home" style="color:#fff">Catavel<em aria-hidden="true" style="background:#E8622A"></em></a>
-        <p>Travel deal aggregator.<br>Updated every 6 hours.</p>
+        <p>Travel codes and trip planning.<br>Hotel prices updated daily.</p>
       </div>
       <nav aria-label="Explore" class="ft-col">
         <h3>Explore</h3>

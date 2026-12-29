@@ -9,7 +9,7 @@
   var css = '.cvh .cvh-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 14px;padding:0;list-style:none}' +
     '.cvh .cvh-list li{margin:0;padding:0;display:flex}.cvh .cvh-list li::before,.cvh .cvh-list li::marker{content:none}' +
     '.cvh a.cvh-card{flex:1;min-width:0;display:flex;flex-direction:column;background:#fff;border:1.5px solid #E5E5E2;border-radius:6px;overflow:hidden;color:#111;text-decoration:none;font-weight:400}' +
-    '.cvh a.cvh-card:hover,.cvh a.cvh-card:focus-visible{border-color:#00897B;color:#111;text-decoration:none}' +
+    '.cvh a.cvh-card:hover,.cvh a.cvh-card:focus-visible{border-color:#00796B;color:#111;text-decoration:none}' +
     '.cvh .cvh-img{display:block;width:100%;height:150px;object-fit:cover;margin:0;border-radius:0;background:#E6F4F2}' +
     '.cvh .cvh-b{display:flex;flex-direction:column;gap:3px;padding:12px 14px;min-width:0;flex:1;font-size:13px;line-height:1.45;color:#444}' +
     '.cvh .cvh-n{font-size:15px;font-weight:700;line-height:1.35;color:#111}' +
@@ -68,7 +68,7 @@
       var ul = document.createElement('ul'); ul.className = 'cvh-list';
       ul.innerHTML = L.map(function (d) { return card(d, cities.length > 1 || cities[0] === '*'); }).join('');
       var note = document.createElement('p');
-      note.textContent = 'Prices for 2 adults, checked on ' + day(L[0].last_updated) + '. They change often, and Agoda may add taxes or apply coupons, so check the final price there.';
+      note.textContent = 'Prices for 2 adults, checked on ' + day(L[0].last_updated) + '. They change often, and Agoda may add taxes or apply coupons, so check the final price there. The discount is Agoda\'s own, against the original price it shows.';
       b.insertBefore(ul, b.querySelector('.cvh-all')); b.insertBefore(note, ul);
     });
   }).catch(function () {});
