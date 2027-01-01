@@ -1,5 +1,6 @@
 /* Catavel hotel cards (28 Dec 2026). Fills every <section class="cvh"> with Agoda deals for its cities.
    Data: /data/hotel-deals.json, rebuilt daily by importAgodaHotelDeals().
+   Readers in Malaysia see ringgit, converted from SGD with the daily rate in /feeds/rates.csv (2 Jan 2027). Everyone else sees SGD.
    No data for a city, old data or no JavaScript: the section keeps its plain Agoda button. */
 (function () {
   var MAX_AGE_DAYS = 3;
@@ -21,6 +22,15 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function day(s) { var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? (+m[3]) + ' ' + MON[m[2] - 1] + ' ' + m[1] : ''; }
   function money(n) { return Math.round(n).toLocaleString('en-SG'); }
+  var RM = 0;
+  function wantsRM() {
+    try { var m = localStorage.getItem('catavel_mkt'); if (m) return m === 'MYR'; } catch (e) {}
+    try { return /^Asia\/(Kuala_Lumpur|Kuching)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone); } catch (e) { return false; }
+  }
+  function rate(t) {
+    function v(c) { var m = new RegExp('^' + c + ',.*,(\\d+),\\d{8}\\s*$', 'm').exec(t); return m ? +m[1] : 0; }
+    var x = v('MYR') / v('SGD'); return x > 2.5 && x < 4.2 ? x : 0;
+  }
 
   /* One hotel per city in turn, so a page about three cities shows all three. */
   function pick(all, cities, n) {
@@ -43,18 +53,21 @@
   }
 
   function card(d, showCity) {
+    var rm = RM && d.currency === 'SGD', cur = rm ? 'RM' : esc(d.currency), x = rm ? RM : 1, url = rm ? d.url.replace('currency=SGD', 'currency=MYR') : d.url;
     var img = /^https:\/\/[a-z0-9-]+\.(agoda\.net|bstatic\.com)\//i.test(d.image || '')
       ? '<img class="cvh-img" src="' + esc(d.image.replace('s=800x600', 's=400x300')) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '';
-    return '<li><a class="cvh-card" href="' + esc(d.url) + '" target="_blank" rel="nofollow sponsored">' + img +
+    return '<li><a class="cvh-card" href="' + esc(url) + '" target="_blank" rel="nofollow sponsored">' + img +
       '<span class="cvh-b"><span class="cvh-n">' + esc(d.name) + '</span>' +
       '<span class="cvh-s">' + (showCity ? esc(d.city) + ' &middot; ' : '') + (d.stars ? d.stars + '-star &middot; ' : '') +
       '<b>' + Number(d.review_score).toFixed(1) + '</b> from ' + money(d.review_count) + ' reviews</span>' +
       '<span>1 night from ' + day(d.stay_start) + '</span>' +
-      '<span class="cvh-p"><s>' + esc(d.currency) + ' ' + money(d.original_price) + '</s><b>' + esc(d.currency) + ' ' + money(d.deal_price) + '</b><span class="cvh-o">-' + d.discount_percent + '%</span></span>' +
+      '<span class="cvh-p"><s>' + cur + ' ' + money(d.original_price * x) + '</s><b>' + cur + ' ' + money(d.deal_price * x) + '</b><span class="cvh-o">-' + d.discount_percent + '%</span></span>' +
       '<span class="cvh-go">See it on Agoda</span></span></a></li>';
   }
 
-  fetch('/data/hotel-deals.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (all) {
+  var fx = wantsRM() ? fetch('/feeds/rates.csv', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.text() : ''; }).then(rate).catch(function () { return 0; }) : Promise.resolve(0);
+  Promise.all([fetch('/data/hotel-deals.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }), fx]).then(function (got) {
+    var all = got[0]; RM = got[1];
     var now = Date.now(), today = new Date(now).toISOString().slice(0, 10);
     all = (Array.isArray(all) ? all : []).filter(function (d) {
       return d && d.source === 'Agoda' && /^https:\/\/www\.agoda\.com\//.test(d.url || '') && d.stay_start > today &&
@@ -68,7 +81,7 @@
       var ul = document.createElement('ul'); ul.className = 'cvh-list';
       ul.innerHTML = L.map(function (d) { return card(d, cities.length > 1 || cities[0] === '*'); }).join('');
       var note = document.createElement('p');
-      note.textContent = 'Prices for 2 adults, checked on ' + day(L[0].last_updated) + '. They change often, and Agoda may add taxes or apply coupons, so check the final price there. The discount is Agoda\'s own, against the original price it shows.';
+      note.textContent = 'Prices for 2 adults, checked on ' + day(L[0].last_updated) + '. They change often, and Agoda may add taxes or apply coupons, so check the final price there. The discount is Agoda\'s own, against the original price it shows.' + (RM ? ' Ringgit prices are converted from Singapore dollars at today\'s rate.' : '');
       b.insertBefore(ul, b.querySelector('.cvh-all')); b.insertBefore(note, ul);
     });
   }).catch(function () {});
